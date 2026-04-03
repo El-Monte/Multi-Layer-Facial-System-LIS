@@ -1,12 +1,12 @@
 [
-    { "ita": "Chi ha rotto il vaso?", "lis": ["VASO", "ROTTO", "CHI"] },
-    { "ita": "Hai visto il mio gatto?", "lis": ["TU", "MIO", "GATTO", "VEDERE"] },
-    { "ita": "Non mi piace per niente!", "lis": ["NON", "MI-PIACE", "PER-NIENTE"] },
-    { "ita": "Ho visto un palazzo enorme.", "lis": ["IO", "PALAZZO", "ENORME", "VEDERE"] },
-    { "ita": "Il caffè è un po' freddo.", "lis": ["CAFFE", "UN-PO", "FREDDO"] },
-    { "ita": "Se studi, allora capirai.", "lis": ["TU", "STUDIARE", "ALLORA", "TU", "CAPIRE"] },
-    { "ita": "Che bella sorpresa mi hai fatto!", "lis": ["IO", "SORPRESA", "BELLO", "FARE"] },
-    { "ita": "Dove sei stato tutto questo tempo?!", "lis": ["DOVE", "TUTTO", "QUESTO", "TEMPO", "SEI-STATO"] },
-    { "ita": "È un filo sottilissimo.", "lis": ["FILO", "MINUTO"] },
-    { "ita": "Stai calmo, per favore.", "lis": ["TU", "CALMO", "PER-FAVORE", "RESTARE"] }
+    "Chi ha rotto il vaso?",
+    "Hai visto il mio gatto?",
+    "Non mi piace per niente!",
+    "Ho visto un palazzo enorme.",
+    "Il caffè è un po' freddo.",
+    "Se studi, allora capirai.",
+    "Che bella sorpresa mi hai fatto!",
+    "Dove sei stato tutto questo tempo?!",
+    "È un filo sottilissimo.",
+    "Stai calmo, per favore."
 ]
