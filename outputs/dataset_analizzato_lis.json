@@ -1,0 +1,305 @@
+[
+    {
+        "metadata": {
+            "emo_globale": "ANGER",
+            "tipo_frase": "wh_question",
+            "testo_originale_ita": "Chi ha rotto il vaso?"
+        },
+        "sequenza": [
+            {
+                "p": "VASO",
+                "sint": "sa",
+                "emo": "ANGER",
+                "peso": 0.8
+            },
+            {
+                "p": "ROTTO",
+                "sint": "sa",
+                "morf": "dl",
+                "emo": "ANGER",
+                "peso": 1.0
+            },
+            {
+                "p": "CHI",
+                "sint": "sa",
+                "emo": "ANGER",
+                "peso": 0.9
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "yn_question",
+            "testo_originale_ita": "Hai visto il mio gatto?"
+        },
+        "sequenza": [
+            {
+                "p": "TU",
+                "sint": "ss",
+                "emo": "NEUTRAL",
+                "peso": 0.6
+            },
+            {
+                "p": "MIO",
+                "sint": "ss",
+                "emo": "NEUTRAL",
+                "peso": 0.8
+            },
+            {
+                "p": "GATTO",
+                "sint": "ss",
+                "emo": "NEUTRAL",
+                "peso": 1.0
+            },
+            {
+                "p": "VEDERE",
+                "sint": "ss",
+                "emo": "NEUTRAL",
+                "peso": 0.9
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emo_globale": "ANGER",
+            "tipo_frase": "exclamative",
+            "testo_originale_ita": "Non mi piace per niente!"
+        },
+        "sequenza": [
+            {
+                "p": "NON",
+                "sint": "st",
+                "emo": "ANGER",
+                "peso": 0.6
+            },
+            {
+                "p": "MI-PIACE",
+                "sint": "st",
+                "morf": "dl",
+                "emo": "ANGER",
+                "peso": 0.8
+            },
+            {
+                "p": "PER-NIENTE",
+                "sint": "st",
+                "emo": "ANGER",
+                "peso": 1.0
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative",
+            "testo_originale_ita": "Ho visto un palazzo enorme."
+        },
+        "sequenza": [
+            {
+                "p": "IO",
+                "emo": "NEUTRAL",
+                "peso": 0.6
+            },
+            {
+                "p": "PALAZZO",
+                "emo": "NEUTRAL",
+                "peso": 0.7
+            },
+            {
+                "p": "ENORME",
+                "morf": "gg",
+                "emo": "NEUTRAL",
+                "peso": 1.0
+            },
+            {
+                "p": "VEDERE",
+                "emo": "NEUTRAL",
+                "peso": 0.8
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emo_globale": "SADNESS",
+            "tipo_frase": "declarative",
+            "testo_originale_ita": "Il caffè è un po' freddo."
+        },
+        "sequenza": [
+            {
+                "p": "CAFFE",
+                "emo": "SADNESS",
+                "peso": 0.6
+            },
+            {
+                "p": "UN-PO",
+                "morf": "pl",
+                "emo": "SADNESS",
+                "peso": 0.8
+            },
+            {
+                "p": "FREDDO",
+                "emo": "SADNESS",
+                "peso": 1.0
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "conditional",
+            "testo_originale_ita": "Se studi, allora capirai."
+        },
+        "sequenza": [
+            {
+                "p": "TU",
+                "sint": "ct",
+                "emo": "NEUTRAL",
+                "peso": 0.6
+            },
+            {
+                "p": "STUDIARE",
+                "sint": "ct",
+                "emo": "NEUTRAL",
+                "peso": 1.0
+            },
+            {
+                "p": "ALLORA",
+                "sint": "ct",
+                "emo": "NEUTRAL",
+                "peso": 0.9
+            },
+            {
+                "p": "TU",
+                "sint": "ct",
+                "emo": "NEUTRAL",
+                "peso": 0.7
+            },
+            {
+                "p": "CAPIRE",
+                "sint": "ct",
+                "emo": "NEUTRAL",
+                "peso": 1.0
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emo_globale": "SURPRISE",
+            "tipo_frase": "exclamative",
+            "testo_originale_ita": "Che bella sorpresa mi hai fatto!"
+        },
+        "sequenza": [
+            {
+                "p": "IO",
+                "emo": "SURPRISE",
+                "peso": 0.7
+            },
+            {
+                "p": "SORPRESA",
+                "morf": "os",
+                "emo": "SURPRISE",
+                "peso": 1.0
+            },
+            {
+                "p": "BELLO",
+                "emo": "SURPRISE",
+                "peso": 0.9
+            },
+            {
+                "p": "FARE",
+                "emo": "SURPRISE",
+                "peso": 0.8
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emo_globale": "SURPRISE",
+            "tipo_frase": "wh_question",
+            "testo_originale_ita": "Dove sei stato tutto questo tempo?!"
+        },
+        "sequenza": [
+            {
+                "p": "DOVE",
+                "sint": "sa",
+                "emo": "SURPRISE",
+                "peso": 0.8
+            },
+            {
+                "p": "TUTTO",
+                "sint": "sa",
+                "morf": "gg",
+                "emo": "SURPRISE",
+                "peso": 0.9
+            },
+            {
+                "p": "QUESTO",
+                "sint": "sa",
+                "emo": "SURPRISE",
+                "peso": 0.9
+            },
+            {
+                "p": "TEMPO",
+                "sint": "sa",
+                "morf": "gg",
+                "emo": "SURPRISE",
+                "peso": 1.0
+            },
+            {
+                "p": "SEI-STATO",
+                "sint": "sa",
+                "emo": "SURPRISE",
+                "peso": 1.0
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative",
+            "testo_originale_ita": "È un filo sottilissimo."
+        },
+        "sequenza": [
+            {
+                "p": "FILO",
+                "emo": "NEUTRAL",
+                "peso": 0.6
+            },
+            {
+                "p": "MINUTO",
+                "morf": "pl",
+                "emo": "NEUTRAL",
+                "peso": 1.0
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative",
+            "testo_originale_ita": "Stai calmo, per favore."
+        },
+        "sequenza": [
+            {
+                "p": "TU",
+                "emo": "NEUTRAL",
+                "peso": 0.6
+            },
+            {
+                "p": "CALMO",
+                "emo": "NEUTRAL",
+                "peso": 1.0
+            },
+            {
+                "p": "PER-FAVORE",
+                "emo": "NEUTRAL",
+                "peso": 0.9
+            },
+            {
+                "p": "RESTARE",
+                "emo": "NEUTRAL",
+                "peso": 0.8
+            }
+        ]
+    }
+]

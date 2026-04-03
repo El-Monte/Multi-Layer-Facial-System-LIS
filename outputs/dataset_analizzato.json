@@ -1,0 +1,435 @@
+[
+    {
+        "metadata": {
+            "emozione_prevalente": "NEUTRO",
+            "tipo_frase_globale": "domanda_wh",
+            "testo_originale": "Chi ha rotto il vaso?"
+        },
+        "sequenza": [
+            {
+                "p": "Chi",
+                "sint": "sa",
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.9
+            },
+            {
+                "p": "ha",
+                "sint": "sa",
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.3
+            },
+            {
+                "p": "rotto",
+                "sint": "sa",
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.7
+            },
+            {
+                "p": "il",
+                "sint": "sa",
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.2
+            },
+            {
+                "p": "vaso",
+                "sint": "sa",
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.8
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emozione_prevalente": "NEUTRO",
+            "tipo_frase_globale": "domanda_si_no",
+            "testo_originale": "Hai visto il mio gatto?"
+        },
+        "sequenza": [
+            {
+                "p": "Hai",
+                "sint": "ss",
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.6
+            },
+            {
+                "p": "visto",
+                "sint": "ss",
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.8
+            },
+            {
+                "p": "il",
+                "sint": "ss",
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.4
+            },
+            {
+                "p": "mio",
+                "sint": "ss",
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.7
+            },
+            {
+                "p": "gatto",
+                "sint": "ss",
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 1.0
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emozione_prevalente": "RABBIA",
+            "tipo_frase_globale": "dichiarativa",
+            "testo_originale": "Non mi piace per niente!"
+        },
+        "sequenza": [
+            {
+                "p": "Non",
+                "sint": "st",
+                "morf": null,
+                "emo": "RABBIA",
+                "peso": 0.9
+            },
+            {
+                "p": "mi",
+                "sint": "st",
+                "morf": null,
+                "emo": "RABBIA",
+                "peso": 0.6
+            },
+            {
+                "p": "piace",
+                "sint": "st",
+                "morf": null,
+                "emo": "RABBIA",
+                "peso": 0.9
+            },
+            {
+                "p": "per",
+                "sint": "st",
+                "morf": null,
+                "emo": "RABBIA",
+                "peso": 0.7
+            },
+            {
+                "p": "niente!",
+                "sint": "st",
+                "morf": "dl",
+                "emo": "RABBIA",
+                "peso": 1.0
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emozione_prevalente": "SORPRESA",
+            "tipo_frase_globale": "dichiarativa",
+            "testo_originale": "Ho visto un palazzo enorme."
+        },
+        "sequenza": [
+            {
+                "p": "Ho",
+                "sint": null,
+                "morf": null,
+                "emo": "SORPRESA",
+                "peso": 0.3
+            },
+            {
+                "p": "visto",
+                "sint": null,
+                "morf": null,
+                "emo": "SORPRESA",
+                "peso": 0.5
+            },
+            {
+                "p": "un",
+                "sint": null,
+                "morf": null,
+                "emo": "SORPRESA",
+                "peso": 0.6
+            },
+            {
+                "p": "palazzo",
+                "sint": null,
+                "morf": "gg",
+                "emo": "SORPRESA",
+                "peso": 0.8
+            },
+            {
+                "p": "enorme",
+                "sint": null,
+                "morf": "gg",
+                "emo": "SORPRESA",
+                "peso": 1.0
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emozione_prevalente": "TRISTEZZA",
+            "tipo_frase_globale": "dichiarativa",
+            "testo_originale": "Il caffè è un po' freddo."
+        },
+        "sequenza": [
+            {
+                "p": "Il",
+                "sint": null,
+                "morf": null,
+                "emo": "TRISTEZZA",
+                "peso": 0.3
+            },
+            {
+                "p": "caffè",
+                "sint": null,
+                "morf": null,
+                "emo": "TRISTEZZA",
+                "peso": 0.7
+            },
+            {
+                "p": "è",
+                "sint": null,
+                "morf": null,
+                "emo": "TRISTEZZA",
+                "peso": 0.4
+            },
+            {
+                "p": "un po'",
+                "sint": null,
+                "morf": null,
+                "emo": "TRISTEZZA",
+                "peso": 0.6
+            },
+            {
+                "p": "freddo",
+                "sint": null,
+                "morf": null,
+                "emo": "TRISTEZZA",
+                "peso": 1.0
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emozione_prevalente": "NEUTRO",
+            "tipo_frase_globale": "dichiarativa_condizionale",
+            "testo_originale": "Se studi, allora capirai."
+        },
+        "sequenza": [
+            {
+                "p": "Se",
+                "sint": null,
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.5
+            },
+            {
+                "p": "studi",
+                "sint": null,
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.7
+            },
+            {
+                "p": "allora",
+                "sint": null,
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.6
+            },
+            {
+                "p": "capirai",
+                "sint": null,
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.9
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emozione_prevalente": "SORPRESA",
+            "tipo_frase_globale": "dichiarativa",
+            "testo_originale": "Che bella sorpresa mi hai fatto!"
+        },
+        "sequenza": [
+            {
+                "p": "Che",
+                "sint": null,
+                "morf": null,
+                "emo": "SORPRESA",
+                "peso": 0.4
+            },
+            {
+                "p": "bella",
+                "sint": null,
+                "morf": "gg",
+                "emo": "SORPRESA",
+                "peso": 0.7
+            },
+            {
+                "p": "sorpresa",
+                "sint": null,
+                "morf": null,
+                "emo": "SORPRESA",
+                "peso": 1.0
+            },
+            {
+                "p": "mi",
+                "sint": null,
+                "morf": null,
+                "emo": "SORPRESA",
+                "peso": 0.3
+            },
+            {
+                "p": "hai",
+                "sint": null,
+                "morf": null,
+                "emo": "SORPRESA",
+                "peso": 0.3
+            },
+            {
+                "p": "fatto!",
+                "sint": null,
+                "morf": null,
+                "emo": "SORPRESA",
+                "peso": 0.6
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emozione_prevalente": "SORPRESA",
+            "tipo_frase_globale": "domanda_wh",
+            "testo_originale": "Dove sei stato tutto questo tempo?!"
+        },
+        "sequenza": [
+            {
+                "p": "Dove",
+                "sint": "sa",
+                "morf": null,
+                "emo": "SORPRESA",
+                "peso": 0.9
+            },
+            {
+                "p": "sei",
+                "sint": "sa",
+                "morf": null,
+                "emo": "SORPRESA",
+                "peso": 0.7
+            },
+            {
+                "p": "stato",
+                "sint": "sa",
+                "morf": null,
+                "emo": "SORPRESA",
+                "peso": 0.8
+            },
+            {
+                "p": "tutto",
+                "sint": "sa",
+                "morf": "gg",
+                "emo": "SORPRESA",
+                "peso": 0.9
+            },
+            {
+                "p": "questo",
+                "sint": "sa",
+                "morf": null,
+                "emo": "SORPRESA",
+                "peso": 0.7
+            },
+            {
+                "p": "tempo",
+                "sint": "sa",
+                "morf": null,
+                "emo": "SORPRESA",
+                "peso": 0.8
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emozione_prevalente": "GIOIA",
+            "tipo_frase_globale": "dichiarativa",
+            "testo_originale": "È un filo sottilissimo."
+        },
+        "sequenza": [
+            {
+                "p": "È",
+                "sint": null,
+                "morf": null,
+                "emo": "GIOIA",
+                "peso": 0.4
+            },
+            {
+                "p": "un",
+                "sint": null,
+                "morf": null,
+                "emo": "GIOIA",
+                "peso": 0.5
+            },
+            {
+                "p": "filo",
+                "sint": null,
+                "morf": "pl",
+                "emo": "GIOIA",
+                "peso": 0.7
+            },
+            {
+                "p": "sottilissimo",
+                "sint": null,
+                "morf": "pl",
+                "emo": "GIOIA",
+                "peso": 1.0
+            }
+        ]
+    },
+    {
+        "metadata": {
+            "emozione_prevalente": "NEUTRO",
+            "tipo_frase_globale": "dichiarativa",
+            "testo_originale": "Stai calmo, per favore."
+        },
+        "sequenza": [
+            {
+                "p": "Stai",
+                "sint": null,
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.7
+            },
+            {
+                "p": "calmo",
+                "sint": null,
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.9
+            },
+            {
+                "p": "per",
+                "sint": null,
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.5
+            },
+            {
+                "p": "favore",
+                "sint": null,
+                "morf": null,
+                "emo": "NEUTRO",
+                "peso": 0.8
+            }
+        ]
+    }
+]
