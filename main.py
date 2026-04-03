@@ -5,14 +5,12 @@ from pathlib import Path
 from dotenv import load_dotenv
 from openai import OpenAI
 
-# 1. Configurazione Iniziale
 load_dotenv()
 BASE_DIR = Path(__file__).resolve().parent
 
-# Inizializziamo il client OpenAI
+
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
-# Modello consigliato: "gpt-4o-mini" (veloce ed economico) o "gpt-4o" (più intelligente)
 MODEL_ID = "gpt-4o-mini"
 
 def leggi_file(percorso_relativo):
@@ -94,10 +92,10 @@ if __name__ == "__main__":
                 risultati_finali.append(analisi)
                 successo = True
         
-        # Una piccola pausa per stabilità
+       
         time.sleep(1)
 
-    # Salvataggio finale
+   
     output_file = output_dir / "dataset_analizzato_end_to_end.json"
     with open(output_file, "w", encoding="utf-8") as out_file:
         json.dump(risultati_finali, out_file, indent=4, ensure_ascii=False)
