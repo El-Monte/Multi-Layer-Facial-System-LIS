@@ -1,0 +1,461 @@
+[
+    {
+        "testo_originale_ita": "Chi ha rotto il vaso?",
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "wh_question"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "VASO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "ROMPERE",
+                "peso_llm": 0.8,
+                "blendshapes": {
+                    "browDownLeft": 0.8,
+                    "browDownRight": 0.8,
+                    "browInnerUp": 0.0
+                }
+            },
+            {
+                "glossa": "CHI",
+                "peso_llm": 1.0,
+                "blendshapes": {
+                    "browDownLeft": 1.0,
+                    "browDownRight": 1.0,
+                    "browInnerUp": 0.0
+                }
+            }
+        ]
+    },
+    {
+        "testo_originale_ita": "Hai visto il mio gatto?",
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "yes_no_question"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "GATTO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "MIO",
+                "peso_llm": 0.3,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "VEDERE",
+                "peso_llm": 0.8,
+                "blendshapes": {
+                    "browInnerUp": 0.8,
+                    "browOuterUpLeft": 0.8,
+                    "browOuterUpRight": 0.8
+                }
+            }
+        ]
+    },
+    {
+        "testo_originale_ita": "Non mi piace per niente!",
+        "metadata": {
+            "emo_globale": "ANGER",
+            "tipo_frase": "esclamativa"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "MI",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "PIACERE",
+                "peso_llm": 0.8,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "NON",
+                "peso_llm": 1.0,
+                "blendshapes": {
+                    "eyeSquintLeft": 0.6,
+                    "eyeSquintRight": 0.6
+                }
+            },
+            {
+                "glossa": "NIENTE",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            }
+        ]
+    },
+    {
+        "testo_originale_ita": "Ho visto un palazzo enorme.",
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "PALAZZO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "ENORME",
+                "peso_llm": 0.9,
+                "blendshapes": {
+                    "cheekPuff": 0.9
+                }
+            },
+            {
+                "glossa": "VEDERE",
+                "peso_llm": 0.8,
+                "blendshapes": {}
+            }
+        ]
+    },
+    {
+        "testo_originale_ita": "Il caffè è un po' freddo.",
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "CAFFÈ",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "FREDDO",
+                "peso_llm": 0.7,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "UN PO'",
+                "peso_llm": 0.4,
+                "blendshapes": {}
+            }
+        ]
+    },
+    {
+        "testo_originale_ita": "Se studi, allora capirai.",
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "conditional"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "STUDIARE",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "CAPIRE",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            }
+        ]
+    },
+    {
+        "testo_originale_ita": "Che bella sorpresa mi hai fatto!",
+        "metadata": {
+            "emo_globale": "JOY",
+            "tipo_frase": "exclamatory"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "SORPRESA",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "BELLA",
+                "peso_llm": 0.9,
+                "blendshapes": {
+                    "cheekPuff": 0.9
+                }
+            },
+            {
+                "glossa": "FARE",
+                "peso_llm": 0.8,
+                "blendshapes": {}
+            }
+        ]
+    },
+    {
+        "testo_originale_ita": "Dove sei stato tutto questo tempo?!",
+        "metadata": {
+            "emo_globale": "SURPRISE",
+            "tipo_frase": "wh_question"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "TU",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "STARE",
+                "peso_llm": 0.7,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "TUTTO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "QUESTO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "TEMPO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "DOVE",
+                "peso_llm": 1.0,
+                "blendshapes": {
+                    "browDownLeft": 1.0,
+                    "browDownRight": 1.0,
+                    "browInnerUp": 0.0
+                }
+            }
+        ]
+    },
+    {
+        "testo_originale_ita": "È un filo sottilissimo.",
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "FILO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "SOTTILISSIMO",
+                "peso_llm": 0.9,
+                "blendshapes": {
+                    "mouthRollUpper": 0.63,
+                    "mouthRollLower": 0.63,
+                    "mouthPucker": 0.45
+                }
+            }
+        ]
+    },
+    {
+        "testo_originale_ita": "Stai calmo, per favore.",
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "imperative"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "CALMO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "FARE",
+                "peso_llm": 0.7,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "PER FAVORE",
+                "peso_llm": 0.3,
+                "blendshapes": {}
+            }
+        ]
+    },
+    {
+        "testo_originale_ita": "Domani compro una macchina nuova.",
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "DOMANI",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "MACCHINA",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "NUOVO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "COMPRARE",
+                "peso_llm": 0.8,
+                "blendshapes": {}
+            }
+        ]
+    },
+    {
+        "testo_originale_ita": "Perché non hai mangiato la mela?",
+        "metadata": {
+            "emo_globale": "ANGER",
+            "tipo_frase": "wh_question"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "MELA",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "MANGIARE",
+                "peso_llm": 0.8,
+                "blendshapes": {
+                    "browDownLeft": 0.8,
+                    "browDownRight": 0.8,
+                    "browInnerUp": 0.0
+                }
+            },
+            {
+                "glossa": "NON",
+                "peso_llm": 1.0,
+                "blendshapes": {
+                    "eyeSquintLeft": 0.6,
+                    "eyeSquintRight": 0.6
+                }
+            },
+            {
+                "glossa": "PERCHÉ",
+                "peso_llm": 1.0,
+                "blendshapes": {
+                    "browDownLeft": 1.0,
+                    "browDownRight": 1.0,
+                    "browInnerUp": 0.0
+                }
+            }
+        ]
+    },
+    {
+        "testo_originale_ita": "Il tuo cane è molto piccolo.",
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "CANE",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "TUO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "PICCOLO",
+                "peso_llm": 0.9,
+                "blendshapes": {
+                    "mouthRollUpper": 0.63,
+                    "mouthRollLower": 0.63,
+                    "mouthPucker": 0.45
+                }
+            },
+            {
+                "glossa": "MOLTO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            }
+        ]
+    },
+    {
+        "testo_originale_ita": "Sei arrabbiato con me?",
+        "metadata": {
+            "emo_globale": "ANGER",
+            "tipo_frase": "yes_no_question"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "TU",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "ARRABBIATO",
+                "peso_llm": 0.7,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "CON",
+                "peso_llm": 0.0,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "ME",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "NON",
+                "peso_llm": 1.0,
+                "blendshapes": {
+                    "eyeSquintLeft": 0.6,
+                    "eyeSquintRight": 0.6
+                }
+            },
+            {
+                "glossa": "SEI",
+                "peso_llm": 1.0,
+                "blendshapes": {
+                    "browInnerUp": 1.0,
+                    "browOuterUpLeft": 1.0,
+                    "browOuterUpRight": 1.0
+                }
+            }
+        ]
+    },
+    {
+        "testo_originale_ita": "L'anno scorso ho letto un libro noioso.",
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative"
+        },
+        "sequenza_animazione": [
+            {
+                "glossa": "ANNO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "SCORSO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "LIBRO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "NOIOSO",
+                "peso_llm": 0.5,
+                "blendshapes": {}
+            },
+            {
+                "glossa": "LEGGERE",
+                "peso_llm": 0.8,
+                "blendshapes": {}
+            }
+        ]
+    }
+]

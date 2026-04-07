@@ -1,15 +1,21 @@
-Obiettivo: Creazione di un modulo unificato per la traduzione Italiano -> LIS e la generazione simultanea di metadati facciali (NMM).
+# LIS-Agent: Pipeline Text-to-Sign (NLP to 3D-Facial-Animation)
 
-Implementazioni Tecniche
-Migrazione ad OpenAI SDK: Implementazione dello script Python basato su modelli GPT-4o per una maggiore precisione nella ristrutturazione sintattica delle glosse.
-Traduzione Integrata: L'agente ora gestisce autonomamente il passaggio dalla semantica italiana alla struttura dei segni LIS (es. posizionamento dei segni interrogativi alla fine della frase).
-Ottimizzazione del Payload (Token Optimization): è stata implementata una logica di "Sparse JSON". Le chiavi prive di valore (null) vengono omesse dall'output. Questo ha ridotto il peso dei dati del ~35%, migliorando l'efficienza per i moduli successivi della pipeline.
-Standardizzazione delle Curve di Peso: I pesi di attivazione (0.0 - 1.0) ora seguono una logica biomeccanica: non sono più distribuzioni di probabilità, ma indicano l'intensità della contrazione muscolare desiderata per ogni glossa.
+## Obiettivo
+Creazione di una pipeline end-to-end per la traduzione di frasi in italiano in **GLOSSE LIS** e la generazione automatica di **Marker Non-Manual (NMM)** per l'animazione facciale 3D basata su standard ARKit/MediaPipe.
 
-Risultati della Validazione (Stress-Test)
-Sincronizzazione Morfologica: Il sistema riconosce correttamente i trigger dimensionali (es. gg per oggetti grandi, pl per oggetti sottili).
-Coerenza Sintattica: I marcatori delle sopracciglia (sint: sa/ss) coprono correttamente l'intero dominio della frase interrogativa, evitando flickering tra i segni.
-Robustezza del Formato: L'uso del response_format: json_object garantisce la stabilità del parsing automatico.
+## Architettura del Sistema
+Il progetto è suddiviso in due moduli distinti per garantire modularità e tracciabilità linguistica:
 
-⏭ Stato della Progettazione
-Il dataset risultante fornisce tutte le informazioni necessarie per alimentare il Modulo 2 (Geometric Mapper). Il prossimo step sarà la mappatura di questi tag sugli indici dei landmark di MediaPipe.
+1.  **Modulo 1 (NLP/LLM Agent):**
+    - Utilizza `GPT-4o` con un sistema di regole rigorose basato sulla grammatica di *Branchini & Mantovan*.
+    - **Funzionalità:** Ristrutturazione sintattica (SOV, WH-final), eliminazione di morfemi superflui e assegnazione di pesi espressivi (0.0 - 1.0) per ogni glossa.
+    - **Output:** JSON strutturato e "Sparse" (ottimizzato).
+
+2.  **Modulo 2 (Geometric Mapper):**
+    - Traduce i marker linguistici (`sint`, `morf`) in parametri biometrici **ARKit Blendshapes**.
+    - **Logica:** Approccio deterministico basato su un dizionario di mappatura (`LIS_TO_ARKIT_MAP`) che applica correzioni Delta rispetto alla posizione neutra, pesate in base all'intensità estratta dal Modulo 1.
+
+## Key Features
+- **Tracciabilità:** Ogni movimento facciale è riconducibile a una regola grammaticale precisa.
+- **Parametrizzazione:** Il sistema non è binario (on/off), ma utilizza pesi continui per gestire l'enfasi espressiva.
+- **Standardizzazione:** Output compatibile con i 52 Blendshapes standard ARKit, pronto per l'integrazione in Unity/Unreal/Blender.

@@ -1,0 +1,377 @@
+[
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "wh_question"
+        },
+        "sequenza": [
+            {
+                "p": "VASO",
+                "peso": 0.5
+            },
+            {
+                "p": "ROMPERE",
+                "sint": "sa",
+                "peso": 0.8
+            },
+            {
+                "p": "CHI",
+                "sint": "sa",
+                "peso": 1.0
+            }
+        ],
+        "testo_originale_ita": "Chi ha rotto il vaso?"
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "yes_no_question"
+        },
+        "sequenza": [
+            {
+                "p": "GATTO",
+                "peso": 0.5
+            },
+            {
+                "p": "MIO",
+                "peso": 0.3
+            },
+            {
+                "p": "VEDERE",
+                "sint": "ss",
+                "peso": 0.8
+            }
+        ],
+        "testo_originale_ita": "Hai visto il mio gatto?"
+    },
+    {
+        "metadata": {
+            "emo_globale": "ANGER",
+            "tipo_frase": "esclamativa"
+        },
+        "sequenza": [
+            {
+                "p": "MI",
+                "peso": 0.5
+            },
+            {
+                "p": "PIACERE",
+                "peso": 0.8
+            },
+            {
+                "p": "NON",
+                "sint": "st",
+                "emo": "ANGER",
+                "peso": 1.0
+            },
+            {
+                "p": "NIENTE",
+                "peso": 0.5
+            }
+        ],
+        "testo_originale_ita": "Non mi piace per niente!"
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative"
+        },
+        "sequenza": [
+            {
+                "p": "PALAZZO",
+                "peso": 0.5
+            },
+            {
+                "p": "ENORME",
+                "morf": "gg",
+                "peso": 0.9
+            },
+            {
+                "p": "VEDERE",
+                "peso": 0.8
+            }
+        ],
+        "testo_originale_ita": "Ho visto un palazzo enorme."
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative"
+        },
+        "sequenza": [
+            {
+                "p": "CAFFÈ",
+                "peso": 0.5
+            },
+            {
+                "p": "FREDDO",
+                "peso": 0.7
+            },
+            {
+                "p": "UN PO'",
+                "peso": 0.4
+            }
+        ],
+        "testo_originale_ita": "Il caffè è un po' freddo."
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "conditional"
+        },
+        "sequenza": [
+            {
+                "p": "STUDIARE",
+                "peso": 0.5
+            },
+            {
+                "p": "CAPIRE",
+                "peso": 0.5
+            }
+        ],
+        "testo_originale_ita": "Se studi, allora capirai."
+    },
+    {
+        "metadata": {
+            "emo_globale": "JOY",
+            "tipo_frase": "exclamatory"
+        },
+        "sequenza": [
+            {
+                "p": "SORPRESA",
+                "peso": 0.5
+            },
+            {
+                "p": "BELLA",
+                "morf": "gg",
+                "peso": 0.9
+            },
+            {
+                "p": "FARE",
+                "peso": 0.8
+            }
+        ],
+        "testo_originale_ita": "Che bella sorpresa mi hai fatto!"
+    },
+    {
+        "metadata": {
+            "emo_globale": "SURPRISE",
+            "tipo_frase": "wh_question"
+        },
+        "sequenza": [
+            {
+                "p": "TU",
+                "peso": 0.5
+            },
+            {
+                "p": "STARE",
+                "peso": 0.7
+            },
+            {
+                "p": "TUTTO",
+                "peso": 0.5
+            },
+            {
+                "p": "QUESTO",
+                "peso": 0.5
+            },
+            {
+                "p": "TEMPO",
+                "peso": 0.5
+            },
+            {
+                "p": "DOVE",
+                "sint": "sa",
+                "emo": "SURPRISE",
+                "peso": 1.0
+            }
+        ],
+        "testo_originale_ita": "Dove sei stato tutto questo tempo?!"
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative"
+        },
+        "sequenza": [
+            {
+                "p": "FILO",
+                "peso": 0.5
+            },
+            {
+                "p": "SOTTILISSIMO",
+                "morf": "pl",
+                "peso": 0.9
+            }
+        ],
+        "testo_originale_ita": "È un filo sottilissimo."
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "imperative"
+        },
+        "sequenza": [
+            {
+                "p": "CALMO",
+                "peso": 0.5
+            },
+            {
+                "p": "FARE",
+                "peso": 0.7
+            },
+            {
+                "p": "PER FAVORE",
+                "peso": 0.3
+            }
+        ],
+        "testo_originale_ita": "Stai calmo, per favore."
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative"
+        },
+        "sequenza": [
+            {
+                "p": "DOMANI",
+                "peso": 0.5
+            },
+            {
+                "p": "MACCHINA",
+                "peso": 0.5
+            },
+            {
+                "p": "NUOVO",
+                "peso": 0.5
+            },
+            {
+                "p": "COMPRARE",
+                "peso": 0.8
+            }
+        ],
+        "testo_originale_ita": "Domani compro una macchina nuova."
+    },
+    {
+        "metadata": {
+            "emo_globale": "ANGER",
+            "tipo_frase": "wh_question"
+        },
+        "sequenza": [
+            {
+                "p": "MELA",
+                "peso": 0.5
+            },
+            {
+                "p": "MANGIARE",
+                "sint": "sa",
+                "emo": "ANGER",
+                "peso": 0.8
+            },
+            {
+                "p": "NON",
+                "sint": "st",
+                "emo": "ANGER",
+                "peso": 1.0
+            },
+            {
+                "p": "PERCHÉ",
+                "sint": "sa",
+                "emo": "ANGER",
+                "peso": 1.0
+            }
+        ],
+        "testo_originale_ita": "Perché non hai mangiato la mela?"
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative"
+        },
+        "sequenza": [
+            {
+                "p": "CANE",
+                "peso": 0.5
+            },
+            {
+                "p": "TUO",
+                "peso": 0.5
+            },
+            {
+                "p": "PICCOLO",
+                "morf": "pl",
+                "peso": 0.9
+            },
+            {
+                "p": "MOLTO",
+                "peso": 0.5
+            }
+        ],
+        "testo_originale_ita": "Il tuo cane è molto piccolo."
+    },
+    {
+        "metadata": {
+            "emo_globale": "ANGER",
+            "tipo_frase": "yes_no_question"
+        },
+        "sequenza": [
+            {
+                "p": "TU",
+                "peso": 0.5
+            },
+            {
+                "p": "ARRABBIATO",
+                "peso": 0.7
+            },
+            {
+                "p": "CON",
+                "peso": 0.0
+            },
+            {
+                "p": "ME",
+                "peso": 0.5
+            },
+            {
+                "p": "NON",
+                "sint": "st",
+                "emo": "ANGER",
+                "peso": 1.0
+            },
+            {
+                "p": "SEI",
+                "sint": "ss",
+                "peso": 1.0
+            }
+        ],
+        "testo_originale_ita": "Sei arrabbiato con me?"
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "declarative"
+        },
+        "sequenza": [
+            {
+                "p": "ANNO",
+                "peso": 0.5
+            },
+            {
+                "p": "SCORSO",
+                "peso": 0.5
+            },
+            {
+                "p": "LIBRO",
+                "peso": 0.5
+            },
+            {
+                "p": "NOIOSO",
+                "peso": 0.5
+            },
+            {
+                "p": "LEGGERE",
+                "peso": 0.8
+            }
+        ],
+        "testo_originale_ita": "L'anno scorso ho letto un libro noioso."
+    }
+]

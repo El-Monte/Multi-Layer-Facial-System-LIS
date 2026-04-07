@@ -31,18 +31,18 @@ def analizza_testo_lis(testo_italiano):
     
     try:
         response = client.chat.completions.create(
-            model=MODEL_ID,
+            model="gpt-4o-mini",
             messages=[
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": f"Traduci e analizza: {testo_italiano}"}
             ],
-            response_format={"type": "json_object"}, # Forza l'output JSON
-            temperature=0
+            response_format={"type": "json_object"},
+            temperature=0,
+            seed=42
         )
         return json.loads(response.choices[0].message.content)
     
     except Exception as e:
-        # Gestione errori (es. limite di traffico o errori di rete)
         error_msg = str(e)
         if "429" in error_msg:
             return {"errore": "429_RATE_LIMIT"}
@@ -91,9 +91,8 @@ if __name__ == "__main__":
         time.sleep(1)
 
    
-    output_file = output_dir / "dataset_analizzato_end_to_end.json"
+    output_file = output_dir / "1_analisi_llm.json"
     with open(output_file, "w", encoding="utf-8") as out_file:
         json.dump(risultati_finali, out_file, indent=4, ensure_ascii=False)
 
-    print(f"\nAnalisi completata!")
-    print(f"I risultati sono pronti in: {output_file}")
+    print(f"I risultati sono in: {output_file}")
