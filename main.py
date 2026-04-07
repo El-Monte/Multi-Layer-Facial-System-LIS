@@ -20,13 +20,12 @@ def leggi_file(percorso_relativo):
         with open(percorso_assoluto, 'r', encoding='utf-8') as f:
             return f.read()
     except FileNotFoundError:
-        print(f"\n❌ ERRORE: Non trovo il file {percorso_assoluto}")
+        print(f"\n ERRORE: Non trovo il file {percorso_assoluto}")
         exit()
 
 def analizza_testo_lis(testo_italiano):
     """
-    Invia la frase italiana all'Agente OpenAI.
-    L'agente tradurrà in LIS e genererà i tag facciali.
+    ITA --> LIS + TAG FACCIALI
     """
     system_prompt = leggi_file("prompts/system_prompt.txt")
     
@@ -40,7 +39,6 @@ def analizza_testo_lis(testo_italiano):
             response_format={"type": "json_object"}, # Forza l'output JSON
             temperature=0
         )
-        # Trasformiamo la stringa di risposta in un oggetto JSON Python
         return json.loads(response.choices[0].message.content)
     
     except Exception as e:
@@ -51,17 +49,15 @@ def analizza_testo_lis(testo_italiano):
         return {"errore": error_msg}
 
 if __name__ == "__main__":
-    # Carichiamo il dataset semplificato (solo frasi italiane)
     dataset_path = BASE_DIR / "data" / "frasi_test.json"
     
     if not dataset_path.exists():
-        print(f"❌ ERRORE: Crea il file {dataset_path} con la lista delle frasi italiane.")
+        print(f"ERRORE: Crea il file {dataset_path} con la lista delle frasi italiane.")
         exit()
 
     with open(dataset_path, "r", encoding="utf-8") as f:
         dataset = json.load(f)
 
-    # Creiamo la cartella di output
     output_dir = BASE_DIR / "outputs"
     output_dir.mkdir(exist_ok=True)
 
@@ -80,14 +76,13 @@ if __name__ == "__main__":
             analisi = analizza_testo_lis(frase)
             
             if "errore" in analisi and analisi["errore"] == "429_RATE_LIMIT":
-                print("   ⚠️ Limite raggiunto. Attesa 20 secondi...")
+                print(" Limite raggiunto. Attesa 20 secondi...")
                 time.sleep(20)
                 tentativi += 1
             elif "errore" in analisi:
-                print(f"   ❌ Errore API: {analisi['errore']}")
+                print(f" Errore API: {analisi['errore']}")
                 tentativi = 3 # Stop
             else:
-                # Aggiungiamo il riferimento per il controllo umano
                 analisi["testo_originale_ita"] = frase
                 risultati_finali.append(analisi)
                 successo = True
@@ -100,5 +95,5 @@ if __name__ == "__main__":
     with open(output_file, "w", encoding="utf-8") as out_file:
         json.dump(risultati_finali, out_file, indent=4, ensure_ascii=False)
 
-    print(f"\n✅ Analisi completata!")
-    print(f"📁 I risultati sono pronti in: {output_file}")
+    print(f"\nAnalisi completata!")
+    print(f"I risultati sono pronti in: {output_file}")
