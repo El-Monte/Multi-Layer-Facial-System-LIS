@@ -69,17 +69,31 @@
             {
                 "glossa": "MI",
                 "peso_llm": 0.5,
-                "blendshapes": {}
+                "blendshapes": {
+                    "browDownLeft": 0.3,
+                    "browDownRight": 0.3,
+                    "mouthFrownLeft": 0.2,
+                    "mouthFrownRight": 0.2
+                }
             },
             {
                 "glossa": "PIACERE",
                 "peso_llm": 0.8,
-                "blendshapes": {}
+                "blendshapes": {
+                    "browDownLeft": 0.3,
+                    "browDownRight": 0.3,
+                    "mouthFrownLeft": 0.2,
+                    "mouthFrownRight": 0.2
+                }
             },
             {
                 "glossa": "NON",
                 "peso_llm": 1.0,
                 "blendshapes": {
+                    "browDownLeft": 0.3,
+                    "browDownRight": 0.3,
+                    "mouthFrownLeft": 0.2,
+                    "mouthFrownRight": 0.2,
                     "eyeSquintLeft": 0.6,
                     "eyeSquintRight": 0.6
                 }
@@ -87,7 +101,12 @@
             {
                 "glossa": "NIENTE",
                 "peso_llm": 0.5,
-                "blendshapes": {}
+                "blendshapes": {
+                    "browDownLeft": 0.3,
+                    "browDownRight": 0.3,
+                    "mouthFrownLeft": 0.2,
+                    "mouthFrownRight": 0.2
+                }
             }
         ]
     },
@@ -170,19 +189,33 @@
             {
                 "glossa": "SORPRESA",
                 "peso_llm": 0.5,
-                "blendshapes": {}
+                "blendshapes": {
+                    "mouthSmileLeft": 0.4,
+                    "mouthSmileRight": 0.4,
+                    "cheekSquintLeft": 0.2,
+                    "cheekSquintRight": 0.2
+                }
             },
             {
                 "glossa": "BELLA",
                 "peso_llm": 0.9,
                 "blendshapes": {
+                    "mouthSmileLeft": 0.4,
+                    "mouthSmileRight": 0.4,
+                    "cheekSquintLeft": 0.2,
+                    "cheekSquintRight": 0.2,
                     "cheekPuff": 0.9
                 }
             },
             {
                 "glossa": "FARE",
                 "peso_llm": 0.8,
-                "blendshapes": {}
+                "blendshapes": {
+                    "mouthSmileLeft": 0.4,
+                    "mouthSmileRight": 0.4,
+                    "cheekSquintLeft": 0.2,
+                    "cheekSquintRight": 0.2
+                }
             }
         ]
     },
@@ -196,32 +229,55 @@
             {
                 "glossa": "TU",
                 "peso_llm": 0.5,
-                "blendshapes": {}
+                "blendshapes": {
+                    "browOuterUpLeft": 0.4,
+                    "browOuterUpRight": 0.4,
+                    "jawOpen": 0.1
+                }
             },
             {
                 "glossa": "STARE",
                 "peso_llm": 0.7,
-                "blendshapes": {}
+                "blendshapes": {
+                    "browOuterUpLeft": 0.4,
+                    "browOuterUpRight": 0.4,
+                    "jawOpen": 0.1
+                }
             },
             {
                 "glossa": "TUTTO",
                 "peso_llm": 0.5,
-                "blendshapes": {}
+                "blendshapes": {
+                    "browOuterUpLeft": 0.4,
+                    "browOuterUpRight": 0.4,
+                    "jawOpen": 0.1
+                }
             },
             {
                 "glossa": "QUESTO",
                 "peso_llm": 0.5,
-                "blendshapes": {}
+                "blendshapes": {
+                    "browOuterUpLeft": 0.4,
+                    "browOuterUpRight": 0.4,
+                    "jawOpen": 0.1
+                }
             },
             {
                 "glossa": "TEMPO",
                 "peso_llm": 0.5,
-                "blendshapes": {}
+                "blendshapes": {
+                    "browOuterUpLeft": 0.4,
+                    "browOuterUpRight": 0.4,
+                    "jawOpen": 0.1
+                }
             },
             {
                 "glossa": "DOVE",
                 "peso_llm": 1.0,
                 "blendshapes": {
+                    "browOuterUpLeft": 0.4,
+                    "browOuterUpRight": 0.4,
+                    "jawOpen": 0.1,
                     "browDownLeft": 1.0,
                     "browDownRight": 1.0,
                     "browInnerUp": 0.0
@@ -315,14 +371,21 @@
             {
                 "glossa": "MELA",
                 "peso_llm": 0.5,
-                "blendshapes": {}
+                "blendshapes": {
+                    "browDownLeft": 0.3,
+                    "browDownRight": 0.3,
+                    "mouthFrownLeft": 0.2,
+                    "mouthFrownRight": 0.2
+                }
             },
             {
                 "glossa": "MANGIARE",
                 "peso_llm": 0.8,
                 "blendshapes": {
-                    "browDownLeft": 0.8,
-                    "browDownRight": 0.8,
+                    "browDownLeft": 1.1,
+                    "browDownRight": 1.1,
+                    "mouthFrownLeft": 0.2,
+                    "mouthFrownRight": 0.2,
                     "browInnerUp": 0.0
                 }
             },
@@ -330,6 +393,10 @@
                 "glossa": "NON",
                 "peso_llm": 1.0,
                 "blendshapes": {
+                    "browDownLeft": 0.3,
+                    "browDownRight": 0.3,
+                    "mouthFrownLeft": 0.2,
+                    "mouthFrownRight": 0.2,
                     "eyeSquintLeft": 0.6,
                     "eyeSquintRight": 0.6
                 }
@@ -338,8 +405,10 @@
                 "glossa": "PERCHÉ",
                 "peso_llm": 1.0,
                 "blendshapes": {
-                    "browDownLeft": 1.0,
-                    "browDownRight": 1.0,
+                    "browDownLeft": 1.3,
+                    "browDownRight": 1.3,
+                    "mouthFrownLeft": 0.2,
+                    "mouthFrownRight": 0.2,
                     "browInnerUp": 0.0
                 }
             }
@@ -388,27 +457,51 @@
             {
                 "glossa": "TU",
                 "peso_llm": 0.5,
-                "blendshapes": {}
+                "blendshapes": {
+                    "browDownLeft": 0.3,
+                    "browDownRight": 0.3,
+                    "mouthFrownLeft": 0.2,
+                    "mouthFrownRight": 0.2
+                }
             },
             {
                 "glossa": "ARRABBIATO",
                 "peso_llm": 0.7,
-                "blendshapes": {}
+                "blendshapes": {
+                    "browDownLeft": 0.3,
+                    "browDownRight": 0.3,
+                    "mouthFrownLeft": 0.2,
+                    "mouthFrownRight": 0.2
+                }
             },
             {
                 "glossa": "CON",
                 "peso_llm": 0.0,
-                "blendshapes": {}
+                "blendshapes": {
+                    "browDownLeft": 0.3,
+                    "browDownRight": 0.3,
+                    "mouthFrownLeft": 0.2,
+                    "mouthFrownRight": 0.2
+                }
             },
             {
                 "glossa": "ME",
                 "peso_llm": 0.5,
-                "blendshapes": {}
+                "blendshapes": {
+                    "browDownLeft": 0.3,
+                    "browDownRight": 0.3,
+                    "mouthFrownLeft": 0.2,
+                    "mouthFrownRight": 0.2
+                }
             },
             {
                 "glossa": "NON",
                 "peso_llm": 1.0,
                 "blendshapes": {
+                    "browDownLeft": 0.3,
+                    "browDownRight": 0.3,
+                    "mouthFrownLeft": 0.2,
+                    "mouthFrownRight": 0.2,
                     "eyeSquintLeft": 0.6,
                     "eyeSquintRight": 0.6
                 }
@@ -417,6 +510,10 @@
                 "glossa": "SEI",
                 "peso_llm": 1.0,
                 "blendshapes": {
+                    "browDownLeft": 0.3,
+                    "browDownRight": 0.3,
+                    "mouthFrownLeft": 0.2,
+                    "mouthFrownRight": 0.2,
                     "browInnerUp": 1.0,
                     "browOuterUpLeft": 1.0,
                     "browOuterUpRight": 1.0
