@@ -5,40 +5,66 @@ BASE_DIR = Path(__file__).resolve().parent
 INPUT_FILE = BASE_DIR / "outputs" / "1_analisi_llm.json"
 OUTPUT_FILE = BASE_DIR / "outputs" / "2_blendshapes_frames.json"
 
-# --- DIZIONARIO CALIBRATO (Valori basati su dati reali estratti da MediaPipe) ---
+# --- DIZIONARIO FISSO LIS (Valori calibrati su dati empirici MediaPipe) ---
 LIS_TO_ARKIT_MAP = {
-    # Sintassi: WH-Question (sa)
-    # Abbiamo aggiornato browDown da 1.0 a 0.75 (media tra 0.74 e 0.77 del tutor)
-    "sa": {"browDownLeft": 0.75, "browDownRight": 0.75, "browInnerUp": 0.0},
+    # Sintassi: WH-Question (sa) - Basato su segno "CHI"
+    "sa": {
+        "browDownLeft": 0.84, 
+        "browDownRight": 0.84, 
+        "eyeSquintLeft": 0.53, 
+        "eyeSquintRight": 0.53
+    },
     
-    # Sintassi: Yes/No (ss) - Manteniamo 1.0 perché il sopracciglio deve alzarsi bene
-    "ss": {"browInnerUp": 1.0, "browOuterUpLeft": 1.0, "browOuterUpRight": 1.0},
+    # Sintassi: Yes/No (ss) - Manteniamo alti i valori per sollevamento
+    "ss": {
+        "browInnerUp": 0.90, 
+        "browOuterUpLeft": 0.90, 
+        "browOuterUpRight": 0.90
+    },
     
-    # Sintassi: Negazione (st)
-    # Abbiamo aggiornato eyeSquint da 0.6 a 0.4 (media dei valori reali)
-    "st": {"eyeSquintLeft": 0.4, "eyeSquintRight": 0.4},
+    # Sintassi: Negazione (st) - Basato su segno "NO"
+    "st": {
+        "mouthShrugLower": 0.70, 
+        "eyeSquintLeft": 0.32, 
+        "eyeSquintRight": 0.32
+    },
     
-    # Morfologia: Grande (gg)
-    "gg": {"cheekPuff": 1.0},
+    # Morfologia: Grande (gg) - Basato su segno "GRANDE"
+    "gg": {
+        "jawOpen": 0.33, 
+        "cheekPuff": 0.15 # Leggermente alzato per visibilità 3D
+    },
     
-    # Morfologia: Sottile (pl)
-    # Aggiornato mouthPucker da 0.5 a 0.8 (valore estratto dal video)
-    "pl": {"mouthRollUpper": 0.7, "mouthRollLower": 0.7, "mouthPucker": 0.8},
+    # Morfologia: Piccolo (pl) - Basato su segno "PICCOLO"
+    "pl": {
+        "browDownLeft": 0.90, 
+        "browDownRight": 0.90, 
+        "mouthShrugLower": 0.64, 
+        "mouthPucker": 0.26
+    },
     
-    "dl": {"jawOpen": 0.2, "mouthShrugLower": 0.8}
+    # Denti su labbro (sforzo)
+    "dl": {
+        "jawOpen": 0.2, 
+        "mouthShrugLower": 0.8
+    }
 }
 
-# --- DIZIONARIO FISSO (Mappatura Emozioni -> ARKit Blendshapes) ---
-# Nota: definisce le regole affettive (es. l'emozione ANGER impone na tensione di base al volto)
+# --- DIZIONARIO EMOZIONI (Fondo emotivo) ---
 EMO_TO_ARKIT_MAP = {
-    "ANGER": {"browDownLeft": 0.3, "browDownRight": 0.3, "mouthFrownLeft": 0.2, "mouthFrownRight": 0.2},
-    "JOY": {"mouthSmileLeft": 0.4, "mouthSmileRight": 0.4, "cheekSquintLeft": 0.2, "cheekSquintRight": 0.2},
-    "SADNESS": {"browInnerUp": 0.3, "mouthFrownLeft": 0.4, "mouthFrownRight": 0.4},
-    "SURPRISE": {"browOuterUpLeft": 0.4, "browOuterUpRight": 0.4, "jawOpen": 0.1},
-    "FEAR": {"browInnerUp": 0.4, "eyeWideLeft": 0.3, "eyeWideRight": 0.3},
+    "ANGER": {"browDownLeft": 0.4, "browDownRight": 0.4, "mouthFrownLeft": 0.3, "mouthFrownRight": 0.3},
+    "JOY": {"mouthSmileLeft": 0.5, "mouthSmileRight": 0.5, "cheekSquintLeft": 0.3, "cheekSquintRight": 0.3},
+    "SADNESS": {"browInnerUp": 0.4, "mouthFrownLeft": 0.5, "mouthFrownRight": 0.5},
+    "FEAR": {"browInnerUp": 0.5, "eyeWideLeft": 0.4, "eyeWideRight": 0.4},
+    # Sorpresa basata su dati reali estratti!
+    "SURPRISE": {
+        "browInnerUp": 0.95, 
+        "browOuterUpLeft": 0.95, 
+        "browOuterUpRight": 0.95, 
+        "jawOpen": 0.48
+    },
     "DISGUST": {"noseSneerLeft": 0.5, "noseSneerRight": 0.5, "mouthUpperUpLeft": 0.3, "mouthUpperUpRight": 0.3}
 }
-
 # Creazione di un nuovo dizionario partendo dall'emozione globale 
 def calcola_blendshapes_glossa(glossa_data, emo_globale):
     # Inizializziamo con i valori dell'emozione globale (il tono di base)
