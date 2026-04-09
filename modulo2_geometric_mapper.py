@@ -5,16 +5,26 @@ BASE_DIR = Path(__file__).resolve().parent
 INPUT_FILE = BASE_DIR / "outputs" / "1_analisi_llm.json"
 OUTPUT_FILE = BASE_DIR / "outputs" / "2_blendshapes_frames.json"
 
-# --- DIZIONARIO FISSO (Mappatura Tag LIS -> ARKit Blendshapes) ---
-# Nota: definisce le regole grammaticali (es. il tag sa deve attivare determinati blendshapes)
+# --- DIZIONARIO CALIBRATO (Valori basati su dati reali estratti da MediaPipe) ---
 LIS_TO_ARKIT_MAP = {
-    # Sintassi
-    "sa": {"browDownLeft": 1.0, "browDownRight": 1.0, "browInnerUp": 0.0},
+    # Sintassi: WH-Question (sa)
+    # Abbiamo aggiornato browDown da 1.0 a 0.75 (media tra 0.74 e 0.77 del tutor)
+    "sa": {"browDownLeft": 0.75, "browDownRight": 0.75, "browInnerUp": 0.0},
+    
+    # Sintassi: Yes/No (ss) - Manteniamo 1.0 perché il sopracciglio deve alzarsi bene
     "ss": {"browInnerUp": 1.0, "browOuterUpLeft": 1.0, "browOuterUpRight": 1.0},
-    "st": {"eyeSquintLeft": 0.6, "eyeSquintRight": 0.6},
-    # Morfologia
+    
+    # Sintassi: Negazione (st)
+    # Abbiamo aggiornato eyeSquint da 0.6 a 0.4 (media dei valori reali)
+    "st": {"eyeSquintLeft": 0.4, "eyeSquintRight": 0.4},
+    
+    # Morfologia: Grande (gg)
     "gg": {"cheekPuff": 1.0},
-    "pl": {"mouthRollUpper": 0.7, "mouthRollLower": 0.7, "mouthPucker": 0.5},
+    
+    # Morfologia: Sottile (pl)
+    # Aggiornato mouthPucker da 0.5 a 0.8 (valore estratto dal video)
+    "pl": {"mouthRollUpper": 0.7, "mouthRollLower": 0.7, "mouthPucker": 0.8},
+    
     "dl": {"jawOpen": 0.2, "mouthShrugLower": 0.8}
 }
 
@@ -25,7 +35,8 @@ EMO_TO_ARKIT_MAP = {
     "JOY": {"mouthSmileLeft": 0.4, "mouthSmileRight": 0.4, "cheekSquintLeft": 0.2, "cheekSquintRight": 0.2},
     "SADNESS": {"browInnerUp": 0.3, "mouthFrownLeft": 0.4, "mouthFrownRight": 0.4},
     "SURPRISE": {"browOuterUpLeft": 0.4, "browOuterUpRight": 0.4, "jawOpen": 0.1},
-    "FEAR": {"browInnerUp": 0.4, "eyeWideLeft": 0.3, "eyeWideRight": 0.3}
+    "FEAR": {"browInnerUp": 0.4, "eyeWideLeft": 0.3, "eyeWideRight": 0.3},
+    "DISGUST": {"noseSneerLeft": 0.5, "noseSneerRight": 0.5, "mouthUpperUpLeft": 0.3, "mouthUpperUpRight": 0.3}
 }
 
 # Creazione di un nuovo dizionario partendo dall'emozione globale 

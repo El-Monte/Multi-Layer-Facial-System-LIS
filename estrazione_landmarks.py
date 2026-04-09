@@ -7,8 +7,8 @@ from mediapipe.tasks.python import vision
 
 # 1. Configurazione: ASSICURATI DI AVERE IL FILE 'face_landmarker.task' nella cartella principale
 MODEL_PATH = 'face_landmarker.task'
-VIDEO_PATH = 'calibrazione/video_raw/grande_lis.mp4'
-OUTPUT_PATH = 'calibrazione/landmarks_extracted/grande_lis.json'
+VIDEO_PATH = 'calibrazione/video_raw/sorpresa_lis.mp4'
+OUTPUT_PATH = 'calibrazione/landmarks_extracted/sorpresa_lis.json'
 
 # Creazione cartella output se non esiste
 os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
@@ -40,7 +40,7 @@ with vision.FaceLandmarker.create_from_options(options) as landmarker:
         if results.face_landmarks:
             for face_landmarks in results.face_landmarks:
                 # Trasformiamo i landmark in una lista di coordinate
-                landmarks = [{"x": lm.x, "y": lm.y, "z": lm.z} for lm in face_landmarks]
+                landmarks = [{"x": lm.x, "y": lm.y, "z": lm.z} for lm in face_landmarks] #qui indichiamo che siamo interessati solo ai landmarks del volto
                 
                 # Salviamo i blendshapes
                 blendshapes = []
