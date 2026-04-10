@@ -1,34 +1,59 @@
 import json
 
-def genera_timeline(dataset_mappato, fps=24, durata_per_glossa_sec=1.5):
-    timeline = []
+# Lista completa delle 52 blendshapes ARKit
+ALL_BS_KEYS = [
+    "browDownLeft", "browDownRight", "browInnerUp", "browOuterUpLeft", "browOuterUpRight",
+    "cheekPuff", "cheekSquintLeft", "cheekSquintRight", "eyeBlinkLeft", "eyeBlinkRight",
+    "eyeLookDownLeft", "eyeLookDownRight", "eyeLookInLeft", "eyeLookInRight",
+    "eyeLookOutLeft", "eyeLookOutRight", "eyeLookUpLeft", "eyeLookUpRight",
+    "eyeSquintLeft", "eyeSquintRight", "eyeWideLeft", "eyeWideRight",
+    "jawForward", "jawLeft", "jawOpen", "jawRight", "mouthClose", "mouthDimpleLeft",
+    "mouthDimpleRight", "mouthFrownLeft", "mouthFrownRight", "mouthFunnel",
+    "mouthLeft", "mouthLowerDownLeft", "mouthLowerDownRight", "mouthPressLeft",
+    "mouthPressRight", "mouthPucker", "mouthRight", "mouthRollLower", "mouthRollUpper",
+    "mouthShrugLower", "mouthShrugUpper", "mouthSmileLeft", "mouthSmileRight",
+    "mouthStretchLeft", "mouthStretchRight", "mouthUpperUpLeft", "mouthUpperUpRight",
+    "noseSneerLeft", "noseSneerRight"
+]
+
+def smoothstep(t):
+    return t * t * (3 - 2 * t)
+
+def lerp(start, end, t):
+    return start + (end - start) * t
+LOOKAHEAD = 5 # Il viso inizia l'espressione 5 frame prima del segno
+def genera_timeline(dataset_mappato):
+    timeline_finale = []
     
+    # Stato iniziale: neutro (tutto a 0)
+    current_bs = {key: 0.0 for key in ALL_BS_KEYS}
+
     for frase in dataset_mappato:
-        frame_totali_frase = []
         for glossa in frase["sequenza_animazione"]:
-            # Calcoliamo quanti frame deve durare questa glossa
-            num_frame = int(fps * durata_per_glossa_sec)
+            target_bs = glossa["blendshapes"]
+            peso = glossa.get("peso_llm", 0.5)
+            num_frames = int(5 + (peso * 20))
             
-            # Qui creeremmo l'interpolazione (le sfumature)
-            for i in range(num_frame):
-                frame_totali_frase.append({
-                    "frame": len(frame_totali_frase),
-                    "blendshapes": glossa["blendshapes"] # In futuro qui applicheremo l'interpolazione
-                })
-        
-        timeline.append({
-            "ita": frase["testo_originale_ita"],
-            "frames": frame_totali_frase
-        })
-    return timeline
+            for i in range(num_frames):
+                t = smoothstep(i / num_frames)
+                frame_data = {}
+                
+                # Applichiamo l'interpolazione su TUTTE le 52 chiavi
+                for key in ALL_BS_KEYS:
+                    start_val = current_bs.get(key, 0.0)
+                    end_val = target_bs.get(key, 0.0) # Se non c'è nel target, è 0.0
+                    frame_data[key] = round(lerp(start_val, end_val, t), 3)
+                
+                timeline_finale.append({"frame": len(timeline_finale), "blendshapes": frame_data})
+                current_bs = frame_data # Aggiorniamo la memoria per il prossimo frame
 
-# Eseguiamo
-with open("outputs/2_blendshapes_frames.json", "r", encoding="utf-8") as f:
-    data = json.load(f)
+    return timeline_finale
 
-timeline_animazione = genera_timeline(data)
+# Carica ed esegui
+with open("outputs/2_blendshapes_frames.json", "r") as f:
+    dataset = json.load(f)
 
-with open("outputs/3_timeline_animazione.json", "w", encoding="utf-8") as out:
-    json.dump(timeline_animazione, out, indent=4)
+timeline = genera_timeline(dataset)
 
-print("Timeline creata con successo in outputs/3_timeline_animazione.json")
+with open("outputs/3_timeline_animazione.json", "w") as f:
+    json.dump(timeline, f, indent=4)
