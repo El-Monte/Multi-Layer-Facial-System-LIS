@@ -7,9 +7,9 @@ from mediapipe.tasks.python import vision
 
 # 1. Configurazione: ASSICURATI DI AVERE IL FILE 'face_landmarker.task' nella cartella principale
 MODEL_PATH = 'face_landmarker.task'
-VIDEO_PATH = 'calibrazione/video_raw/sorpresa_lis.mp4'
-OUTPUT_PATH = 'calibrazione/landmarks_extracted/sorpresa_lis.json'
-
+VIDEO_PATH = 'calibrazione/video_raw/prima_lis.mp4'
+OUTPUT_PATH = 'calibrazione/landmarks_extracted/prima_lis.json'
+    
 # Creazione cartella output se non esiste
 os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
 

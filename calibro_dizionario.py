@@ -14,7 +14,7 @@ def calcola_massimi(json_path):
     
     return massimi
 
-# Eseguiamo per il segno "GRANDE"
-valori_reali = calcola_massimi("calibrazione/landmarks_extracted/sorpresa_lis.json")
+# Eseguiamo per il segno ""
+valori_reali = calcola_massimi("calibrazione/landmarks_extracted/prima_lis.json")
 print("Valori massimi rilevati dal segnante esperto:")
 print(json.dumps(valori_reali, indent=4))

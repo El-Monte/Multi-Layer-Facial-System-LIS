@@ -7,7 +7,9 @@ OUTPUT_FILE = BASE_DIR / "outputs" / "2_blendshapes_frames.json"
 
 # --- DIZIONARIO FISSO LIS (Valori calibrati su dati empirici MediaPipe) ---
 LIS_TO_ARKIT_MAP = {
-    # Sintassi: WH-Question (sa) - Basato su segno "CHI"
+    # 1. DOMINIO SINTATTICO (Tipi di frase)
+    
+    # WH-Question (sa) - Calibrato su segno "CHI"
     "sa": {
         "browDownLeft": 0.84, 
         "browDownRight": 0.84, 
@@ -15,38 +17,77 @@ LIS_TO_ARKIT_MAP = {
         "eyeSquintRight": 0.53
     },
     
-    # Sintassi: Yes/No (ss) - Manteniamo alti i valori per sollevamento
+    # Yes/No Question (ss) - Manteniamo alti i valori per sollevamento estremo
     "ss": {
         "browInnerUp": 0.90, 
         "browOuterUpLeft": 0.90, 
         "browOuterUpRight": 0.90
     },
     
-    # Sintassi: Negazione (st) - Basato su segno "NO"
+    # Negazione (st) - Calibrato su segno "NO"
     "st": {
-        "mouthShrugLower": 0.70, 
+        "mouthShrugLower": 0.70, # Il labbro inferiore partecipa attivamente alla negazione
         "eyeSquintLeft": 0.32, 
         "eyeSquintRight": 0.32
     },
+
+    # 2. DOMINIO MORFOLOGICO (Classificatori)
     
-    # Morfologia: Grande (gg) - Basato su segno "GRANDE"
+    # Classificatore Grande (gg) - Calibrato su segno "GRANDE"
     "gg": {
         "jawOpen": 0.33, 
-        "cheekPuff": 0.15 # Leggermente alzato per visibilità 3D
+        "cheekPuff": 0.15 # Valore reale bassissimo, enfasi spostata sull'apertura mascellare
     },
     
-    # Morfologia: Piccolo (pl) - Basato su segno "PICCOLO"
+    # Classificatore Piccolo/Sottile (pl) - Calibrato su segno "PICCOLO"
     "pl": {
-        "browDownLeft": 0.90, 
+        "browDownLeft": 0.90,   # Sguardo di estrema concentrazione/precisione
         "browDownRight": 0.90, 
         "mouthShrugLower": 0.64, 
         "mouthPucker": 0.26
     },
     
-    # Denti su labbro (sforzo)
+    # Sforzo / Denti su labbro (dl)
     "dl": {
-        "jawOpen": 0.2, 
-        "mouthShrugLower": 0.8
+        "jawOpen": 0.20, 
+        "mouthShrugLower": 0.80
+    },
+
+    # 3. DOMINIO PRAGMATICO E DISCORSIVO (Flusso conversazionale)
+
+    # Focus / Contrasto (foc) - Calibrato su segno "INVECE"
+    "foc": {
+        "mouthShrugLower": 0.98, # Tensione massima mai registrata nel labbro inferiore!
+        "browDownLeft": 0.82,    # Media tra 0.76 e 0.87
+        "browDownRight": 0.82,
+        "mouthPressLeft": 0.18,  # Labbra pressate per indicare contrapposizione
+        "mouthPressRight": 0.18
+    },
+
+    # Imperativo / Ordine (imp) - Calibrato su segno "ASPETTA"
+    "imp": {
+        "browDownLeft": 0.82,
+        "browDownRight": 0.82,
+        "mouthPressLeft": 0.44,  # Media tra 0.51 e 0.37 (Labbra serrate con forza)
+        "mouthPressRight": 0.44,
+        "eyeSquintLeft": 0.46,   # Sguardo autoritario
+        "eyeSquintRight": 0.46
+    },
+
+    # Topic Marking (top) - Calibrato su segno "LIBRO"
+    "top": {
+        "browInnerUp": 0.94,     # Sollevamento pressoché totale per isolare l'argomento
+        "browOuterUpLeft": 0.97, 
+        "browOuterUpRight": 0.97
+    },
+
+    # Marcatore Temporale (tmp) - Calibrato su segno "PRIMA/IERI"
+    "tmp": {
+        "browDownLeft": 0.67,    # Media tra 0.60 e 0.73
+        "browDownRight": 0.67,
+        "mouthShrugLower": 0.82,
+        "eyeLookInRight": 0.62,  # SCOPERTA: Tracciamento dello sguardo verso il "passato" (linea temporale LIS)
+        "eyeLookOutLeft": 0.60
     }
 }
 
