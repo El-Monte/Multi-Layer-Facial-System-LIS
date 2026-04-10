@@ -107,13 +107,30 @@ EMO_TO_ARKIT_MAP = {
     "DISGUST": {"noseSneerLeft": 0.5, "noseSneerRight": 0.5, "mouthUpperUpLeft": 0.3, "mouthUpperUpRight": 0.3}
 }
 # Creazione di un nuovo dizionario partendo dall'emozione globale 
+# Aggiungi questa costante all'inizio del file
+NEUTRAL_BASE = {
+    "browDownLeft": 0.35,  # Valore medio di riposo estratto dal video
+    "browDownRight": 0.35,
+    "mouthFrownLeft": 0.25, # Esempio di tono neutro della bocca
+    "mouthFrownRight": 0.25
+    # Aggiungi qui le altre blendshape che vedi avere un valore di base nel JSON
+}
+
 def calcola_blendshapes_glossa(glossa_data, emo_globale):
-    # Inizializziamo con i valori dell'emozione globale (il tono di base)
-    blendshapes_attivi = EMO_TO_ARKIT_MAP.get(emo_globale, {}).copy()
+    # INIZIALIZZAZIONE: Invece di partire da 0, partiamo dalla base neutra
+    blendshapes_attivi = NEUTRAL_BASE.copy()
     
-    # Ora sommiamo i contributi grammaticali
+    # Aggiungiamo l'emozione globale (il tono di base)
+    emo_data = EMO_TO_ARKIT_MAP.get(emo_globale, {})
+    for bs, val in emo_data.items():
+        blendshapes_attivi[bs] = round(blendshapes_attivi.get(bs, 0) + val, 3)
+    
+    # Ora sommiamo i contributi grammaticali (il resto del codice rimane uguale)
     peso_corrente = glossa_data.get("peso", 1.0)
     
+    # Sintassi e Morfologia...
+    # (Tutto il resto della funzione resta invariato)
+    return blendshapes_attivi
     # Sintassi
     if "sint" in glossa_data and glossa_data["sint"] in LIS_TO_ARKIT_MAP:
         for bs_name, bs_max_val in LIS_TO_ARKIT_MAP[glossa_data["sint"]].items():
@@ -129,16 +146,7 @@ def calcola_blendshapes_glossa(glossa_data, emo_globale):
             
     return blendshapes_attivi
 
-def esegui_mappatura():
-    if not INPUT_FILE.exists():
-        print(f"ERRORE: Non trovo il file {INPUT_FILE}. Esegui prima il Modulo 1.")
-        return
 
-    with open(INPUT_FILE, "r", encoding="utf-8") as f:
-        dataset_llm = json.load(f)
-
-    dataset_mappato =[]
-    
 def esegui_mappatura():
     if not INPUT_FILE.exists():
         print(f"ERRORE: Non trovo il file {INPUT_FILE}. Esegui prima il Modulo 1.")
@@ -165,6 +173,7 @@ def esegui_mappatura():
             nuova_glossa = {
                 "glossa": glossa["p"],
                 "peso_llm": glossa.get("peso", 1.0),
+                "durata_frame": glossa.get("durata_frame", 24), 
                 "blendshapes": calcola_blendshapes_glossa(glossa, emo_globale)
             }
             frase_mappata["sequenza_animazione"].append(nuova_glossa)
