@@ -6,6 +6,29 @@
         },
         "sequenza": [
             {
+                "p": "TU",
+                "peso": 0.5
+            },
+            {
+                "p": "ESSERE",
+                "sint": "sa",
+                "peso": 0.8
+            },
+            {
+                "p": "CHI",
+                "sint": "sa",
+                "peso": 1.0
+            }
+        ],
+        "testo_originale_ita": "Chi sei?"
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "wh_question"
+        },
+        "sequenza": [
+            {
                 "p": "VASO",
                 "peso": 0.5
             },
@@ -143,8 +166,7 @@
             },
             {
                 "p": "BELLA",
-                "morf": "gg",
-                "peso": 0.9
+                "peso": 0.5
             },
             {
                 "p": "FARE",
@@ -164,8 +186,8 @@
                 "peso": 0.5
             },
             {
-                "p": "STARE",
-                "peso": 0.7
+                "p": "STATO",
+                "peso": 0.5
             },
             {
                 "p": "TUTTO",
@@ -209,7 +231,7 @@
     {
         "metadata": {
             "emo_globale": "NEUTRAL",
-            "tipo_frase": "imperative"
+            "tipo_frase": "imperativo"
         },
         "sequenza": [
             {
@@ -219,10 +241,6 @@
             {
                 "p": "FARE",
                 "peso": 0.7
-            },
-            {
-                "p": "PER FAVORE",
-                "peso": 0.3
             }
         ],
         "testo_originale_ita": "Stai calmo, per favore."
@@ -348,7 +366,7 @@
     {
         "metadata": {
             "emo_globale": "NEUTRAL",
-            "tipo_frase": "declarative"
+            "tipo_frase": "simple_statement"
         },
         "sequenza": [
             {
