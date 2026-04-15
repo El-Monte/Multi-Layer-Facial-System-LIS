@@ -8,9 +8,9 @@ from mediapipe.tasks.python import vision
 # --- CONFIGURAZIONE PER IL TUO PC ---
 MODEL_PATH = 'face_landmarker.task'
 # Il tuo percorso reale trovato col debug:
-VIDEO_PATH = 'calibrazione/video_raw/chi_sei_lis.mp4' 
+VIDEO_PATH = 'calibrazione/video_raw/aspetta!_lis.mp4' 
 # Salviamo il ground truth nella cartella dedicata
-OUTPUT_PATH = 'calibrazione/ground_truth/chi_sei_lis_reale.json'
+OUTPUT_PATH = 'calibrazione/ground_truth/aspetta!_lis.json'
 
 # Crea la cartella se non esiste
 os.makedirs('calibrazione/ground_truth', exist_ok=True)
@@ -41,7 +41,7 @@ with vision.FaceLandmarker.create_from_options(options) as landmarker:
         results = landmarker.detect_for_video(mp_image, timestamp_ms)
         
         if results.face_blendshapes:
-            bs_dict = {bs.category_name: round(bs.score, 3) for bs in results.face_blendshapes[0]}
+            bs_dict = {bs.category_name: round(bs.score, 3) for bs in results.face_blendshapes[0]} ## Prende i pixel del video, identifica i punti (Landmarks), e poi applica una matrice di trasformazione (appresa durante l'addestramento) che mappa quei Landmark in 52 valori numerici.
             data.append({"frame": frame_count, "blendshapes": bs_dict})
             
             if frame_count % 30 == 0:

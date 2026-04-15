@@ -2,6 +2,19 @@
     {
         "metadata": {
             "emo_globale": "NEUTRAL",
+            "tipo_frase": "imperative"
+        },
+        "sequenza": [
+            {
+                "p": "ASPETTARE",
+                "peso": 0.7
+            }
+        ],
+        "testo_originale_ita": "Aspetta!"
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
             "tipo_frase": "wh_question"
         },
         "sequenza": [
@@ -13,11 +26,6 @@
                 "p": "ESSERE",
                 "sint": "sa",
                 "peso": 0.8
-            },
-            {
-                "p": "CHI",
-                "sint": "sa",
-                "peso": 1.0
             }
         ],
         "testo_originale_ita": "Chi sei?"
@@ -69,7 +77,7 @@
     },
     {
         "metadata": {
-            "emo_globale": "ANGER",
+            "emo_globale": "SADNESS",
             "tipo_frase": "esclamativa"
         },
         "sequenza": [
@@ -84,12 +92,12 @@
             {
                 "p": "NON",
                 "sint": "st",
-                "emo": "ANGER",
+                "emo": "SADNESS",
                 "peso": 1.0
             },
             {
                 "p": "NIENTE",
-                "peso": 0.5
+                "peso": 0.6
             }
         ],
         "testo_originale_ita": "Non mi piace per niente!"
@@ -145,11 +153,13 @@
         "sequenza": [
             {
                 "p": "STUDIARE",
-                "peso": 0.5
+                "peso": 0.7,
+                "durata_frame": 30
             },
             {
                 "p": "CAPIRE",
-                "peso": 0.5
+                "peso": 0.8,
+                "durata_frame": 30
             }
         ],
         "testo_originale_ita": "Se studi, allora capirai."
@@ -166,11 +176,15 @@
             },
             {
                 "p": "BELLA",
-                "peso": 0.5
+                "peso": 0.6
             },
             {
                 "p": "FARE",
                 "peso": 0.8
+            },
+            {
+                "p": "TU",
+                "peso": 0.5
             }
         ],
         "testo_originale_ita": "Che bella sorpresa mi hai fatto!"
@@ -239,8 +253,12 @@
                 "peso": 0.5
             },
             {
-                "p": "FARE",
+                "p": "STARE",
                 "peso": 0.7
+            },
+            {
+                "p": "PER FAVORE",
+                "peso": 0.6
             }
         ],
         "testo_originale_ita": "Stai calmo, per favore."
@@ -257,7 +275,7 @@
             },
             {
                 "p": "MACCHINA",
-                "peso": 0.5
+                "peso": 0.6
             },
             {
                 "p": "NUOVO",
@@ -265,14 +283,15 @@
             },
             {
                 "p": "COMPRARE",
-                "peso": 0.8
+                "peso": 0.8,
+                "sint": "ss"
             }
         ],
         "testo_originale_ita": "Domani compro una macchina nuova."
     },
     {
         "metadata": {
-            "emo_globale": "ANGER",
+            "emo_globale": "SADNESS",
             "tipo_frase": "wh_question"
         },
         "sequenza": [
@@ -283,19 +302,19 @@
             {
                 "p": "MANGIARE",
                 "sint": "sa",
-                "emo": "ANGER",
+                "emo": "SADNESS",
                 "peso": 0.8
             },
             {
                 "p": "NON",
                 "sint": "st",
-                "emo": "ANGER",
+                "emo": "SADNESS",
                 "peso": 1.0
             },
             {
                 "p": "PERCHÉ",
                 "sint": "sa",
-                "emo": "ANGER",
+                "emo": "SADNESS",
                 "peso": 1.0
             }
         ],
@@ -339,7 +358,7 @@
             },
             {
                 "p": "ARRABBIATO",
-                "peso": 0.7
+                "peso": 0.8
             },
             {
                 "p": "CON",
@@ -366,28 +385,34 @@
     {
         "metadata": {
             "emo_globale": "NEUTRAL",
-            "tipo_frase": "simple_statement"
+            "tipo_frase": "declarative"
         },
         "sequenza": [
             {
                 "p": "ANNO",
-                "peso": 0.5
+                "peso": 0.5,
+                "durata_frame": 30
             },
             {
                 "p": "SCORSO",
-                "peso": 0.5
+                "peso": 0.5,
+                "durata_frame": 30
             },
             {
                 "p": "LIBRO",
-                "peso": 0.5
+                "peso": 0.5,
+                "durata_frame": 30
             },
             {
                 "p": "NOIOSO",
-                "peso": 0.5
+                "morf": "pl",
+                "peso": 0.7,
+                "durata_frame": 30
             },
             {
                 "p": "LEGGERE",
-                "peso": 0.8
+                "peso": 0.8,
+                "durata_frame": 35
             }
         ],
         "testo_originale_ita": "L'anno scorso ho letto un libro noioso."

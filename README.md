@@ -1,21 +1,21 @@
-# LIS-Agent: Pipeline Text-to-Sign (NLP to 3D-Facial-Animation)
+# Pipeline Text-to-LIS: Traduzione Automatica e Animazione 3D
 
-## Obiettivo
-Creazione di una pipeline end-to-end per la traduzione di frasi in italiano in **GLOSSE LIS** e la generazione automatica di **Marker Non-Manual (NMM)** per l'animazione facciale 3D basata su standard ARKit/MediaPipe.
+Progetto di tesi magistrale per la traduzione automatica da Italiano a Lingua dei Segni Italiana (LIS), con generazione procedurale di animazioni facciali 3D basate su standard ARKit.
 
 ## Architettura del Sistema
-Il progetto è suddiviso in due moduli distinti per garantire modularità e tracciabilità linguistica:
+La pipeline è suddivisa in tre moduli principali che trasformano il testo in una sequenza temporale di Blendshapes:
 
-1.  **Modulo 1 (NLP/LLM Agent):**
-    - Utilizza `GPT-4o` con un sistema di regole rigorose basato sulla grammatica di *Branchini & Mantovan*.
-    - **Funzionalità:** Ristrutturazione sintattica (SOV, WH-final), eliminazione di morfemi superflui e assegnazione di pesi espressivi (0.0 - 1.0) per ogni glossa.
-    - **Output:** JSON strutturato e "Sparse" (ottimizzato).
+1.  **Modulo 1 (NLP Agent):** Utilizza GPT-4o per l'analisi sintattica (grammatica Branchini & Mantovan) e semantica. Output: JSON con glosse, marcatori NMM (Non-Manual Markers) e pesi di enfasi.
+2.  **Modulo 2 (Geometric Mapper):** Motore procedurale che mappa i tag linguistici in 52 Blendshapes ARKit. Utilizza range dinamici (min/max) calibrati su dati biometrici reali.
+3.  **Modulo 3 (Timeline Generator):** Trasforma le pose statiche in una serie temporale (24 fps). Utilizza una funzione Sigmoide per modellare l'inerzia muscolare e introduce un jitter stocastico per simulare la naturale instabilità del volto umano.
 
-2.  **Modulo 2 (Geometric Mapper):**
-    - Traduce i marker linguistici (`sint`, `morf`) in parametri biometrici **ARKit Blendshapes**.
-    - **Logica:** Approccio deterministico basato su un dizionario di mappatura (`LIS_TO_ARKIT_MAP`) che applica correzioni Delta rispetto alla posizione neutra, pesate in base all'intensità estratta dal Modulo 1.
+## Validazione Empirica
+Il sistema è validato tramite confronto biometrico:
+- **Ground Truth:** Dataset di video di segnanti esperti analizzati tramite MediaPipe FaceLandmarker.
+- **Metrica:** Calcolo dell'Errore Quadratico Medio (MSE) tra la curva di attivazione sintetica (Pipeline) e quella reale (Esperto).
 
-## Key Features
-- **Tracciabilità:** Ogni movimento facciale è riconducibile a una regola grammaticale precisa.
-- **Parametrizzazione:** Il sistema non è binario (on/off), ma utilizza pesi continui per gestire l'enfasi espressiva.
-- **Standardizzazione:** Output compatibile con i 52 Blendshapes standard ARKit, pronto per l'integrazione in Unity/Unreal/Blender.
+## Setup e Requisiti
+- Python 3.11+
+- MediaPipe Tasks (FaceLandmarker)
+- OpenAI API (GPT-4o)
+- OpenCV (per elaborazione video)

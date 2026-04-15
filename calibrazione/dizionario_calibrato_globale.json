@@ -1,0 +1,210 @@
+{
+    "_neutral": {
+        "min": 0.0,
+        "max": 0.0
+    },
+    "browDownLeft": {
+        "min": 0.0,
+        "max": 0.87
+    },
+    "browDownRight": {
+        "min": 0.0,
+        "max": 0.86
+    },
+    "browInnerUp": {
+        "min": 0.0,
+        "max": 0.961
+    },
+    "browOuterUpLeft": {
+        "min": 0.0,
+        "max": 0.975
+    },
+    "browOuterUpRight": {
+        "min": 0.0,
+        "max": 0.968
+    },
+    "cheekPuff": {
+        "min": 0.0,
+        "max": 0.001
+    },
+    "cheekSquintLeft": {
+        "min": 0.0,
+        "max": 0.0
+    },
+    "cheekSquintRight": {
+        "min": 0.0,
+        "max": 0.0
+    },
+    "eyeBlinkLeft": {
+        "min": 0.002,
+        "max": 0.879
+    },
+    "eyeBlinkRight": {
+        "min": 0.001,
+        "max": 0.784
+    },
+    "eyeLookDownLeft": {
+        "min": 0.012,
+        "max": 0.959
+    },
+    "eyeLookDownRight": {
+        "min": 0.008,
+        "max": 0.955
+    },
+    "eyeLookInLeft": {
+        "min": 0.0,
+        "max": 0.163
+    },
+    "eyeLookInRight": {
+        "min": 0.015,
+        "max": 0.877
+    },
+    "eyeLookOutLeft": {
+        "min": 0.035,
+        "max": 0.883
+    },
+    "eyeLookOutRight": {
+        "min": 0.002,
+        "max": 0.218
+    },
+    "eyeLookUpLeft": {
+        "min": 0.001,
+        "max": 0.398
+    },
+    "eyeLookUpRight": {
+        "min": 0.0,
+        "max": 0.425
+    },
+    "eyeSquintLeft": {
+        "min": 0.014,
+        "max": 0.672
+    },
+    "eyeSquintRight": {
+        "min": 0.008,
+        "max": 0.662
+    },
+    "eyeWideLeft": {
+        "min": 0.0,
+        "max": 0.253
+    },
+    "eyeWideRight": {
+        "min": 0.0,
+        "max": 0.393
+    },
+    "jawForward": {
+        "min": 0.0,
+        "max": 0.002
+    },
+    "jawLeft": {
+        "min": 0.0,
+        "max": 0.021
+    },
+    "jawOpen": {
+        "min": 0.001,
+        "max": 0.627
+    },
+    "jawRight": {
+        "min": 0.0,
+        "max": 0.102
+    },
+    "mouthClose": {
+        "min": 0.0,
+        "max": 0.034
+    },
+    "mouthDimpleLeft": {
+        "min": 0.0,
+        "max": 0.202
+    },
+    "mouthDimpleRight": {
+        "min": 0.0,
+        "max": 0.1
+    },
+    "mouthFrownLeft": {
+        "min": 0.0,
+        "max": 0.452
+    },
+    "mouthFrownRight": {
+        "min": 0.0,
+        "max": 0.447
+    },
+    "mouthFunnel": {
+        "min": 0.0,
+        "max": 0.045
+    },
+    "mouthLeft": {
+        "min": 0.0,
+        "max": 0.195
+    },
+    "mouthLowerDownLeft": {
+        "min": 0.0,
+        "max": 0.285
+    },
+    "mouthLowerDownRight": {
+        "min": 0.0,
+        "max": 0.397
+    },
+    "mouthPressLeft": {
+        "min": 0.001,
+        "max": 0.687
+    },
+    "mouthPressRight": {
+        "min": 0.001,
+        "max": 0.588
+    },
+    "mouthPucker": {
+        "min": 0.0,
+        "max": 0.925
+    },
+    "mouthRight": {
+        "min": 0.0,
+        "max": 0.006
+    },
+    "mouthRollLower": {
+        "min": 0.003,
+        "max": 0.531
+    },
+    "mouthRollUpper": {
+        "min": 0.001,
+        "max": 0.585
+    },
+    "mouthShrugLower": {
+        "min": 0.0,
+        "max": 0.972
+    },
+    "mouthShrugUpper": {
+        "min": 0.001,
+        "max": 0.553
+    },
+    "mouthSmileLeft": {
+        "min": 0.0,
+        "max": 0.291
+    },
+    "mouthSmileRight": {
+        "min": 0.0,
+        "max": 0.174
+    },
+    "mouthStretchLeft": {
+        "min": 0.0,
+        "max": 0.294
+    },
+    "mouthStretchRight": {
+        "min": 0.0,
+        "max": 0.119
+    },
+    "mouthUpperUpLeft": {
+        "min": 0.0,
+        "max": 0.265
+    },
+    "mouthUpperUpRight": {
+        "min": 0.0,
+        "max": 0.206
+    },
+    "noseSneerLeft": {
+        "min": 0.0,
+        "max": 0.0
+    },
+    "noseSneerRight": {
+        "min": 0.0,
+        "max": 0.0
+    }
+}
