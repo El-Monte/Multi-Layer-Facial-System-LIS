@@ -8,9 +8,9 @@ from mediapipe.tasks.python import vision
 # --- CONFIGURAZIONE PER IL TUO PC ---
 MODEL_PATH = 'face_landmarker.task'
 # Il tuo percorso reale trovato col debug:
-VIDEO_PATH = 'calibrazione/video_raw/aspetta!_lis.mp4' 
+VIDEO_PATH = 'calibrazione/video_raw/ieri_lis.mp4' 
 # Salviamo il ground truth nella cartella dedicata
-OUTPUT_PATH = 'calibrazione/ground_truth/aspetta!_lis.json'
+OUTPUT_PATH = 'calibrazione/ground_truth/ieri_lis.json'
 
 # Crea la cartella se non esiste
 os.makedirs('calibrazione/ground_truth', exist_ok=True)

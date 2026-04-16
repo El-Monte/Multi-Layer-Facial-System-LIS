@@ -1,51 +1,59 @@
 import json
 import matplotlib.pyplot as plt
 import numpy as np
-import csv
 import os
+from pathlib import Path
 
 def load_json(path):
     with open(path, 'r', encoding='utf-8') as f:
         return json.load(f)
 
-# 1. Carica i file
-# Assicurati che i percorsi siano corretti per il tuo PC
-pipeline_data = load_json('outputs/3_timeline_animazione.json')
-real_data = load_json('calibrazione/ground_truth/aspetta!_lis.json')
+# Configurazione percorsi
+BASE_DIR = Path(__file__).resolve().parent
+PIPELINE_FILE = BASE_DIR / "outputs" / "3_timeline_animazione.json"
+GT_DIR = BASE_DIR / "calibrazione" / "ground_truth"
 
-# 2. Scegliamo la blendshape (es. browDownLeft)
-bs_name = "browInnerUp"
+def esegui_confronto():
+    # 1. Carica Pipeline
+    pipeline_data = load_json(PIPELINE_FILE)
+    glosse_sintetiche = sorted(list(set(f.get('glossa') for f in pipeline_data)))
+    
+    # 2. Mostra opzioni all'utente
+    print("\n--- VALIDATORE SMART ---")
+    print("Glosse prodotte dalla tua pipeline:", glosse_sintetiche)
+    target_glossa = input("Quale glossa vuoi analizzare? (es. GRANDE): ").upper()
+    
+    # 3. Trova file Ground Truth
+    files_reali = [f for f in os.listdir(GT_DIR) if f.endswith(".json")]
+    print("\nFile reali (Ground Truth) disponibili:", files_reali)
+    gt_file_name = input("Copia e incolla il nome del file reale da usare: ")
+    real_data = load_json(GT_DIR / gt_file_name)
 
-# 3. Estraiamo i valori
-# Nota: il file dell'esperto ha valori bs.score, il nostro JSON ha valori fissi
-pipeline_vals = [f['blendshapes'].get(bs_name, 0.0) for f in pipeline_data]
-real_vals = [f['blendshapes'].get(bs_name, 0.0) for f in real_data]
+    # 4. Scelta Blendshape
+    bs_name = input("\nQuale blendshape vuoi confrontare? (default: browDownLeft): ") or "browDownLeft"
 
-# 4. Sincronizzazione (Normalizzazione)
-# Tagliamo alla lunghezza del più corto per confrontare frame per frame
-min_len = min(len(pipeline_vals), len(real_vals))
-pipeline_vals = pipeline_vals[:min_len]
-real_vals = real_vals[:min_len]
+    # 5. Estrazione e Sincronizzazione
+    p_vals = [f['blendshapes'].get(bs_name, 0.0) for f in pipeline_data if f.get('glossa') == target_glossa]
+    r_vals = [f['blendshapes'].get(bs_name, 0.0) for f in real_data]
 
-# 5. Esportazione Tabella CSV (per il tutor)
-with open('confronto_finale.csv', 'w', newline='') as f:
-    writer = csv.writer(f)
-    writer.writerow(['Frame', 'Pipeline_Sintetica', 'Esperto_Reale', 'Delta_Assoluto'])
-    for i in range(min_len):
-        delta = abs(pipeline_vals[i] - real_vals[i])
-        writer.writerow([i, pipeline_vals[i], real_vals[i], round(delta, 4)])
+    if not p_vals or not r_vals:
+        print("❌ Errore: Dati mancanti per la glossa o la blendshape scelta.")
+        return
 
-print("✅ Tabella 'confronto_finale.csv' creata con successo!")
+    # Normalizzazione lunghezze
+    min_len = min(len(p_vals), len(r_vals))
+    p_array = np.array(p_vals[:min_len])
+    r_array = np.array(r_vals[:min_len])
 
-# 6. Calcolo MSE e Grafico
-mse = np.mean((np.array(pipeline_vals) - np.array(real_vals))**2)
+    # 6. Calcolo MSE e Grafico
+    mse = np.mean((p_array - r_array)**2)
+    
+    plt.figure(figsize=(10, 5))
+    plt.plot(p_array, label=f'Pipeline ({target_glossa})', color='blue', linewidth=2)
+    plt.plot(r_array, label='Esperto (Reale)', color='red', linestyle='--', linewidth=2)
+    plt.title(f'Confronto: {target_glossa} | BS: {bs_name}\nMSE: {mse:.4f}')
+    plt.legend()
+    plt.show()
 
-plt.figure(figsize=(12, 6))
-plt.plot(pipeline_vals, label='Tua Pipeline (Sintetico)', color='blue', linewidth=2)
-plt.plot(real_vals, label='Esperto (Ground Truth)', color='red', linestyle='--', linewidth=2)
-plt.title(f'Validazione Biometrica: {bs_name}\nErrore Quadratico Medio (MSE): {mse:.4f}')
-plt.xlabel('Frame')
-plt.ylabel('Intensità Blendshape')
-plt.legend()
-plt.grid(True)
-plt.show()
+if __name__ == "__main__":
+    esegui_confronto()
