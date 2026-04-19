@@ -5,8 +5,19 @@ from pathlib import Path
 from dotenv import load_dotenv
 from openai import OpenAI
 
-load_dotenv()
 BASE_DIR = Path(__file__).resolve().parent.parent
+
+# Definizione percorsi globali (comodi per tutti i moduli)
+DATA_DIR = BASE_DIR / "data"
+PROMPTS_DIR = BASE_DIR / "prompts"
+OUTPUT_DIR = BASE_DIR / "outputs"
+CALIB_DIR = BASE_DIR / "calibrazione"
+GT_DIR = CALIB_DIR / "ground_truth"
+VIDEO_DIR = CALIB_DIR / "video_raw"
+
+# Caricamento variabili ambiente (per il modulo 1)
+from dotenv import load_dotenv
+load_dotenv(BASE_DIR / ".env")
 
 
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))

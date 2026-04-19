@@ -1,34 +1,34 @@
 [
     {
         "metadata": {
-            "emo_globale": "NEUTRAL",
+            "emo_globale": "SURPRISE",
             "tipo_frase": "imperative"
         },
         "sequenza": [
             {
                 "p": "ASPETTARE",
                 "durata_frame": 24,
-                "peso": 0.5
+                "peso": 0.7
             }
         ],
         "testo_originale_ita": "Aspetta!"
     },
     {
         "metadata": {
-            "tipo_frase": "yes_no_question"
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "wh_question"
         },
         "sequenza": [
             {
-                "p": "CHI",
-                "sint": "sa",
-                "durata_frame": 30,
-                "peso": 1.0
+                "p": "TU",
+                "durata_frame": 18,
+                "peso": 0.3
             },
             {
-                "p": "ESSERE",
-                "sint": "ss",
-                "durata_frame": 24,
-                "peso": 0.5
+                "p": "CHI",
+                "sint": "sa",
+                "durata_frame": 35,
+                "peso": 1.0
             }
         ],
         "testo_originale_ita": "Chi sei?"
@@ -36,14 +36,14 @@
     {
         "metadata": {
             "emo_globale": "NEUTRAL",
-            "tipo_frase": "single_word"
+            "tipo_frase": "statement"
         },
         "sequenza": [
             {
                 "p": "GRANDE",
                 "morf": "gg",
-                "durata_frame": 24,
-                "peso": 0.5
+                "durata_frame": 30,
+                "peso": 0.8
             }
         ],
         "testo_originale_ita": "Grande"
@@ -51,13 +51,13 @@
     {
         "metadata": {
             "emo_globale": "NEUTRAL",
-            "tipo_frase": "simple"
+            "tipo_frase": "statement"
         },
         "sequenza": [
             {
                 "p": "IERI",
                 "durata_frame": 24,
-                "peso": 0.3
+                "peso": 0.4
             }
         ],
         "testo_originale_ita": "Ieri"
@@ -71,8 +71,8 @@
             {
                 "p": "PICCOLO",
                 "morf": "pl",
-                "durata_frame": 15,
-                "peso": 0.4
+                "durata_frame": 24,
+                "peso": 0.5
             }
         ],
         "testo_originale_ita": "Piccolo"
@@ -80,13 +80,13 @@
     {
         "metadata": {
             "emo_globale": "NEUTRAL",
-            "tipo_frase": "simple"
+            "tipo_frase": "statement"
         },
         "sequenza": [
             {
                 "p": "PRIMA",
                 "durata_frame": 24,
-                "peso": 0.3
+                "peso": 0.5
             }
         ],
         "testo_originale_ita": "Prima"
@@ -108,14 +108,14 @@
     {
         "metadata": {
             "emo_globale": "NEUTRAL",
-            "tipo_frase": "negazione"
+            "tipo_frase": "statement"
         },
         "sequenza": [
             {
                 "p": "NON",
                 "sint": "st",
-                "durata_frame": 20,
-                "peso": 0.9
+                "durata_frame": 30,
+                "peso": 1.0
             }
         ],
         "testo_originale_ita": "No"

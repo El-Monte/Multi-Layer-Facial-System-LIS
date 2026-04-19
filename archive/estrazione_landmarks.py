@@ -4,7 +4,18 @@ import mediapipe as mp
 import os
 from mediapipe.tasks import python
 from mediapipe.tasks.python import vision
+BASE_DIR = Path(__file__).resolve().parent.parent
 
+DATA_DIR = BASE_DIR / "data"
+PROMPTS_DIR = BASE_DIR / "prompts"
+OUTPUT_DIR = BASE_DIR / "outputs"
+CALIB_DIR = BASE_DIR / "calibrazione"
+GT_DIR = CALIB_DIR / "ground_truth"
+VIDEO_DIR = CALIB_DIR / "video_raw"
+
+# Caricamento variabili ambiente (per il modulo 1)
+from dotenv import load_dotenv
+load_dotenv(BASE_DIR / ".env")
 # 1. Configurazione: ASSICURATI DI AVERE IL FILE 'face_landmarker.task' nella cartella principale
 MODEL_PATH = 'face_landmarker.task'
 VIDEO_PATH = 'calibrazione/video_raw/prima_lis.mp4'
