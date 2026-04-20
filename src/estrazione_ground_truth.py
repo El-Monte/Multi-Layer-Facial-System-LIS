@@ -6,8 +6,7 @@ from mediapipe.tasks import python
 from mediapipe.tasks.python import vision
 from pathlib import Path
 
-# --- 1. CONFIGURAZIONE UNIVERSALE ---
-# Assumendo che lo script sia in LIS-AGENT/src/
+
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 MODEL_PATH = BASE_DIR / "face_landmarker.task"
@@ -70,7 +69,7 @@ def elabora_tutti_i_video():
             with open(output_json_path, "w", encoding="utf-8") as f:
                 json.dump(data, f, indent=4, ensure_ascii=False)
             
-            print(f"✅") # Fine riga per il video corrente
+            print(f"✅") 
 
     print(f"\n✨ Operazione completata! File salvati in: {GT_OUT_DIR}")
 

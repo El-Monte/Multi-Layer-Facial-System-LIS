@@ -5,7 +5,6 @@ from pathlib import Path
 # --- CONFIGURAZIONE PERCORSI (Nuova Struttura) ---
 BASE_DIR = Path(__file__).resolve().parent.parent
 GT_DIR = BASE_DIR / "calibrazione" / "ground_truth"
-# Questa è la variabile che mancava o era scritta male:
 OUTPUT_PROFILES = BASE_DIR / "calibrazione" / "firme_muscolari.json"
 
 def estrai_firme():
@@ -23,8 +22,6 @@ def estrai_firme():
     print(f"🔍 Analizzando {len(file_trovati)} file di Ground Truth...")
 
     for file_name in file_trovati:
-        # Pulizia nome: togliamo .json e convertiamo in maiuscolo
-        # Gestiamo anche i suffissi tipo _LIS o _reale
         glossa = file_name.replace(".json", "").replace("_lis", "").replace("_LIS", "").upper()
         
         try:
@@ -45,8 +42,7 @@ def estrai_firme():
                 if max_val > 0.1:
                     faccia_al_picco[bs] = round(max_val, 3)
             
-            # Se la parola esiste già (es. abbiamo CHI.json e CHI_LIS.json), 
-            # facciamo la media o teniamo il valore massimo
+    
             if glossa in firme:
                 for bs, val in faccia_al_picco.items():
                     firme[glossa][bs] = max(firme[glossa].get(bs, 0.0), val)
