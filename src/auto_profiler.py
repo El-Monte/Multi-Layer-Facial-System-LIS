@@ -90,92 +90,61 @@ def estrai_firme():
         return
 
     file_trovati = sorted([f for f in os.listdir(GT_DIR) if f.endswith(".json")])
-    if not file_trovati:
-        print(f"Nessun file JSON trovato in {GT_DIR}")
-        return
+    if not file_trovati: return
 
     print(f"Analizzando {len(file_trovati)} file di Ground Truth...")
-    print(f"Parametri: finestra=±{HALF_WINDOW} frame, soglia_minima={SOGLIA_MINIMA}")
-    print()
-
-    # Carica firme esistenti per preservare le entry manuali (es. bootstrap TU)
-    # che non hanno ancora un video di ground truth
-    firme_esistenti = {}
-    if OUTPUT_PROFILES.exists():
-        with open(OUTPUT_PROFILES, "r", encoding="utf-8") as f:
-            firme_esistenti = json.load(f)
-
-    # contributi[glossa] = lista di firme estratte da video diversi per la stessa glossa
-    contributi: dict[str, list[dict]] = {}
+    
+    # contributi[glossa] = {"firme": [], "durate": []} # <--- NUOVO: struttura per raccogliere durate
+    contributi = {}
 
     for file_name in file_trovati:
-        glossa = (file_name
-                  .replace(".json", "")
-                  .replace("_lis", "")
-                  .replace("_LIS", "")
-                  .upper())
+        glossa = file_name.replace(".json", "").replace("_lis", "").replace("_LIS", "").upper()
 
         try:
             with open(GT_DIR / file_name, "r", encoding="utf-8") as f:
                 data = json.load(f)
 
-            if not data:
-                print(f"  AVVISO: {file_name} è vuoto, saltato.")
-                continue
+            if not data: continue
 
+            durata_video = len(data) # <--- NUOVO: Contiamo i frame del video reale
             peak_idx = trova_picco(data)
-            firma    = estrai_firma_contigua(data, peak_idx)
-
-            if not firma:
-                print(f"  AVVISO: {file_name} non ha prodotto muscoli attivi.")
-                continue
-
-            n_win = min(HALF_WINDOW, peak_idx) + min(HALF_WINDOW, len(data) - 1 - peak_idx) + 1
-            print(f"  {glossa:<25} picco=frame {peak_idx:3d}  "
-                  f"finestra={n_win} frame  →  {len(firma)} muscoli")
+            firma = estrai_firma_contigua(data, peak_idx)
 
             if glossa not in contributi:
-                contributi[glossa] = []
-            contributi[glossa].append(firma)
+                contributi[glossa] = {"firme": [], "durate": []}
+            
+            contributi[glossa]["firme"].append(firma)
+            contributi[glossa]["durate"].append(durata_video) # <--- NUOVO
+
+            print(f"  {glossa:<25} durata={durata_video} frame")
 
         except Exception as e:
             print(f"  ERRORE nel file {file_name}: {e}")
 
-    # --- CONSOLIDAMENTO (più video per stessa glossa → media delle firme) ---
-    print()
+    # --- CONSOLIDAMENTO ---
     firme_finali = {}
+    for glossa, dati in contributi.items():
+        # Calcolo media dei blendshapes
+        tutti_bs = set()
+        for f in dati["firme"]: tutti_bs.update(f.keys())
+        
+        firma_media = {}
+        for bs in tutti_bs:
+            media = float(np.mean([f.get(bs, 0.0) for f in dati["firme"]]))
+            if media > SOGLIA_MINIMA:
+                firma_media[bs] = round(media, 3)
+        
+        # Calcolo media delle durate
+        durata_media = int(np.mean(dati["durate"])) # <--- NUOVO
 
-    for glossa, lista_firme in contributi.items():
-        if len(lista_firme) == 1:
-            firme_finali[glossa] = lista_firme[0]
-        else:
-            print(f"  {glossa}: {len(lista_firme)} video → media delle firme")
-            tutti_bs = set()
-            for f in lista_firme:
-                tutti_bs.update(f.keys())
-            firma_media = {}
-            for bs in tutti_bs:
-                media = float(np.mean([f.get(bs, 0.0) for f in lista_firme]))
-                if media > SOGLIA_MINIMA:
-                    firma_media[bs] = round(media, 3)
-            firme_finali[glossa] = firma_media
-
-    # Preserva le firme manuali per segni senza video ancora disponibile
-    for glossa, firma in firme_esistenti.items():
-        if glossa not in firme_finali:
-            firme_finali[glossa] = firma
-            print(f"  {glossa:<25} (firma bootstrap mantenuta, nessun video disponibile)")
-
-    firme_finali = dict(sorted(firme_finali.items()))
+        firme_finali[glossa] = {
+            "blendshapes": firma_media,
+            "durata_originale": durata_media # <--- NUOVO: Salviamo nel JSON finale
+        }
 
     with open(OUTPUT_PROFILES, "w", encoding="utf-8") as f:
         json.dump(firme_finali, f, indent=4, ensure_ascii=False)
-
-    print()
-    print(f"PROFILAZIONE COMPLETATA")
-    print(f"File: {OUTPUT_PROFILES}")
-    print(f"Segni: {', '.join(firme_finali.keys())}")
-
+    print(f"\nPROFILAZIONE COMPLETATA. Durate salvate in: {OUTPUT_PROFILES}")
 
 if __name__ == "__main__":
     estrai_firme()

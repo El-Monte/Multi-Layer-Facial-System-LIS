@@ -6,59 +6,15 @@
         },
         "sequenza": [
             {
-                "p": "ASPETTA",
-                "durata_frame": 30,
-                "peso": 0.8,
-                "enfasi": "crescente"
-            }
-        ],
-        "testo_originale_ita": "Aspetta!"
-    },
-    {
-        "metadata": {
-            "emo_globale": "NEUTRAL",
-            "tipo_frase": "wh_question"
-        },
-        "sequenza": [
-            {
-                "p": "TU",
-                "sint": "ss",
-                "durata_frame": 15,
-                "peso": 0.3,
-                "enfasi": "stabile"
-            },
-            {
-                "p": "ESSERE",
-                "sint": "sa",
-                "durata_frame": 30,
-                "peso": 0.8,
-                "enfasi": "crescente"
-            },
-            {
-                "p": "CHI",
-                "sint": "sa",
-                "durata_frame": 35,
-                "peso": 1.0,
-                "enfasi": "crescente"
-            }
-        ],
-        "testo_originale_ita": "Chi sei?"
-    },
-    {
-        "metadata": {
-            "emo_globale": "NEUTRAL",
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
-            {
                 "p": "GRANDE",
-                "morf": "gg",
-                "durata_frame": 30,
-                "peso": 0.8,
-                "enfasi": "crescente"
+                "tratto": "volume_max",
+                "firma": "GRANDE",
+                "peso": 0.9,
+                "enfasi": "stabile",
+                "ratio": "Aggettivo di intensità volumetrica"
             }
         ],
-        "testo_originale_ita": "Grande"
+        "testo_originale_ita": "GRANDE"
     },
     {
         "metadata": {
@@ -67,13 +23,15 @@
         },
         "sequenza": [
             {
-                "p": "IERI",
-                "durata_frame": 20,
-                "peso": 0.4,
-                "enfasi": "stabile"
+                "p": "GIGANTE",
+                "tratto": "volume_max",
+                "firma": "GRANDE",
+                "peso": 0.9,
+                "enfasi": "stabile",
+                "ratio": "Aggettivo di intensità volumetrica"
             }
         ],
-        "testo_originale_ita": "Ieri"
+        "testo_originale_ita": "GIGANTE"
     },
     {
         "metadata": {
@@ -83,59 +41,31 @@
         "sequenza": [
             {
                 "p": "PICCOLO",
-                "morf": "pl",
-                "durata_frame": 30,
-                "peso": 0.8,
-                "enfasi": "crescente"
-            }
-        ],
-        "testo_originale_ita": "Piccolo"
-    },
-    {
-        "metadata": {
-            "emo_globale": "NEUTRAL",
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
-            {
-                "p": "PRIMA",
-                "durata_frame": 20,
-                "peso": 0.4,
-                "enfasi": "stabile"
-            }
-        ],
-        "testo_originale_ita": "Prima"
-    },
-    {
-        "metadata": {
-            "emo_globale": "SURPRISE",
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
-            {
-                "p": "SORPRESA",
-                "durata_frame": 30,
-                "peso": 0.8,
-                "enfasi": "crescente"
-            }
-        ],
-        "testo_originale_ita": "Sorpresa"
-    },
-    {
-        "metadata": {
-            "emo_globale": "NEUTRAL",
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
-            {
-                "p": "NON",
-                "sint": "st",
-                "durata_frame": 20,
+                "tratto": "volume_min",
+                "firma": "PICCOLO",
                 "peso": 0.9,
-                "enfasi": "stabile"
+                "enfasi": "stabile",
+                "ratio": "Aggettivo che indica dimensione ridotta"
             }
         ],
-        "testo_originale_ita": "No"
+        "testo_originale_ita": "PICCOLO"
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "statement"
+        },
+        "sequenza": [
+            {
+                "p": "MINUSCOLO",
+                "tratto": "volume_min",
+                "firma": "PICCOLO",
+                "peso": 0.9,
+                "enfasi": "stabile",
+                "ratio": "Aggettivo che indica una dimensione ridotta"
+            }
+        ],
+        "testo_originale_ita": "MINUSCOLO"
     },
     {
         "metadata": {
@@ -144,19 +74,31 @@
         },
         "sequenza": [
             {
-                "p": "ASPETTARE",
-                "durata_frame": 30,
-                "peso": 0.6,
-                "enfasi": "stabile"
-            },
-            {
                 "p": "CHI",
-                "sint": "sa",
-                "durata_frame": 35,
-                "peso": 1.0,
-                "enfasi": "crescente"
+                "tratto": "wh_question",
+                "firma": "CHI",
+                "peso": 0.9,
+                "enfasi": "crescente",
+                "ratio": "Pronome interrogativo che richiede identificazione"
             }
         ],
-        "testo_originale_ita": "Chi stai aspettando?"
+        "testo_originale_ita": "CHI"
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "wh_question"
+        },
+        "sequenza": [
+            {
+                "p": "COSA",
+                "tratto": "wh_question",
+                "firma": "COSA",
+                "peso": 0.9,
+                "enfasi": "crescente",
+                "ratio": "Pronome interrogativo che richiede informazioni"
+            }
+        ],
+        "testo_originale_ita": "COSA"
     }
 ]
