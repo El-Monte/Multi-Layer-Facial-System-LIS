@@ -7,112 +7,142 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 INPUT_FILE = BASE_DIR / "outputs" / "3_timeline_animazione.json"
 
-# Definiamo i colori per i gruppi muscolari (BGR per OpenCV)
-COLORS = {
-    "FAST": (100, 100, 255),   # Rosso tenue (Sopracciglia)
-    "MEDIUM": (100, 255, 100), # Verde tenue (Bocca)
-    "SLOW": (255, 150, 100)    # Blu tenue (Mascella)
-}
-
-def get_muscle_group(bs_name):
-    if any(k in bs_name for k in ["brow", "eyeWide", "eyeSquint"]): return "FAST"
-    if any(k in bs_name for k in ["jaw", "cheek", "nose"]): return "SLOW"
-    return "MEDIUM"
-
-def get_mesh_points(bs):
-    """Calcola i punti della ragnatela basandosi sui blendshapes"""
-    points = []
-    # Parametri core
+def get_face_structure(bs):
+    """
+    Deforma la struttura facciale basandosi sui 52 Blendshapes ARKit.
+    I punti sono organizzati per simulare la topologia di MediaPipe.
+    """
+    pts = {}
+    # Estrazione parametri principali dalla pipeline
     jaw = bs.get('jawOpen', 0)
     puck = bs.get('mouthPucker', 0)
-    stretch = (bs.get('mouthStretchLeft', 0) + bs.get('mouthStretchRight', 0)) / 2
+    smile = (bs.get('mouthSmileLeft', 0) + bs.get('mouthSmileRight', 0)) / 2
     b_down = (bs.get('browDownLeft', 0) + bs.get('browDownRight', 0)) / 2
-    b_up = bs.get('browInnerUp', 0)
+    b_inner_up = bs.get('browInnerUp', 0)
     squint = bs.get('eyeSquintLeft', 0)
+    eye_wide = (bs.get('eyeWideLeft', 0) + bs.get('eyeWideRight', 0)) / 2
 
-    # Offset centro faccia (per la ragnatela)
-    OFFSET_X, OFFSET_Y = 250, 300
+    cx, cy = 300, 320 # Centro del volto nel canvas
 
-    # 1. CONTORNO VISO
-    for i in range(16):
-        angle = np.pi + (i / 15) * np.pi
-        x = OFFSET_X + 130 * np.cos(angle)
-        y = OFFSET_Y + 180 * np.sin(angle) + (jaw * 60 if 4 < i < 12 else 0)
-        points.append([int(x), int(y)])
+    # 1. OVALE VISO (Mascella dinamica)
+    face_oval = []
+    for a in np.linspace(0, 2*np.pi, 32):
+        r_x = 160
+        # La parte bassa dell'ovale si allunga se la mascella si apre
+        r_y = 220 + (jaw * 50 if np.pi/2 < a < 3*np.pi/2 else 0)
+        x = cx + r_x * np.cos(a)
+        y = cy + r_y * np.sin(a)
+        face_oval.append([int(x), int(y)])
+    pts['oval'] = face_oval
 
     # 2. SOPRACCIGLIA
-    y_brow = OFFSET_Y - 140 + (b_down * 30) - (b_up * 30)
-    for i in range(5):
-        points.append([OFFSET_X - 100 + i*15, int(y_brow)]) # L
-        points.append([OFFSET_X + 40 + i*15, int(y_brow)])  # R
+    for side in [-1, 1]: 
+        brow = []
+        for i in range(5):
+            x = cx + (70 * side) + (i*25 - 50)*side
+            # Movimento asimmetrico: giù (grammaticale) o su (sorpresa)
+            y_move = (b_down * 45) - (b_inner_up * 35 if i < 2 else 0)
+            y = cy - 140 + y_move + (i**2 * 2)
+            brow.append([int(x), int(y)])
+        pts[f'brow_{side}'] = brow
 
-    # 3. OCCHI
-    y_eye = OFFSET_Y - 80
-    h_eye = 12 - (squint * 8)
-    for i in range(8):
-        angle = i * (2*np.pi / 8)
-        points.append([OFFSET_X - 70 + 20*np.cos(angle), y_eye + h_eye*np.sin(angle)])
-        points.append([OFFSET_X + 70 + 20*np.cos(angle), y_eye + h_eye*np.sin(angle)])
+    # 3. OCCHI (Apertura variabile)
+    for side in [-1, 1]:
+        eye = []
+        h = 14 + (eye_wide * 16) - (squint * 12)
+        for a in np.linspace(0, 2*np.pi, 12):
+            x = cx + (85 * side) + 28 * np.cos(a)
+            y = cy - 75 + h * np.sin(a)
+            eye.append([int(x), int(y)])
+        pts[f'eye_{side}'] = eye
 
-    # 4. BOCCA (Doppio anello)
-    for i in range(12):
-        angle = i * (2*np.pi / 12)
-        r_x = 50 + stretch*30 - puck*25
-        r_y = 15 + jaw*50
-        points.append([OFFSET_X + r_x*np.cos(angle), OFFSET_Y + 80 + r_y*np.sin(angle)])
-        
-    return np.array(points, dtype=np.int32)
+    # 4. BOCCA (Inviluppo labiale denso)
+    m_out, m_in = [], []
+    r_x = 65 + (smile * 35) - (puck * 40)
+    r_y = 12 + (jaw * 85)
+    for a in np.linspace(0, 2*np.pi, 20):
+        x_base = cx + r_x * np.cos(a)
+        y_base = cy + 110 + r_y * np.sin(a)
+        m_out.append([int(x_base), int(y_base)])
+        m_in.append([int(cx + r_x*0.6*np.cos(a)), int(cy + 110 + r_y*0.5*np.sin(a))])
+    pts['mouth_out'] = m_out
+    pts['mouth_in'] = m_in
 
-def visualizza():
+    return pts
+
+def render_frame(frame_data):
+    # Canvas 1000x700 per ospitare volto e dashboard
+    img = np.full((700, 1000, 3), (28, 28, 28), dtype=np.uint8)
+    
+    bs = frame_data['blendshapes']
+    glossa = frame_data['glossa']
+    struct = get_face_structure(bs)
+
+    # Helper per il colore: verde se attivo, grigio se fermo
+    def act_col(val, thr=0.1):
+        return (0, 255, 120) if val > thr else (70, 70, 70)
+
+    # --- DISEGNO ELEMENTI MESH ---
+    cv2.polylines(img, [np.array(struct['oval'])], True, (80, 80, 80), 1)
+    
+    # Sopracciglia (Evidenziate se attive)
+    b_val = max(bs.get('browDownLeft',0), bs.get('browInnerUp',0))
+    cv2.polylines(img, [np.array(struct['brow_-1'])], False, act_col(b_val), 3)
+    cv2.polylines(img, [np.array(struct['brow_1'])], False, act_col(b_val), 3)
+
+    # Occhi
+    cv2.polylines(img, [np.array(struct['eye_-1'])], True, (220, 220, 220), 1)
+    cv2.polylines(img, [np.array(struct['eye_1'])], True, (220, 220, 220), 1)
+
+    # Bocca (Interno ed Esterno)
+    m_val = max(bs.get('jawOpen',0), bs.get('mouthPucker',0))
+    cv2.polylines(img, [np.array(struct['mouth_out'])], True, act_col(m_val), 2)
+    cv2.polylines(img, [np.array(struct['mouth_in'])], True, act_col(m_val, 0.05), 1)
+
+    # --- DASHBOARD LATERALE ---
+    cv2.rectangle(img, (650, 0), (1000, 700), (40, 40, 40), -1)
+    cv2.putText(img, "DASHBOARD BIOMETRICA", (680, 40), cv2.FONT_HERSHEY_DUPLEX, 0.6, (255,255,255), 1)
+    
+    # Visualizziamo solo i blendshape che si stanno muovendo
+    active_bs = sorted([(k,v) for k,v in bs.items() if v > 0.01], key=lambda x: x[1], reverse=True)
+    
+    y_offset = 80
+    for name, val in active_bs[:18]: # Mostriamo i primi 18 più attivi
+        color = (0, 255, 150) if val > 0.4 else (180, 180, 180)
+        cv2.putText(img, f"{name.upper()}", (680, y_offset), cv2.FONT_HERSHEY_SIMPLEX, 0.35, color, 1)
+        # Barra di intensità
+        cv2.rectangle(img, (680, y_offset+5), (680 + int(val*280), y_offset+12), color, -1)
+        y_offset += 32
+
+    # --- TESTI DI STATO ---
+    cv2.putText(img, f"GLOSSA: {glossa}", (40, 60), cv2.FONT_HERSHEY_TRIPLEX, 1.3, (255, 255, 255), 2)
+    cv2.putText(img, "Retargeting: ARKit to MediaPipe Topology", (40, 95), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 255, 100), 1)
+
+    return img
+
+def main():
     if not INPUT_FILE.exists():
-        print("❌ File non trovato!"); return
-
+        print(f"❌ Errore: Non trovo {INPUT_FILE}"); return
+        
     with open(INPUT_FILE, 'r') as f:
         timeline = json.load(f)
 
-    print("🔵 Dashboard Biometrica avviata. Premi 'q' per chiudere.")
+    glosse = sorted(list(set(f['glossa'] for f in timeline if f['glossa'])))
+    print(f"\n✅ Timeline caricata. Glosse disponibili: {glosse}")
+    scelta = input("Quale parola vuoi analizzare in 3D? > ").upper()
+    
+    frames = [f for f in timeline if f['glossa'] == scelta]
+    if not frames: 
+        print("Parola non trovata."); return
 
-    for frame in timeline:
-        # Immagine larga: 500px per la faccia + 300px per i dati
-        img = np.zeros((650, 850, 3), dtype=np.uint8)
-        bs = frame['blendshapes']
-        
-        # --- 1. DISEGNO RAGNATELA (LATO SINISTRO) ---
-        pts = get_mesh_points(bs)
-        for p in pts: cv2.circle(img, tuple(p), 2, (0, 200, 0), -1)
-        for i in range(len(pts)):
-            for j in range(i + 1, len(pts)):
-                dist = np.linalg.norm(pts[i] - pts[j])
-                if dist < 35: cv2.line(img, tuple(pts[i]), tuple(pts[j]), (0, 50, 0), 1)
-
-        # --- 2. SIDEBAR DATI (LATO DESTRO) ---
-        cv2.rectangle(img, (550, 0), (850, 650), (20, 20, 20), -1)
-        cv2.putText(img, "ACTIVE BLENDSHAPES", (570, 40), cv2.FONT_HERSHEY_DUPLEX, 0.6, (255, 255, 255), 1)
-        
-        y_pos = 80
-        # Ordiniamo i blendshapes per intensità per mostrare i più importanti in alto
-        active_bs = sorted([(k, v) for k, v in bs.items() if v > 0.01], key=lambda x: x[1], reverse=True)
-        
-        for name, val in active_bs:
-            if y_pos > 600: break # Evita di uscire dallo schermo
-            group = get_muscle_group(name)
-            color = COLORS.get(group, (200, 200, 200))
-            
-            # Disegno barra di intensità
-            bar_w = int(val * 100)
-            cv2.rectangle(img, (570, y_pos+5), (570 + bar_w, y_pos+15), color, -1)
-            # Testo: Nome e Valore
-            cv2.putText(img, f"{name}: {val:.3f}", (570, y_pos), cv2.FONT_HERSHEY_SIMPLEX, 0.4, color, 1)
-            y_pos += 30
-
-        # --- 3. INFO GENERALI ---
-        cv2.putText(img, f"GLOSSA: {frame['glossa']}", (30, 50), cv2.FONT_HERSHEY_TRIPLEX, 1.2, (255, 255, 255), 2)
-        cv2.putText(img, f"FRAME: {frame['frame']}", (30, 90), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (150, 150, 150), 1)
-
-        cv2.imshow("LIS Pipeline - Biometric Dashboard", img)
-        if cv2.waitKey(41) & 0xFF == ord('q'): break
-
-    cv2.destroyAllWindows()
+    print(f"🎬 Riproduzione di '{scelta}'. Premi 'q' per uscire.")
+    
+    while True:
+        for f in frames:
+            img = render_frame(f)
+            cv2.imshow("LIS Biometric Viewer", img)
+            # 24 fps = ~40ms
+            if cv2.waitKey(40) & 0xFF == ord('q'): return
 
 if __name__ == "__main__":
-    visualizza()
+    main()

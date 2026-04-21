@@ -1,0 +1,27 @@
+{
+    "_comment_1": "Formato: FORMA_LLM → CHIAVE_IN_FIRME_MUSCOLARI",
+    "_comment_2": "Aggiungere qui ogni variante che il LLM produce e non trova corrispondenza nel dizionario.",
+    "_comment_3": "TU non ha mapping perche ha una firma propria in firme_muscolari.json.",
+
+    "ASPETTARE":  "ASPETTA",
+    "ASPETTI":    "ASPETTA",
+    "ASPETTO":    "ASPETTA",
+
+    "NON":        "NO",
+    "NIENTE":     "NO",
+    "NESSUNO":    "NO",
+    "MAI":        "NO",
+
+    "VENIRE":     "VENIRE",
+    "VIENI":      "VENIRE",
+    "ANDARE":     "ANDARE",
+    "VAI":        "ANDARE",
+    "MANGIARE":   "MANGIARE",
+    "MANGI":      "MANGIARE",
+    "VEDERE":     "VEDERE",
+    "VEDI":       "VEDERE",
+    "FARE":       "FARE",
+    "FAI":        "FARE",
+    "VOLERE":     "VOLERE",
+    "VUOI":       "VOLERE"
+}

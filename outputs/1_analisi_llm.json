@@ -1,14 +1,15 @@
 [
     {
         "metadata": {
-            "emo_globale": "SURPRISE",
-            "tipo_frase": "imperative"
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "statement"
         },
         "sequenza": [
             {
-                "p": "ASPETTARE",
-                "durata_frame": 24,
-                "peso": 0.7
+                "p": "ASPETTA",
+                "durata_frame": 30,
+                "peso": 0.8,
+                "enfasi": "crescente"
             }
         ],
         "testo_originale_ita": "Aspetta!"
@@ -21,14 +22,24 @@
         "sequenza": [
             {
                 "p": "TU",
-                "durata_frame": 18,
-                "peso": 0.3
+                "sint": "ss",
+                "durata_frame": 15,
+                "peso": 0.3,
+                "enfasi": "stabile"
+            },
+            {
+                "p": "ESSERE",
+                "sint": "sa",
+                "durata_frame": 30,
+                "peso": 0.8,
+                "enfasi": "crescente"
             },
             {
                 "p": "CHI",
                 "sint": "sa",
                 "durata_frame": 35,
-                "peso": 1.0
+                "peso": 1.0,
+                "enfasi": "crescente"
             }
         ],
         "testo_originale_ita": "Chi sei?"
@@ -43,7 +54,8 @@
                 "p": "GRANDE",
                 "morf": "gg",
                 "durata_frame": 30,
-                "peso": 0.8
+                "peso": 0.8,
+                "enfasi": "crescente"
             }
         ],
         "testo_originale_ita": "Grande"
@@ -56,8 +68,9 @@
         "sequenza": [
             {
                 "p": "IERI",
-                "durata_frame": 24,
-                "peso": 0.4
+                "durata_frame": 20,
+                "peso": 0.4,
+                "enfasi": "stabile"
             }
         ],
         "testo_originale_ita": "Ieri"
@@ -71,8 +84,9 @@
             {
                 "p": "PICCOLO",
                 "morf": "pl",
-                "durata_frame": 24,
-                "peso": 0.5
+                "durata_frame": 30,
+                "peso": 0.8,
+                "enfasi": "crescente"
             }
         ],
         "testo_originale_ita": "Piccolo"
@@ -85,8 +99,9 @@
         "sequenza": [
             {
                 "p": "PRIMA",
-                "durata_frame": 24,
-                "peso": 0.5
+                "durata_frame": 20,
+                "peso": 0.4,
+                "enfasi": "stabile"
             }
         ],
         "testo_originale_ita": "Prima"
@@ -99,8 +114,9 @@
         "sequenza": [
             {
                 "p": "SORPRESA",
-                "durata_frame": 24,
-                "peso": 0.5
+                "durata_frame": 30,
+                "peso": 0.8,
+                "enfasi": "crescente"
             }
         ],
         "testo_originale_ita": "Sorpresa"
@@ -114,10 +130,33 @@
             {
                 "p": "NON",
                 "sint": "st",
-                "durata_frame": 30,
-                "peso": 1.0
+                "durata_frame": 20,
+                "peso": 0.9,
+                "enfasi": "stabile"
             }
         ],
         "testo_originale_ita": "No"
+    },
+    {
+        "metadata": {
+            "emo_globale": "NEUTRAL",
+            "tipo_frase": "wh_question"
+        },
+        "sequenza": [
+            {
+                "p": "ASPETTARE",
+                "durata_frame": 30,
+                "peso": 0.6,
+                "enfasi": "stabile"
+            },
+            {
+                "p": "CHI",
+                "sint": "sa",
+                "durata_frame": 35,
+                "peso": 1.0,
+                "enfasi": "crescente"
+            }
+        ],
+        "testo_originale_ita": "Chi stai aspettando?"
     }
 ]
