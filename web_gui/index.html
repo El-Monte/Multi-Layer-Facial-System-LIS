@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>LIS Agent - Visualizzatore 3D</title>
+    <style>
+        body { margin: 0; background-color: #1a1a1a; color: white; font-family: sans-serif; overflow: hidden; }
+        canvas { display: block; }
+        #ui { position: absolute; top: 20px; left: 20px; z-index: 10; background: rgba(0,0,0,0.7); padding: 15px; border-radius: 8px; }
+        h1 { margin: 0 0 10px 0; font-size: 18px; }
+        .status { color: #00ff00; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div id="ui">
+        <h1>LIS Agent - Player LIS</h1>
+        <p>Stato Modello: <span id="status" style="color: orange;">Caricamento...</span></p>
+        <p id="glossaDisplay" style="font-size: 20px; font-weight: bold; color: yellow;"></p>
+        <button id="playBtn" style="padding: 10px 20px; font-size: 16px; cursor: pointer; display: none;">▶ RIPRODUCI SEGNO</button>
+    </div>
+    <!-- Importiamo Three.js tramite CDN -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
