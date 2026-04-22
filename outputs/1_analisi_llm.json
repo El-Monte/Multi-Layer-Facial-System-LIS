@@ -1,104 +1,18 @@
 [
     {
         "metadata": {
-            "emo_globale": "NEUTRAL",
             "tipo_frase": "statement"
         },
         "sequenza": [
             {
-                "p": "GRANDE",
-                "tratto": "volume_max",
-                "firma": "GRANDE",
-                "peso": 0.9,
-                "enfasi": "stabile",
-                "ratio": "Aggettivo di intensità volumetrica"
-            }
-        ],
-        "testo_originale_ita": "GRANDE"
-    },
-    {
-        "metadata": {
-            "emo_globale": "NEUTRAL",
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
-            {
-                "p": "GIGANTE",
-                "tratto": "volume_max",
-                "firma": "GRANDE",
-                "peso": 0.9,
-                "enfasi": "stabile",
-                "ratio": "Aggettivo di intensità volumetrica"
-            }
-        ],
-        "testo_originale_ita": "GIGANTE"
-    },
-    {
-        "metadata": {
-            "emo_globale": "NEUTRAL",
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
-            {
-                "p": "PICCOLO",
-                "tratto": "volume_min",
-                "firma": "PICCOLO",
-                "peso": 0.9,
-                "enfasi": "stabile",
-                "ratio": "Aggettivo che indica dimensione ridotta"
-            }
-        ],
-        "testo_originale_ita": "PICCOLO"
-    },
-    {
-        "metadata": {
-            "emo_globale": "NEUTRAL",
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
-            {
-                "p": "MINUSCOLO",
-                "tratto": "volume_min",
-                "firma": "PICCOLO",
-                "peso": 0.9,
-                "enfasi": "stabile",
-                "ratio": "Aggettivo che indica una dimensione ridotta"
-            }
-        ],
-        "testo_originale_ita": "MINUSCOLO"
-    },
-    {
-        "metadata": {
-            "emo_globale": "NEUTRAL",
-            "tipo_frase": "wh_question"
-        },
-        "sequenza": [
-            {
-                "p": "CHI",
-                "tratto": "wh_question",
-                "firma": "CHI",
+                "p": "ENORME",
+                "firma": "DEFAULT",
+                "tratto": "size_plus",
                 "peso": 0.9,
                 "enfasi": "crescente",
-                "ratio": "Pronome interrogativo che richiede identificazione"
+                "ratio": "Morfema di volume (superlativo)"
             }
         ],
-        "testo_originale_ita": "CHI"
-    },
-    {
-        "metadata": {
-            "emo_globale": "NEUTRAL",
-            "tipo_frase": "wh_question"
-        },
-        "sequenza": [
-            {
-                "p": "COSA",
-                "tratto": "wh_question",
-                "firma": "COSA",
-                "peso": 0.9,
-                "enfasi": "crescente",
-                "ratio": "Pronome interrogativo che richiede informazioni"
-            }
-        ],
-        "testo_originale_ita": "COSA"
+        "testo_originale_ita": "Enorme"
     }
 ]
