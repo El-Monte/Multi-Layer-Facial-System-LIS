@@ -30,11 +30,6 @@ def elabora_video_intelligente():
     for video_name in video_files:
         output_json_name = video_name.replace(".mp4", ".json")
         output_path = GT_OUT_DIR / output_json_name
-        
-        # --- NOVITÀ: SKIP LOGIC ---
-        if output_path.exists():
-            print(f"⏩ Saltato: {output_json_name} (già estratto)")
-            continue
 
         video_path = VIDEO_IN_DIR / video_name
         
@@ -53,7 +48,19 @@ def elabora_video_intelligente():
                 results = landmarker.detect_for_video(mp_image, timestamp_ms)
                 
                 if results.face_blendshapes:
-                    bs_dict = {bs.category_name: round(bs.score, 3) for bs in results.face_blendshapes[0]}
+                    bs_dict = {}
+                    MIN_THRESHOLD = 0.02
+                    MAX_RANGE = 0.6
+                    
+                    for bs in results.face_blendshapes[0]:
+                        val = bs.score
+                        if val < MIN_THRESHOLD:
+                            val = 0.0
+                        else:
+                            val = (val - MIN_THRESHOLD) / (MAX_RANGE - MIN_THRESHOLD)
+                        val = max(0.0, min(1.0, val))
+                        bs_dict[bs.category_name] = round(val, 3)
+                        
                     data.append({"frame": frame_count, "blendshapes": bs_dict})
                 frame_count += 1
             

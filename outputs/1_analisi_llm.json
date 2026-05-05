@@ -5,14 +5,14 @@
         },
         "sequenza": [
             {
-                "p": "ENORME",
-                "firma": "DEFAULT",
-                "tratto": "size_plus",
-                "peso": 0.9,
-                "enfasi": "crescente",
-                "ratio": "Morfema di volume (superlativo)"
+                "p": "TELEFONO",
+                "firma": "TELEFONO",
+                "tratto": "neutral",
+                "peso": 0.5,
+                "enfasi": "stabile",
+                "ratio": "Nome comune neutro"
             }
         ],
-        "testo_originale_ita": "Enorme"
+        "testo_originale_ita": "telefono"
     }
 ]

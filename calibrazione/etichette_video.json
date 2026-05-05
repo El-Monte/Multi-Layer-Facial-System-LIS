@@ -1,5 +1,5 @@
 {
-  "CHI": ["wh_question"], "COSA": ["wh_question"], "DOVE": ["wh_question"], "PERCHE": ["wh_question"], "QUANDO": ["wh_question"], "COME": ["wh_question"],
+  "CHI": ["wh_question"], "COSA": ["wh_question"], "DOVE": ["wh_question"], "PERCHE": ["wh_question"], "PERCHE'": ["wh_question"], "QUANDO": ["wh_question"], "COME": ["wh_question"], "QUALE": ["wh_question"],
   "NO": ["negation"], "NON": ["negation"], "MAI": ["negation"], "NIENTE": ["negation"],
   "GRANDE": ["size_plus"], "SORPRESA": ["size_plus", "eyebrows_up"], "CALDO": ["size_plus"], "MOLTO": ["size_plus"], "PESANTE": ["size_plus"],
   "PICCOLO": ["size_min"], "SOTTILE": ["size_min"], "POCO": ["size_min"], "DIFFICILE": ["size_min", "effort"],
@@ -8,6 +8,7 @@
   "OGGI": ["time_present"], "ORA": ["time_present"],
   "FELICE": ["joy"], "BELLO": ["joy"], "BUONO": ["joy"], "AMICO": ["joy"],
   "TRISTE": ["sadness"], "CATTIVO": ["sadness"], "MALATO": ["sadness"], "STANCO": ["sadness"],
-  "STUDIARE": ["effort"], "LAVORARE": ["effort"], "LAVORO": ["effort"], "DOVERE": ["effort"], "POTERE": ["effort"],
+  "STUDIARE": ["effort"], "LAVORARE": ["effort"], "LAVORO": ["effort"], "DOVERE": ["effort"], "POTERE": ["effort"], "SALIRE": ["effort"], "PORTARE": ["effort"], "PRENDERE": ["effort"],
+  "AIUTARE": ["neutral"], "ASPETTA": ["neutral"], "ASPETTARE": ["neutral"], "DORMIRE": ["neutral"], "FORTE": ["effort"], "GELATO": ["neutral"], "LUNGO": ["size_plus"],
   "ACQUA": ["neutral"], "ANDARE": ["neutral"], "AVERE": ["neutral"], "BERE": ["neutral"], "CAPIRE": ["neutral"], "CASA": ["neutral"], "CIBO": ["neutral"], "CINQUE": ["neutral"], "DUE": ["neutral"], "ESSERE": ["neutral"], "FACILE": ["neutral"], "FARE": ["neutral"], "FRATELLO": ["neutral"], "FREDDO": ["neutral"], "INVECE": ["neutral"], "IO": ["neutral"], "LEI": ["neutral"], "LIBRO": ["neutral"], "LINGUA_DEI_SEGNI": ["neutral"], "LUI": ["neutral"], "MACCHINA": ["neutral"], "MADRE": ["neutral"], "MANGIARE": ["neutral"], "MEDICO": ["neutral"], "NOI": ["neutral"], "NOME": ["neutral"], "OTTO": ["neutral"], "PADRE": ["neutral"], "PARLARE": ["neutral"], "PROBLEMA": ["neutral"], "QUATTRO": ["neutral"], "QUI": ["neutral"], "SCUOLA": ["neutral"], "SEI_NUM": ["neutral"], "SEMPRE": ["neutral"], "SENTIRE": ["neutral"], "SETTE": ["neutral"], "SI": ["neutral"], "SORELLA": ["neutral"], "TELEFONO": ["neutral"], "TEMPO": ["neutral"], "TRE": ["neutral"], "TU": ["neutral"], "UNO": ["neutral"], "VEDERE": ["neutral"], "VENIRE": ["neutral"], "VOI": ["neutral"], "VOLERE": ["neutral"]
 }
