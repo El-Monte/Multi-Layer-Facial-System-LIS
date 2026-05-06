@@ -1,0 +1,89 @@
+{
+  "n_selezionate": 30,
+  "blendshapes": [
+    "mouthShrugLower",
+    "eyeBlinkLeft",
+    "browDownRight",
+    "eyeBlinkRight",
+    "mouthPucker",
+    "browDownLeft",
+    "eyeSquintRight",
+    "eyeSquintLeft",
+    "mouthRollUpper",
+    "browOuterUpLeft",
+    "mouthRollLower",
+    "browOuterUpRight",
+    "browInnerUp",
+    "mouthPressLeft",
+    "mouthUpperUpRight",
+    "mouthUpperUpLeft",
+    "mouthLowerDownRight",
+    "mouthPressRight",
+    "mouthLowerDownLeft",
+    "mouthShrugUpper",
+    "jawOpen",
+    "mouthSmileLeft",
+    "mouthDimpleLeft",
+    "mouthLeft",
+    "mouthStretchLeft",
+    "mouthSmileRight",
+    "mouthDimpleRight",
+    "mouthFunnel",
+    "mouthStretchRight",
+    "eyeWideRight"
+  ],
+  "escluse": [
+    {
+      "blendshape": "mouthClose",
+      "motivo": "troppo rara (freq=0.043 < 0.05)"
+    },
+    {
+      "blendshape": "eyeWideLeft",
+      "motivo": "poca varianza (0.00203 < 0.005)"
+    },
+    {
+      "blendshape": "mouthRight",
+      "motivo": "troppo rara (freq=0.014 < 0.05)"
+    },
+    {
+      "blendshape": "mouthFrownRight",
+      "motivo": "troppo rara (freq=0.035 < 0.05)"
+    },
+    {
+      "blendshape": "mouthFrownLeft",
+      "motivo": "troppo rara (freq=0.035 < 0.05)"
+    },
+    {
+      "blendshape": "jawLeft",
+      "motivo": "troppo rara (freq=0.007 < 0.05)"
+    },
+    {
+      "blendshape": "cheekPuff",
+      "motivo": "troppo rara (freq=0.000 < 0.05)"
+    },
+    {
+      "blendshape": "cheekSquintLeft",
+      "motivo": "troppo rara (freq=0.000 < 0.05)"
+    },
+    {
+      "blendshape": "cheekSquintRight",
+      "motivo": "troppo rara (freq=0.000 < 0.05)"
+    },
+    {
+      "blendshape": "jawForward",
+      "motivo": "troppo rara (freq=0.000 < 0.05)"
+    },
+    {
+      "blendshape": "jawRight",
+      "motivo": "troppo rara (freq=0.000 < 0.05)"
+    },
+    {
+      "blendshape": "noseSneerLeft",
+      "motivo": "troppo rara (freq=0.000 < 0.05)"
+    },
+    {
+      "blendshape": "noseSneerRight",
+      "motivo": "troppo rara (freq=0.000 < 0.05)"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+======================================================================
+REPORT CLUSTERING BLENDSHAPES LIS
+======================================================================
+K ottimale scelto: 3
+Silhouette score: 0.3581
+Numero parole totali: 141
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 0: SOPRACCIGLIA_ABBASSATE_+_AMMICCAMENTO
+Parole (119): ABBASTANZA, ACQUA, AIUTARE, ALTO, AMICO, AMORE, ANNOIARSI, ASPETTA, ASPETTARE, AVERE, BERE, BUONO, CADERE, CALDO, CAPIRE, CASA, CATTIVO, CERTO, CHI, CIBO, CINQUE, CORRERE, COSA, CURIOSO, DIFFICILE, DOMANI, DOPO, DORMIRE, DOVE, DOVERE, DUE, ENORME, ENTRARE, ESSERE, FACILE, FARE, FELICE, FORSE, FORTE, FRATELLO, FREDDO, GELATO, GIUSTO, GRANDE, IERI, IMPOSSIBILE, INVECE, IO, LARGO, LAVORARE, LAVORO, LEI, LINGUA_DEI_SEGNI, LUI, LUNGO, MACCHINA, MADRE, MAGRO, MAI, MALATO, MANGIARE, MEDICO, NEGARE, NO, NOI, NOME, OGGI, ORA, OTTO, PADRE, PARLARE, PAURA, PERCHE, PERCHE', PESANTE, PIANGERE, PICCOLO, PORTARE, POTERE, PRENDERE, PRIMA, PROBLEMA, QUALE, QUANDO, QUASI, QUATTRO, QUI, RABBIA, RIDERE, SALIRE, SBAGLIATO, SCUOLA, SEI_NUM, SEMPRE, SENTIRE, SETTE, SI, SORELLA, SORPRESA, SPINGERE, STANCO, STUDIARE, STUFO, TELEFONO, TEMPO, TIRARE, TRE, TRISTE, TU, UNO, USCIRE, VECCHIO, VEDERE, VENIRE, VERGOGNA, VERO, VIETATO, VOI, VOLERE
+
+Blendshapes dominanti (media > soglia nel cluster):
+  browDownRight                0.889  █████████████████
+  browDownLeft                 0.851  █████████████████
+  eyeBlinkLeft                 0.645  ████████████
+  eyeSquintLeft                0.625  ████████████
+  mouthShrugLower              0.587  ███████████
+  eyeSquintRight               0.577  ███████████
+  eyeBlinkRight                0.519  ██████████
+  mouthPucker                  0.343  ██████
+  mouthRollUpper               0.205  ████
+  mouthRollLower               0.175  ███
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 1: SOPRACCIGLIA_ESTERNE_SU_+_LABBRA_AGGROTTATE
+Parole (14): ANDARE, BELLO, COME, CONTENTO, DAVVERO, EMOZIONARE, GIOIA, LIBRO, NUOVO, POSSIBILE, PROPRIO, SE, SMETTERE, VUOTO
+
+Blendshapes dominanti (media > soglia nel cluster):
+  browOuterUpLeft              0.659  █████████████
+  mouthPucker                  0.596  ███████████
+  browInnerUp                  0.564  ███████████
+  browOuterUpRight             0.520  ██████████
+  mouthRollUpper               0.382  ███████
+  eyeSquintLeft                0.289  █████
+  mouthShrugLower              0.265  █████
+  eyeBlinkLeft                 0.249  ████
+  mouthRollLower               0.226  ████
+  eyeSquintRight               0.205  ████
+  eyeBlinkRight                0.204  ████
+  mouthFunnel                  0.169  ███
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 2: MOUTHLOWERDOWNRIGHT_+_MOUTHLOWERDOWNLEFT
+Parole (8): BASTA, GRASSO, MAGARI, PIANO, PIENO, RIFIUTARE, SICURO, SILENZIO
+
+Blendshapes dominanti (media > soglia nel cluster):
+  mouthLowerDownRight          0.819  ████████████████
+  mouthLowerDownLeft           0.732  ██████████████
+  browOuterUpRight             0.693  █████████████
+  browOuterUpLeft              0.654  █████████████
+  mouthUpperUpRight            0.624  ████████████
+  browInnerUp                  0.606  ████████████
+  mouthUpperUpLeft             0.542  ██████████
+  mouthStretchLeft             0.391  ███████
+  mouthStretchRight            0.269  █████
+  mouthSmileLeft               0.219  ████
+  mouthSmileRight              0.197  ███
+  eyeSquintLeft                0.191  ███
+  eyeSquintRight               0.178  ███
+
+======================================================================
+FINE REPORT
