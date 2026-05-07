@@ -1,62 +1,247 @@
 ======================================================================
 REPORT CLUSTERING BLENDSHAPES LIS
 ======================================================================
-K ottimale scelto: 3
-Silhouette score: 0.3581
-Numero parole totali: 141
+K ottimale scelto: 15
+Silhouette score: 0.2207
+Numero parole totali: 143
 
 ──────────────────────────────────────────────────────────────────────
-CLUSTER 0: SOPRACCIGLIA_ABBASSATE_+_AMMICCAMENTO
-Parole (119): ABBASTANZA, ACQUA, AIUTARE, ALTO, AMICO, AMORE, ANNOIARSI, ASPETTA, ASPETTARE, AVERE, BERE, BUONO, CADERE, CALDO, CAPIRE, CASA, CATTIVO, CERTO, CHI, CIBO, CINQUE, CORRERE, COSA, CURIOSO, DIFFICILE, DOMANI, DOPO, DORMIRE, DOVE, DOVERE, DUE, ENORME, ENTRARE, ESSERE, FACILE, FARE, FELICE, FORSE, FORTE, FRATELLO, FREDDO, GELATO, GIUSTO, GRANDE, IERI, IMPOSSIBILE, INVECE, IO, LARGO, LAVORARE, LAVORO, LEI, LINGUA_DEI_SEGNI, LUI, LUNGO, MACCHINA, MADRE, MAGRO, MAI, MALATO, MANGIARE, MEDICO, NEGARE, NO, NOI, NOME, OGGI, ORA, OTTO, PADRE, PARLARE, PAURA, PERCHE, PERCHE', PESANTE, PIANGERE, PICCOLO, PORTARE, POTERE, PRENDERE, PRIMA, PROBLEMA, QUALE, QUANDO, QUASI, QUATTRO, QUI, RABBIA, RIDERE, SALIRE, SBAGLIATO, SCUOLA, SEI_NUM, SEMPRE, SENTIRE, SETTE, SI, SORELLA, SORPRESA, SPINGERE, STANCO, STUDIARE, STUFO, TELEFONO, TEMPO, TIRARE, TRE, TRISTE, TU, UNO, USCIRE, VECCHIO, VEDERE, VENIRE, VERGOGNA, VERO, VIETATO, VOI, VOLERE
+CLUSTER 0: AMMICCAMENTO_+_SOPRACCIGLIA_ABBASSATE
+Parole (43): ABBASTANZA, AIUTARE, AMICO, AMORE, ASPETTARE, CAPIRE, DOMANI, DOPO, DOVERE, ENTRARE, FACILE, FRATELLO, IERI, INVECE, LARGO, LAVORO, LINGUA_DEI_SEGNI, MACCHINA, MANGIARE, MEDICO, ORA, PORTARE, POTERE, PRIMA, PROBLEMA, QUANDO, SCUOLA, SEMPRE, SENTIRE, SI, SORPRESA, SPINGERE, STANCO, STUFO, TELEFONO, TEMPO, TRE, TU, USCIRE, VEDERE, VERGOGNA, VIETATO, VOLERE
 
 Blendshapes dominanti (media > soglia nel cluster):
-  browDownRight                0.889  █████████████████
-  browDownLeft                 0.851  █████████████████
-  eyeBlinkLeft                 0.645  ████████████
-  eyeSquintLeft                0.625  ████████████
-  mouthShrugLower              0.587  ███████████
-  eyeSquintRight               0.577  ███████████
-  eyeBlinkRight                0.519  ██████████
-  mouthPucker                  0.343  ██████
-  mouthRollUpper               0.205  ████
-  mouthRollLower               0.175  ███
+  eyeBlinkLeft                 0.975  ███████████████████
+  browDownRight                0.894  █████████████████
+  eyeBlinkRight                0.860  █████████████████
+  browDownLeft                 0.842  ████████████████
+  eyeSquintLeft                0.744  ██████████████
+  mouthShrugLower              0.666  █████████████
+  eyeSquintRight               0.665  █████████████
+  mouthPucker                  0.345  ██████
 
 ──────────────────────────────────────────────────────────────────────
-CLUSTER 1: SOPRACCIGLIA_ESTERNE_SU_+_LABBRA_AGGROTTATE
-Parole (14): ANDARE, BELLO, COME, CONTENTO, DAVVERO, EMOZIONARE, GIOIA, LIBRO, NUOVO, POSSIBILE, PROPRIO, SE, SMETTERE, VUOTO
+CLUSTER 1: SOPRACCIGLIA_ABBASSATE_+_LABBRO_INFERIORE_SU
+Parole (28): CIBO, CINQUE, CORRERE, DOVE, DUE, FARE, FREDDO, IMPOSSIBILE, LAVORARE, LEI, MADRE, MAI, MALATO, NO, OGGI, OTTO, PARLARE, PERCHE, PERCHE', PRENDERE, QUI, RABBIA, SALIRE, SORELLA, TRISTE, VECCHIO, VENIRE, VERO
 
 Blendshapes dominanti (media > soglia nel cluster):
-  browOuterUpLeft              0.659  █████████████
-  mouthPucker                  0.596  ███████████
-  browInnerUp                  0.564  ███████████
-  browOuterUpRight             0.520  ██████████
-  mouthRollUpper               0.382  ███████
-  eyeSquintLeft                0.289  █████
-  mouthShrugLower              0.265  █████
-  eyeBlinkLeft                 0.249  ████
-  mouthRollLower               0.226  ████
-  eyeSquintRight               0.205  ████
-  eyeBlinkRight                0.204  ████
-  mouthFunnel                  0.169  ███
+  browDownRight                0.943  ██████████████████
+  browDownLeft                 0.911  ██████████████████
+  mouthShrugLower              0.814  ████████████████
+  eyeSquintLeft                0.464  █████████
+  eyeSquintRight               0.396  ███████
+  eyeBlinkLeft                 0.385  ███████
+  eyeBlinkRight                0.231  ████
 
 ──────────────────────────────────────────────────────────────────────
-CLUSTER 2: MOUTHLOWERDOWNRIGHT_+_MOUTHLOWERDOWNLEFT
-Parole (8): BASTA, GRASSO, MAGARI, PIANO, PIENO, RIFIUTARE, SICURO, SILENZIO
+CLUSTER 2: LABBRA_AGGROTTATE_+_SOPRACCIGLIA_ABBASSATE
+Parole (21): ALTO, BERE, BUONO, CALDO, CASA, CERTO, COSA, CURIOSO, FELICE, GIUSTO, LUI, LUNGO, NOI, PESANTE, PICCOLO, QUALE, QUASI, QUATTRO, SETTE, STUDIARE, UNO
 
 Blendshapes dominanti (media > soglia nel cluster):
-  mouthLowerDownRight          0.819  ████████████████
-  mouthLowerDownLeft           0.732  ██████████████
-  browOuterUpRight             0.693  █████████████
-  browOuterUpLeft              0.654  █████████████
-  mouthUpperUpRight            0.624  ████████████
-  browInnerUp                  0.606  ████████████
-  mouthUpperUpLeft             0.542  ██████████
-  mouthStretchLeft             0.391  ███████
-  mouthStretchRight            0.269  █████
-  mouthSmileLeft               0.219  ████
-  mouthSmileRight              0.197  ███
-  eyeSquintLeft                0.191  ███
-  eyeSquintRight               0.178  ███
+  mouthPucker                  0.950  ███████████████████
+  browDownRight                0.927  ██████████████████
+  browDownLeft                 0.905  ██████████████████
+  eyeSquintLeft                0.678  █████████████
+  eyeSquintRight               0.651  █████████████
+  mouthRollUpper               0.471  █████████
+  eyeBlinkLeft                 0.431  ████████
+  eyeBlinkRight                0.339  ██████
+  mouthRollLower               0.233  ████
+  jawOpen                      0.196  ███
+  mouthShrugLower              0.152  ███
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 3: LABBRO_INFERIORE_SU_+_LABBRO_ARROTOLATO
+Parole (10): ACQUA, CATTIVO, FORTE, GONFIO, MAGRO, NEGARE, NOME, PAURA, POSSIBILE, VOI
+
+Blendshapes dominanti (media > soglia nel cluster):
+  mouthShrugLower              0.800  ███████████████
+  mouthRollLower               0.697  █████████████
+  browDownRight                0.674  █████████████
+  browDownLeft                 0.639  ████████████
+  mouthRollUpper               0.627  ████████████
+  eyeSquintLeft                0.394  ███████
+  eyeSquintRight               0.366  ███████
+  eyeBlinkLeft                 0.314  ██████
+  mouthPucker                  0.211  ████
+  eyeBlinkRight                0.178  ███
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 4: SOPRACCIGLIA_ESTERNE_SU_+_SOPRACCIGLIA_INTERNE_SU
+Parole (9): ANDARE, BELLO, CADERE, DAVVERO, LIBRO, NUOVO, SE, SMETTERE, VUOTO
+
+Blendshapes dominanti (media > soglia nel cluster):
+  browOuterUpLeft              0.823  ████████████████
+  browInnerUp                  0.679  █████████████
+  browOuterUpRight             0.594  ███████████
+  mouthShrugLower              0.475  █████████
+  eyeBlinkLeft                 0.474  █████████
+  eyeBlinkRight                0.410  ████████
+  eyeSquintLeft                0.333  ██████
+  mouthPucker                  0.315  ██████
+  eyeSquintRight               0.285  █████
+  mouthRollLower               0.267  █████
+  mouthRollUpper               0.175  ███
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 5: SOPRACCIGLIA_ABBASSATE_+_AMMICCAMENTO
+Parole (7): ENORME, ESSERE, GELATO, IO, PADRE, RIDERE, SBAGLIATO
+
+Blendshapes dominanti (media > soglia nel cluster):
+  browDownRight                0.937  ██████████████████
+  browDownLeft                 0.902  ██████████████████
+  eyeBlinkLeft                 0.815  ████████████████
+  eyeSquintRight               0.679  █████████████
+  eyeSquintLeft                0.670  █████████████
+  eyeBlinkRight                0.596  ███████████
+  mouthShrugLower              0.393  ███████
+  mouthPressLeft               0.311  ██████
+  mouthPressRight              0.222  ████
+  mouthSmileLeft               0.181  ███
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 6: SOPRACCIGLIA_ABBASSATE_+_LABBRO_INFERIORE_SU
+Parole (5): AVERE, DORMIRE, FORSE, PIANGERE, TIRARE
+
+Blendshapes dominanti (media > soglia nel cluster):
+  browDownRight                1.000  ████████████████████
+  browDownLeft                 0.975  ███████████████████
+  mouthShrugLower              0.717  ██████████████
+  eyeSquintRight               0.678  █████████████
+  eyeSquintLeft                0.615  ████████████
+  eyeBlinkLeft                 0.578  ███████████
+  mouthDimpleLeft              0.463  █████████
+  eyeBlinkRight                0.425  ████████
+  mouthPressLeft               0.423  ████████
+  mouthPressRight              0.306  ██████
+  mouthShrugUpper              0.229  ████
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 7: MOUTHLOWERDOWNRIGHT_+_MOUTHLOWERDOWNLEFT
+Parole (3): MAGARI, PIANO, RIFIUTARE
+
+Blendshapes dominanti (media > soglia nel cluster):
+  mouthLowerDownRight          0.938  ██████████████████
+  mouthLowerDownLeft           0.896  █████████████████
+  browOuterUpRight             0.832  ████████████████
+  browOuterUpLeft              0.743  ██████████████
+  browInnerUp                  0.676  █████████████
+  mouthStretchLeft             0.382  ███████
+  mouthUpperUpRight            0.270  █████
+  eyeWideRight                 0.223  ████
+  mouthUpperUpLeft             0.200  ████
+  jawOpen                      0.195  ███
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 8: LABBRA_AGGROTTATE_+_MOUTHROLLUPPER
+Parole (3): COME, CONTENTO, PROPRIO
+
+Blendshapes dominanti (media > soglia nel cluster):
+  mouthPucker                  1.000  ████████████████████
+  mouthRollUpper               0.790  ███████████████
+  mouthFunnel                  0.531  ██████████
+  eyeSquintLeft                0.512  ██████████
+  browDownRight                0.412  ████████
+  browDownLeft                 0.363  ███████
+  jawOpen                      0.284  █████
+  eyeSquintRight               0.250  █████
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 9: SOPRACCIGLIA_ESTERNE_SU_+_SOPRACCIGLIA_INTERNE_SU
+Parole (3): BASTA, SICURO, SILENZIO
+
+Blendshapes dominanti (media > soglia nel cluster):
+  browOuterUpLeft              1.000  ████████████████████
+  browOuterUpRight             0.999  ███████████████████
+  browInnerUp                  0.939  ██████████████████
+  mouthUpperUpRight            0.839  ████████████████
+  mouthUpperUpLeft             0.752  ███████████████
+  mouthLowerDownRight          0.697  █████████████
+  mouthLowerDownLeft           0.626  ████████████
+  mouthStretchRight            0.547  ██████████
+  mouthStretchLeft             0.503  ██████████
+  mouthPressRight              0.184  ███
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 10: MOUTHPRESSRIGHT_+_MOUTHPRESSLEFT
+Parole (3): ASPETTA, SAZIO, SEI_NUM
+
+Blendshapes dominanti (media > soglia nel cluster):
+  mouthPressRight              0.843  ████████████████
+  mouthPressLeft               0.805  ████████████████
+  mouthShrugLower              0.466  █████████
+  browDownRight                0.436  ████████
+  eyeSquintLeft                0.414  ████████
+  browDownLeft                 0.353  ███████
+  eyeSquintRight               0.352  ███████
+  eyeBlinkLeft                 0.327  ██████
+  mouthSmileLeft               0.316  ██████
+  mouthSmileRight              0.265  █████
+  eyeBlinkRight                0.259  █████
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 11: MOUTHUPPERUPRIGHT_+_MOUTHUPPERUPLEFT
+Parole (3): ANNOIARSI, CHI, DIFFICILE
+
+Blendshapes dominanti (media > soglia nel cluster):
+  mouthUpperUpRight            0.817  ████████████████
+  mouthUpperUpLeft             0.779  ███████████████
+  browDownLeft                 0.706  ██████████████
+  eyeSquintRight               0.699  █████████████
+  browDownRight                0.696  █████████████
+  eyeSquintLeft                0.600  ████████████
+  eyeBlinkLeft                 0.539  ██████████
+  eyeBlinkRight                0.457  █████████
+  mouthLowerDownLeft           0.248  ████
+  mouthLowerDownRight          0.209  ████
+  mouthShrugUpper              0.186  ███
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 12: MOUTHUPPERUPRIGHT_+_MOUTHLOWERDOWNRIGHT
+Parole (2): GRASSO, PIENO
+
+Blendshapes dominanti (media > soglia nel cluster):
+  mouthUpperUpRight            0.830  ████████████████
+  mouthLowerDownRight          0.825  ████████████████
+  mouthSmileLeft               0.750  ██████████████
+  mouthUpperUpLeft             0.742  ██████████████
+  mouthSmileRight              0.685  █████████████
+  mouthLowerDownLeft           0.646  ████████████
+  eyeSquintRight               0.575  ███████████
+  eyeSquintLeft                0.573  ███████████
+  browDownLeft                 0.307  ██████
+  eyeBlinkLeft                 0.264  █████
+  mouthStretchLeft             0.237  ████
+  browDownRight                0.221  ████
+  eyeBlinkRight                0.169  ███
+  jawOpen                      0.152  ███
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 13: LABBRA_AGGROTTATE_+_SOPRACCIGLIA_ESTERNE_SU
+Parole (2): EMOZIONARE, GIOIA
+
+Blendshapes dominanti (media > soglia nel cluster):
+  mouthPucker                  1.000  ████████████████████
+  browOuterUpLeft              1.000  ████████████████████
+  browOuterUpRight             1.000  ████████████████████
+  browInnerUp                  1.000  ████████████████████
+  mouthRollUpper               0.715  ██████████████
+  eyeWideRight                 0.484  █████████
+  mouthFunnel                  0.384  ███████
+  jawOpen                      0.229  ████
+
+──────────────────────────────────────────────────────────────────────
+CLUSTER 14: SOPRACCIGLIA_ABBASSATE_+_MOUTHDIMPLERIGHT
+Parole (1): GRANDE
+
+Blendshapes dominanti (media > soglia nel cluster):
+  browDownRight                1.000  ████████████████████
+  browDownLeft                 1.000  ████████████████████
+  mouthDimpleRight             0.812  ████████████████
+  eyeSquintLeft                0.781  ███████████████
+  eyeSquintRight               0.639  ████████████
+  mouthPucker                  0.511  ██████████
+  jawOpen                      0.505  ██████████
+  eyeBlinkRight                0.170  ███
 
 ======================================================================
 FINE REPORT

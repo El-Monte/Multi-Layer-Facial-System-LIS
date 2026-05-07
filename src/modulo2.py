@@ -34,35 +34,31 @@ def calcola_durata(glossa_data):
     return DURATE_KB.get(tratto, 89)
 
 def determina_posa_muscolare(glossa_data):
-    """
-    IL CUORE DEL SISTEMA: 
-    Smista tra dati reali (Ground Truth) e dati generati (Prototipi).
-    """
-    firma = glossa_data.get("firma", "DEFAULT")
+    nome = glossa_data.get("p", "").upper()
     tratto = glossa_data.get("tratto", "neutral")
-    radice = glossa_data.get("radice_labiale", glossa_data.get("p", "")[:3])
+    firma = glossa_data.get("firma", "DEFAULT")
     peso = glossa_data.get("peso", 0.5)
     
-    # 1. Partiamo da una base di valori minimi (nessuna attivazione)
+    # 1. Base Neutra
     bs_target = {k: v.get("min", 0.0) for k, v in RANGE_MAP.items()}
 
-    # 2. SE IL SEGNO È NOTO: Fedeltà assoluta (Non tocchiamo i dati video)
+    # --- FIX 1: FILTRO ANTI-BLINK ---
+    # Escludiamo i blink dai calcoli di posa fissa
+    bs_da_escludere = ["eyeBlinkLeft", "eyeBlinkRight"]
+
+    # 2. Logica Prototipo (Sinergia)
+    if tratto in PROTOTIPI:
+        for bs, val in PROTOTIPI[tratto].items():
+            if bs in bs_da_escludere: continue # Salta i blink
+            bs_target[bs] = min(1.0, val * peso * BOOST_FACTOR)
+
+    # 3. Logica Firma (Firma Reale)
     if firma != "DEFAULT" and firma in FIRME:
         for bs, val in FIRME[firma]["blendshapes"].items():
-            bs_target[bs] = val # Il dato video è la verità
-
-    # 3. SE IL SEGNO È NUOVO: Generazione (Usiamo le sinergie)
-    else:
-        # A. Applichiamo la sinergia del tratto (con Boost perché è un'invenzione)
-        if tratto in PROTOTIPI:
-            for bs, val in PROTOTIPI[tratto].items():
-                bs_target[bs] = min(1.0, val * peso * BOOST_FACTOR)
-        
-        # B. Aggiungiamo il mouthing (l'articolazione della bocca)
-        labiale = genera_mouthing(radice)
-        for bs, val in labiale.items():
-            bs_target[bs] = max(bs_target.get(bs, 0), min(1.0, val * peso * BOOST_FACTOR))
-
+            # FILTRO ANTI-BLINK: Ignora i blink salvati nella firma
+            if bs in ["eyeBlinkLeft", "eyeBlinkRight"]: 
+                continue 
+            bs_target[bs] = min(1.0, bs_target.get(bs, 0) + (val * peso * BOOST_FACTOR))
     return {k: round(v, 3) for k, v in bs_target.items()}
 
 def esegui_mappatura():

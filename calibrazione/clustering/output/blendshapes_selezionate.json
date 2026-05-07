@@ -5,20 +5,20 @@
     "eyeBlinkLeft",
     "browDownRight",
     "eyeBlinkRight",
-    "mouthPucker",
     "browDownLeft",
+    "mouthPucker",
     "eyeSquintRight",
     "eyeSquintLeft",
     "mouthRollUpper",
-    "browOuterUpLeft",
     "mouthRollLower",
+    "browOuterUpLeft",
     "browOuterUpRight",
     "browInnerUp",
     "mouthPressLeft",
+    "mouthPressRight",
     "mouthUpperUpRight",
     "mouthUpperUpLeft",
     "mouthLowerDownRight",
-    "mouthPressRight",
     "mouthLowerDownLeft",
     "mouthShrugUpper",
     "jawOpen",
@@ -35,11 +35,11 @@
   "escluse": [
     {
       "blendshape": "mouthClose",
-      "motivo": "troppo rara (freq=0.043 < 0.05)"
+      "motivo": "troppo rara (freq=0.042 < 0.05)"
     },
     {
       "blendshape": "eyeWideLeft",
-      "motivo": "poca varianza (0.00203 < 0.005)"
+      "motivo": "troppo rara (freq=0.049 < 0.05)"
     },
     {
       "blendshape": "mouthRight",

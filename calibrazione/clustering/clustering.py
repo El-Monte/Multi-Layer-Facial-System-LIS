@@ -35,7 +35,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent.parent
 OUTPUT_DIR = BASE_DIR / "calibrazione" / "clustering" / "output"
 
 INPUT_MATRICE = OUTPUT_DIR / "matrice_clustering.json"
-OUTPUT_CLUSTERS = OUTPUT_DIR / "clusters.json"
+OUTPUT_CLUSTERS = OUTPUT_DIR / "clusters_raw.json"
 OUTPUT_REPORT = OUTPUT_DIR / "report_clustering.txt"
 OUTPUT_HEATMAP = OUTPUT_DIR / "heatmap_clusters.png"
 OUTPUT_GOMITO = OUTPUT_DIR / "grafico_scelta_k.png"

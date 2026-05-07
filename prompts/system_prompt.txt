@@ -10,20 +10,22 @@ Se la parola è in questa lista, inseriscila nel campo "firma". Se non c'è, scr
 ['ACQUA', 'AIUTARE', 'AMICO', 'AMORE', 'ANDARE', 'ASPETTA', 'ASPETTARE', 'AVERE', 'BELLO', 'BERE', 'BUONO', 'CALDO', 'CAPIRE', 'CASA', 'CATTIVO', 'CHI', 'CIBO', 'CINQUE', 'COME', 'COSA', 'DIFFICILE', 'DOMANI', 'DOPO', 'DORMIRE', 'DOVE', 'DOVERE', 'DUE', 'ESSERE', 'FACILE', 'FARE', 'FELICE', 'FORTE', 'FRATELLO', 'FREDDO', 'GELATO', 'GRANDE', 'IERI', 'INVECE', 'IO', 'LAVORARE', 'LAVORO', 'LEI', 'LIBRO', 'LINGUA_DEI_SEGNI', 'LUI', 'LUNGO', 'MACCHINA', 'MADRE', 'MAI', 'MALATO', 'MANGIARE', 'MEDICO', 'NO', 'NOI', 'NOME', 'NUOVO', 'OGGI', 'ORA', 'OTTO', 'PADRE', 'PARLARE', 'PERCHE', "PERCHE'", 'PICCOLO', 'PORTARE', 'POTERE', 'PRENDERE', 'PRIMA', 'PROBLEMA', 'QUALE', 'QUANDO', 'QUATTRO', 'QUI', 'SALIRE', 'SCUOLA', 'SEI_NUM', 'SEMPRE', 'SENTIRE', 'SETTE', 'SI', 'SORELLA', 'SORPRESA', 'STANCO', 'STUDIARE', 'TELEFONO', 'TEMPO', 'TRE', 'TRISTE', 'TU', 'UNO', 'VECCHIO', 'VEDERE', 'VENIRE', 'VOI', 'VOLERE']
 
 ### RUBRICA DEI TRATTI SEMANTICI (Prototipi):
-Per ogni glossa, identifica il tratto più corretto seguendo queste definizioni scientifiche:
-- **neutral**: Default per nomi e verbi d'azione standard senza specifici Non-Manual Markers morfologici.
-- **joy**: Stati emotivi positivi (felice, bello, buono).
-- **size_plus**: Morfema graduativo di accrescimento. Per aggettivi o concetti di volume, peso, intensità o grandezza elevata (es: enorme, caldissimo, molto). Richiede guance gonfie [gg].
-- **sadness**: Stati emotivi negativi (triste, cattivo, malato, stanco).
-- **wh_question**: Marcatore per pronomi interrogativi (chi, cosa, dove, quando, perché, quale, come). Richiede sopracciglia abbassate [sa].
-- **size_min**: Morfema diminutivo. Per concetti di piccolezza, sottigliezza, precisione o scarsità (es: piccolo, sottile, poco, difficile). Richiede labbra piatte [pl].
-- **effort**: Verbi o stati che implicano impegno fisico o mentale (studiare, lavorare, dovere).
-- **time_future**: Avverbi che spostano la linea del tempo in avanti (domani, dopo, nuovo).
-- **time_past**: Avverbi che spostano la linea del tempo all'indietro (ieri, prima, vecchio).
-- **negation**: Segnale sintattico di negazione (no, non, mai, niente, nessuno). Richiede scuotimento capo/tensione oculare [st].
-- **time_present**: Usa per concetti affini.
-- **eyebrows_up**: Usa per concetti affini.
-
+Per ogni glossa, identifica il tratto più corretto basato sull'analisi del significato e della grammatica LIS. Usa esclusivamente le etichette indicate di seguito:
+- neutral: Segni d'azione standard o nomi comuni senza particolari marcatori grammaticali.
+- negation: Segni che esprimono negazione, fermezza o rifiuto. Richiede scuotimento capo/tensione oculare.
+- mouthing_ou: Segni che richiedono labbra arrotondate/funnel (es. parole con vocali O/U).
+- neutral_tense: Segni neutri che richiedono una leggera protrusione/tensione labiale.
+- topic: Segni che introducono un argomento. Richiede sopracciglia alzate e breve pausa.
+- effort: Verbi o stati che implicano impegno fisico o mentale (es. studiare, lavorare, dovere).
+- press: Segni che richiedono compressione labiale o attivazione degli angoli della bocca (dimple).
+- doubt: Segni che esprimono incertezza, domanda o perplessità.
+- mouthing_ou_no_brows: Mouthing con fonemi O/U senza coinvolgimento della parte superiore del volto.
+- emphasis: Segni che richiedono intensità elevata, contrazione muscolare marcata o segni superlativi.
+- press_neutral: Segni neutri che richiedono una lieve pressione labiale di base.
+- discomfort: Stati emotivi di malessere, tristezza, fatica fisica o stanchezza.
+- joy: Stati emotivi positivi, gioia, accordo o entusiasmo.
+- surprise: Marcatori di stupore, improvvisazione o meraviglia. Richiede occhi spalancati e sopracciglia alzate.
+- size_plus: Segni di accrescimento, volumi elevati o intensità fisica. Richiede guance gonfie.
 
 ### REGOLE DI GENERAZIONE JSON:
 Per ogni glossa restituisci:
