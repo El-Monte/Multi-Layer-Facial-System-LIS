@@ -1,7 +1,6 @@
 {
   "metadata": {
     "n_parole": 143,
-    "n_blendshapes": 43,
     "blendshapes_usate": [
       "browDownLeft",
       "browDownRight",
@@ -46,23 +45,12 @@
       "mouthUpperUpRight",
       "noseSneerLeft",
       "noseSneerRight"
-    ],
-    "blendshapes_escluse": [
-      "eyeLookOutRight",
-      "eyeLookUpLeft",
-      "eyeLookDownRight",
-      "eyeLookOutLeft",
-      "eyeLookInRight",
-      "eyeLookInLeft",
-      "eyeLookUpRight",
-      "_neutral",
-      "eyeLookDownLeft"
-    ],
-    "nota": "Valori raw dal picco, normalizzati solo da estrazione_ground_truth.py (scala 0.02-0.6 → 0-1). Nessun boost applicato."
+    ]
   },
   "parole": {
     "ABBASTANZA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.773,
         "browDownRight": 0.981,
         "browInnerUp": 0.0,
@@ -73,6 +61,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.771,
+        "eyeLookDownRight": 0.774,
+        "eyeLookInLeft": 0.021,
+        "eyeLookInRight": 0.245,
+        "eyeLookOutLeft": 0.234,
+        "eyeLookOutRight": 0.023,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.003,
         "eyeSquintLeft": 0.903,
         "eyeSquintRight": 0.954,
         "eyeWideLeft": 0.0,
@@ -108,12 +104,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 19,
-      "intensita_picco": 6.433,
-      "n_frames_totali": 84,
-      "n_bs_attive": 10
+      "n_frames_totali": 84
     },
     "ACQUA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.729,
         "browDownRight": 0.756,
         "browInnerUp": 0.0,
@@ -124,6 +119,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.244,
         "eyeBlinkRight": 0.157,
+        "eyeLookDownLeft": 0.176,
+        "eyeLookDownRight": 0.205,
+        "eyeLookInLeft": 0.029,
+        "eyeLookInRight": 0.092,
+        "eyeLookOutLeft": 0.138,
+        "eyeLookOutRight": 0.059,
+        "eyeLookUpLeft": 0.042,
+        "eyeLookUpRight": 0.033,
         "eyeSquintLeft": 0.456,
         "eyeSquintRight": 0.224,
         "eyeWideLeft": 0.0,
@@ -159,12 +162,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 22,
-      "intensita_picco": 4.46,
-      "n_frames_totali": 96,
-      "n_bs_attive": 11
+      "n_frames_totali": 96
     },
     "AIUTARE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -175,6 +177,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.783,
+        "eyeLookDownRight": 0.795,
+        "eyeLookInLeft": 0.016,
+        "eyeLookInRight": 0.203,
+        "eyeLookOutLeft": 0.243,
+        "eyeLookOutRight": 0.037,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.003,
         "eyeSquintLeft": 0.913,
         "eyeSquintRight": 0.83,
         "eyeWideLeft": 0.0,
@@ -210,12 +220,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 25,
-      "intensita_picco": 7.152,
-      "n_frames_totali": 86,
-      "n_bs_attive": 9
+      "n_frames_totali": 86
     },
     "ALTO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.592,
         "browDownRight": 0.588,
         "browInnerUp": 0.0,
@@ -226,6 +235,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.161,
         "eyeBlinkRight": 0.078,
+        "eyeLookDownLeft": 0.148,
+        "eyeLookDownRight": 0.162,
+        "eyeLookInLeft": 0.135,
+        "eyeLookInRight": 0.036,
+        "eyeLookOutLeft": 0.045,
+        "eyeLookOutRight": 0.139,
+        "eyeLookUpLeft": 0.058,
+        "eyeLookUpRight": 0.055,
         "eyeSquintLeft": 0.702,
         "eyeSquintRight": 0.475,
         "eyeWideLeft": 0.0,
@@ -261,12 +278,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 71,
-      "intensita_picco": 5.205,
-      "n_frames_totali": 104,
-      "n_bs_attive": 12
+      "n_frames_totali": 104
     },
     "AMICO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.602,
         "browDownRight": 0.522,
         "browInnerUp": 0.0,
@@ -277,6 +293,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.651,
+        "eyeLookDownLeft": 0.46,
+        "eyeLookDownRight": 0.445,
+        "eyeLookInLeft": 0.032,
+        "eyeLookInRight": 0.151,
+        "eyeLookOutLeft": 0.141,
+        "eyeLookOutRight": 0.029,
+        "eyeLookUpLeft": 0.011,
+        "eyeLookUpRight": 0.014,
         "eyeSquintLeft": 0.507,
         "eyeSquintRight": 0.5,
         "eyeWideLeft": 0.0,
@@ -312,12 +336,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 25,
-      "intensita_picco": 5.3,
-      "n_frames_totali": 105,
-      "n_bs_attive": 11
+      "n_frames_totali": 105
     },
     "AMORE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.858,
         "browDownRight": 0.921,
         "browInnerUp": 0.0,
@@ -328,6 +351,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.599,
+        "eyeLookDownLeft": 0.511,
+        "eyeLookDownRight": 0.526,
+        "eyeLookInLeft": 0.031,
+        "eyeLookInRight": 0.118,
+        "eyeLookOutLeft": 0.143,
+        "eyeLookOutRight": 0.054,
+        "eyeLookUpLeft": 0.008,
+        "eyeLookUpRight": 0.011,
         "eyeSquintLeft": 0.533,
         "eyeSquintRight": 0.551,
         "eyeWideLeft": 0.0,
@@ -363,12 +394,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 10,
-      "intensita_picco": 6.174,
-      "n_frames_totali": 74,
-      "n_bs_attive": 11
+      "n_frames_totali": 74
     },
     "ANDARE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 1.0,
@@ -379,6 +409,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.061,
         "eyeBlinkRight": 0.004,
+        "eyeLookDownLeft": 0.081,
+        "eyeLookDownRight": 0.092,
+        "eyeLookInLeft": 0.021,
+        "eyeLookInRight": 0.141,
+        "eyeLookOutLeft": 0.154,
+        "eyeLookOutRight": 0.034,
+        "eyeLookUpLeft": 0.09,
+        "eyeLookUpRight": 0.103,
         "eyeSquintLeft": 0.344,
         "eyeSquintRight": 0.13,
         "eyeWideLeft": 0.0,
@@ -414,12 +452,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 0,
-      "intensita_picco": 3.965,
-      "n_frames_totali": 90,
-      "n_bs_attive": 11
+      "n_frames_totali": 90
     },
     "ANNOIARSI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.118,
         "browDownRight": 0.089,
         "browInnerUp": 0.0,
@@ -430,6 +467,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.859,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.71,
+        "eyeLookDownRight": 0.701,
+        "eyeLookInLeft": 0.008,
+        "eyeLookInRight": 0.381,
+        "eyeLookOutLeft": 0.382,
+        "eyeLookOutRight": 0.008,
+        "eyeLookUpLeft": 0.007,
+        "eyeLookUpRight": 0.003,
         "eyeSquintLeft": 0.959,
         "eyeSquintRight": 0.791,
         "eyeWideLeft": 0.0,
@@ -465,12 +510,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 43,
-      "intensita_picco": 7.099,
-      "n_frames_totali": 75,
-      "n_bs_attive": 12
+      "n_frames_totali": 75
     },
     "ASPETTA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.939,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -481,6 +525,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.432,
         "eyeBlinkRight": 0.226,
+        "eyeLookDownLeft": 0.333,
+        "eyeLookDownRight": 0.277,
+        "eyeLookInLeft": 0.0,
+        "eyeLookInRight": 0.283,
+        "eyeLookOutLeft": 0.307,
+        "eyeLookOutRight": 0.021,
+        "eyeLookUpLeft": 0.031,
+        "eyeLookUpRight": 0.042,
         "eyeSquintLeft": 0.423,
         "eyeSquintRight": 0.559,
         "eyeWideLeft": 0.0,
@@ -516,12 +568,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 105,
-      "intensita_picco": 6.104,
-      "n_frames_totali": 106,
-      "n_bs_attive": 12
+      "n_frames_totali": 106
     },
     "ASPETTARE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.51,
         "browDownRight": 0.413,
         "browInnerUp": 0.0,
@@ -532,6 +583,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.988,
+        "eyeLookDownLeft": 0.72,
+        "eyeLookDownRight": 0.729,
+        "eyeLookInLeft": 0.061,
+        "eyeLookInRight": 0.073,
+        "eyeLookOutLeft": 0.09,
+        "eyeLookOutRight": 0.072,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.003,
         "eyeSquintLeft": 0.701,
         "eyeSquintRight": 0.492,
         "eyeWideLeft": 0.0,
@@ -567,12 +626,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 26,
-      "intensita_picco": 5.98,
-      "n_frames_totali": 111,
-      "n_bs_attive": 10
+      "n_frames_totali": 111
     },
     "AVERE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.965,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -583,6 +641,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.391,
         "eyeBlinkRight": 0.303,
+        "eyeLookDownLeft": 0.138,
+        "eyeLookDownRight": 0.134,
+        "eyeLookInLeft": 0.037,
+        "eyeLookInRight": 0.076,
+        "eyeLookOutLeft": 0.119,
+        "eyeLookOutRight": 0.073,
+        "eyeLookUpLeft": 0.062,
+        "eyeLookUpRight": 0.073,
         "eyeSquintLeft": 0.568,
         "eyeSquintRight": 0.668,
         "eyeWideLeft": 0.0,
@@ -618,12 +684,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 65,
-      "intensita_picco": 5.985,
-      "n_frames_totali": 91,
-      "n_bs_attive": 12
+      "n_frames_totali": 91
     },
     "BASTA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 1.0,
@@ -634,6 +699,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.02,
         "eyeBlinkRight": 0.0,
+        "eyeLookDownLeft": 0.595,
+        "eyeLookDownRight": 0.585,
+        "eyeLookInLeft": 0.014,
+        "eyeLookInRight": 0.361,
+        "eyeLookOutLeft": 0.352,
+        "eyeLookOutRight": 0.007,
+        "eyeLookUpLeft": 0.01,
+        "eyeLookUpRight": 0.008,
         "eyeSquintLeft": 0.071,
         "eyeSquintRight": 0.017,
         "eyeWideLeft": 0.031,
@@ -669,12 +742,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 20,
-      "intensita_picco": 8.565,
-      "n_frames_totali": 71,
-      "n_bs_attive": 16
+      "n_frames_totali": 71
     },
     "BELLO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 0.809,
@@ -685,6 +757,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.038,
         "eyeBlinkRight": 0.0,
+        "eyeLookDownLeft": 0.268,
+        "eyeLookDownRight": 0.264,
+        "eyeLookInLeft": 0.009,
+        "eyeLookInRight": 0.359,
+        "eyeLookOutLeft": 0.351,
+        "eyeLookOutRight": 0.009,
+        "eyeLookUpLeft": 0.023,
+        "eyeLookUpRight": 0.026,
         "eyeSquintLeft": 0.048,
         "eyeSquintRight": 0.073,
         "eyeWideLeft": 0.0,
@@ -720,12 +800,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 19,
-      "intensita_picco": 4.847,
-      "n_frames_totali": 54,
-      "n_bs_attive": 8
+      "n_frames_totali": 54
     },
     "BERE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -736,6 +815,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.521,
         "eyeBlinkRight": 0.537,
+        "eyeLookDownLeft": 0.349,
+        "eyeLookDownRight": 0.385,
+        "eyeLookInLeft": 0.236,
+        "eyeLookInRight": 0.016,
+        "eyeLookOutLeft": 0.033,
+        "eyeLookOutRight": 0.268,
+        "eyeLookUpLeft": 0.027,
+        "eyeLookUpRight": 0.02,
         "eyeSquintLeft": 0.788,
         "eyeSquintRight": 0.758,
         "eyeWideLeft": 0.0,
@@ -771,12 +858,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 34,
-      "intensita_picco": 7.418,
-      "n_frames_totali": 82,
-      "n_bs_attive": 12
+      "n_frames_totali": 82
     },
     "BUONO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.98,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -787,6 +873,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.133,
         "eyeBlinkRight": 0.107,
+        "eyeLookDownLeft": 0.093,
+        "eyeLookDownRight": 0.088,
+        "eyeLookInLeft": 0.002,
+        "eyeLookInRight": 0.427,
+        "eyeLookOutLeft": 0.577,
+        "eyeLookOutRight": 0.016,
+        "eyeLookUpLeft": 0.096,
+        "eyeLookUpRight": 0.087,
         "eyeSquintLeft": 0.843,
         "eyeSquintRight": 0.442,
         "eyeWideLeft": 0.0,
@@ -822,12 +916,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 48,
-      "intensita_picco": 4.929,
-      "n_frames_totali": 75,
-      "n_bs_attive": 9
+      "n_frames_totali": 75
     },
     "CADERE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 0.22,
@@ -838,6 +931,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.982,
+        "eyeLookDownLeft": 0.728,
+        "eyeLookDownRight": 0.737,
+        "eyeLookInLeft": 0.028,
+        "eyeLookInRight": 0.182,
+        "eyeLookOutLeft": 0.182,
+        "eyeLookOutRight": 0.037,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.004,
         "eyeSquintLeft": 0.522,
         "eyeSquintRight": 0.487,
         "eyeWideLeft": 0.0,
@@ -873,12 +974,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 12,
-      "intensita_picco": 6.114,
-      "n_frames_totali": 60,
-      "n_bs_attive": 11
+      "n_frames_totali": 60
     },
     "CALDO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -889,6 +989,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.375,
         "eyeBlinkRight": 0.343,
+        "eyeLookDownLeft": 0.252,
+        "eyeLookDownRight": 0.274,
+        "eyeLookInLeft": 0.034,
+        "eyeLookInRight": 0.053,
+        "eyeLookOutLeft": 0.161,
+        "eyeLookOutRight": 0.14,
+        "eyeLookUpLeft": 0.036,
+        "eyeLookUpRight": 0.03,
         "eyeSquintLeft": 0.643,
         "eyeSquintRight": 0.543,
         "eyeWideLeft": 0.0,
@@ -924,12 +1032,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 31,
-      "intensita_picco": 7.865,
-      "n_frames_totali": 108,
-      "n_bs_attive": 13
+      "n_frames_totali": 108
     },
     "CAPIRE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.994,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -940,6 +1047,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.762,
+        "eyeLookDownRight": 0.79,
+        "eyeLookInLeft": 0.295,
+        "eyeLookInRight": 0.014,
+        "eyeLookOutLeft": 0.033,
+        "eyeLookOutRight": 0.29,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.003,
         "eyeSquintLeft": 0.957,
         "eyeSquintRight": 0.865,
         "eyeWideLeft": 0.0,
@@ -975,12 +1090,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 33,
-      "intensita_picco": 7.457,
-      "n_frames_totali": 70,
-      "n_bs_attive": 11
+      "n_frames_totali": 70
     },
     "CASA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -991,6 +1105,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.427,
         "eyeBlinkRight": 0.34,
+        "eyeLookDownLeft": 0.25,
+        "eyeLookDownRight": 0.239,
+        "eyeLookInLeft": 0.009,
+        "eyeLookInRight": 0.243,
+        "eyeLookOutLeft": 0.266,
+        "eyeLookOutRight": 0.027,
+        "eyeLookUpLeft": 0.036,
+        "eyeLookUpRight": 0.04,
         "eyeSquintLeft": 0.616,
         "eyeSquintRight": 0.679,
         "eyeWideLeft": 0.0,
@@ -1026,12 +1148,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 55,
-      "intensita_picco": 6.545,
-      "n_frames_totali": 86,
-      "n_bs_attive": 10
+      "n_frames_totali": 86
     },
     "CATTIVO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.739,
         "browDownRight": 0.891,
         "browInnerUp": 0.0,
@@ -1042,6 +1163,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.128,
         "eyeBlinkRight": 0.114,
+        "eyeLookDownLeft": 0.177,
+        "eyeLookDownRight": 0.206,
+        "eyeLookInLeft": 0.026,
+        "eyeLookInRight": 0.096,
+        "eyeLookOutLeft": 0.149,
+        "eyeLookOutRight": 0.062,
+        "eyeLookUpLeft": 0.047,
+        "eyeLookUpRight": 0.03,
         "eyeSquintLeft": 0.601,
         "eyeSquintRight": 0.159,
         "eyeWideLeft": 0.0,
@@ -1077,12 +1206,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 5,
-      "intensita_picco": 5.03,
-      "n_frames_totali": 97,
-      "n_bs_attive": 14
+      "n_frames_totali": 97
     },
     "CERTO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -1093,6 +1221,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.35,
         "eyeBlinkRight": 0.125,
+        "eyeLookDownLeft": 0.232,
+        "eyeLookDownRight": 0.201,
+        "eyeLookInLeft": 0.001,
+        "eyeLookInRight": 0.545,
+        "eyeLookOutLeft": 0.67,
+        "eyeLookOutRight": 0.012,
+        "eyeLookUpLeft": 0.037,
+        "eyeLookUpRight": 0.039,
         "eyeSquintLeft": 0.768,
         "eyeSquintRight": 0.627,
         "eyeWideLeft": 0.0,
@@ -1128,12 +1264,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 36,
-      "intensita_picco": 5.401,
-      "n_frames_totali": 63,
-      "n_bs_attive": 9
+      "n_frames_totali": 63
     },
     "CHI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -1144,6 +1279,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.451,
         "eyeBlinkRight": 0.262,
+        "eyeLookDownLeft": 0.366,
+        "eyeLookDownRight": 0.361,
+        "eyeLookInLeft": 0.027,
+        "eyeLookInRight": 0.063,
+        "eyeLookOutLeft": 0.158,
+        "eyeLookOutRight": 0.084,
+        "eyeLookUpLeft": 0.017,
+        "eyeLookUpRight": 0.019,
         "eyeSquintLeft": 0.52,
         "eyeSquintRight": 0.629,
         "eyeWideLeft": 0.0,
@@ -1179,12 +1322,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 32,
-      "intensita_picco": 6.128,
-      "n_frames_totali": 61,
-      "n_bs_attive": 15
+      "n_frames_totali": 61
     },
     "CIBO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.459,
         "browDownRight": 0.504,
         "browInnerUp": 0.0,
@@ -1195,6 +1337,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.202,
         "eyeBlinkRight": 0.151,
+        "eyeLookDownLeft": 0.28,
+        "eyeLookDownRight": 0.277,
+        "eyeLookInLeft": 0.009,
+        "eyeLookInRight": 0.153,
+        "eyeLookOutLeft": 0.272,
+        "eyeLookOutRight": 0.041,
+        "eyeLookUpLeft": 0.024,
+        "eyeLookUpRight": 0.016,
         "eyeSquintLeft": 0.303,
         "eyeSquintRight": 0.134,
         "eyeWideLeft": 0.0,
@@ -1230,12 +1380,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 28,
-      "intensita_picco": 3.356,
-      "n_frames_totali": 93,
-      "n_bs_attive": 12
+      "n_frames_totali": 93
     },
     "CINQUE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.906,
         "browDownRight": 0.988,
         "browInnerUp": 0.0,
@@ -1246,6 +1395,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.464,
         "eyeBlinkRight": 0.258,
+        "eyeLookDownLeft": 0.355,
+        "eyeLookDownRight": 0.334,
+        "eyeLookInLeft": 0.011,
+        "eyeLookInRight": 0.178,
+        "eyeLookOutLeft": 0.214,
+        "eyeLookOutRight": 0.033,
+        "eyeLookUpLeft": 0.017,
+        "eyeLookUpRight": 0.017,
         "eyeSquintLeft": 0.322,
         "eyeSquintRight": 0.37,
         "eyeWideLeft": 0.0,
@@ -1281,12 +1438,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 14,
-      "intensita_picco": 4.231,
-      "n_frames_totali": 83,
-      "n_bs_attive": 11
+      "n_frames_totali": 83
     },
     "COME": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.776,
         "browDownRight": 0.897,
         "browInnerUp": 0.0,
@@ -1297,6 +1453,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.129,
         "eyeBlinkRight": 0.077,
+        "eyeLookDownLeft": 0.241,
+        "eyeLookDownRight": 0.244,
+        "eyeLookInLeft": 0.021,
+        "eyeLookInRight": 0.119,
+        "eyeLookOutLeft": 0.182,
+        "eyeLookOutRight": 0.061,
+        "eyeLookUpLeft": 0.04,
+        "eyeLookUpRight": 0.031,
         "eyeSquintLeft": 0.519,
         "eyeSquintRight": 0.212,
         "eyeWideLeft": 0.0,
@@ -1332,12 +1496,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 43,
-      "intensita_picco": 5.121,
-      "n_frames_totali": 86,
-      "n_bs_attive": 10
+      "n_frames_totali": 86
     },
     "CONTENTO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.272,
         "browDownRight": 0.328,
         "browInnerUp": 0.0,
@@ -1348,6 +1511,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.068,
         "eyeBlinkRight": 0.0,
+        "eyeLookDownLeft": 0.446,
+        "eyeLookDownRight": 0.403,
+        "eyeLookInLeft": 0.006,
+        "eyeLookInRight": 0.414,
+        "eyeLookOutLeft": 0.446,
+        "eyeLookOutRight": 0.011,
+        "eyeLookUpLeft": 0.018,
+        "eyeLookUpRight": 0.015,
         "eyeSquintLeft": 0.473,
         "eyeSquintRight": 0.16,
         "eyeWideLeft": 0.016,
@@ -1383,12 +1554,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 10,
-      "intensita_picco": 5.257,
-      "n_frames_totali": 71,
-      "n_bs_attive": 13
+      "n_frames_totali": 71
     },
     "CORRERE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.656,
         "browDownRight": 0.746,
         "browInnerUp": 0.0,
@@ -1399,6 +1569,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.443,
         "eyeBlinkRight": 0.279,
+        "eyeLookDownLeft": 0.374,
+        "eyeLookDownRight": 0.371,
+        "eyeLookInLeft": 0.017,
+        "eyeLookInRight": 0.149,
+        "eyeLookOutLeft": 0.187,
+        "eyeLookOutRight": 0.04,
+        "eyeLookUpLeft": 0.016,
+        "eyeLookUpRight": 0.016,
         "eyeSquintLeft": 0.405,
         "eyeSquintRight": 0.409,
         "eyeWideLeft": 0.0,
@@ -1434,12 +1612,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 7,
-      "intensita_picco": 3.501,
-      "n_frames_totali": 76,
-      "n_bs_attive": 11
+      "n_frames_totali": 76
     },
     "COSA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -1450,6 +1627,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.76,
         "eyeBlinkRight": 0.711,
+        "eyeLookDownLeft": 0.362,
+        "eyeLookDownRight": 0.353,
+        "eyeLookInLeft": 0.016,
+        "eyeLookInRight": 0.188,
+        "eyeLookOutLeft": 0.244,
+        "eyeLookOutRight": 0.05,
+        "eyeLookUpLeft": 0.025,
+        "eyeLookUpRight": 0.026,
         "eyeSquintLeft": 1.0,
         "eyeSquintRight": 0.928,
         "eyeWideLeft": 0.0,
@@ -1485,12 +1670,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 40,
-      "intensita_picco": 7.317,
-      "n_frames_totali": 69,
-      "n_bs_attive": 10
+      "n_frames_totali": 69
     },
     "CURIOSO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -1501,6 +1685,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.28,
         "eyeBlinkRight": 0.157,
+        "eyeLookDownLeft": 0.111,
+        "eyeLookDownRight": 0.102,
+        "eyeLookInLeft": 0.012,
+        "eyeLookInRight": 0.189,
+        "eyeLookOutLeft": 0.254,
+        "eyeLookOutRight": 0.039,
+        "eyeLookUpLeft": 0.089,
+        "eyeLookUpRight": 0.102,
         "eyeSquintLeft": 0.881,
         "eyeSquintRight": 0.976,
         "eyeWideLeft": 0.0,
@@ -1536,12 +1728,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 31,
-      "intensita_picco": 6.803,
-      "n_frames_totali": 89,
-      "n_bs_attive": 13
+      "n_frames_totali": 89
     },
     "DAVVERO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 0.302,
@@ -1552,6 +1743,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.0,
         "eyeBlinkRight": 0.0,
+        "eyeLookDownLeft": 0.33,
+        "eyeLookDownRight": 0.319,
+        "eyeLookInLeft": 0.008,
+        "eyeLookInRight": 0.365,
+        "eyeLookOutLeft": 0.36,
+        "eyeLookOutRight": 0.009,
+        "eyeLookUpLeft": 0.018,
+        "eyeLookUpRight": 0.019,
         "eyeSquintLeft": 0.0,
         "eyeSquintRight": 0.003,
         "eyeWideLeft": 0.087,
@@ -1587,12 +1786,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 22,
-      "intensita_picco": 4.052,
-      "n_frames_totali": 80,
-      "n_bs_attive": 10
+      "n_frames_totali": 80
     },
     "DIFFICILE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -1603,6 +1801,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.308,
         "eyeBlinkRight": 0.109,
+        "eyeLookDownLeft": 0.279,
+        "eyeLookDownRight": 0.235,
+        "eyeLookInLeft": 0.002,
+        "eyeLookInRight": 0.494,
+        "eyeLookOutLeft": 0.425,
+        "eyeLookOutRight": 0.009,
+        "eyeLookUpLeft": 0.023,
+        "eyeLookUpRight": 0.031,
         "eyeSquintLeft": 0.322,
         "eyeSquintRight": 0.678,
         "eyeWideLeft": 0.0,
@@ -1638,12 +1844,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 13,
-      "intensita_picco": 5.555,
-      "n_frames_totali": 60,
-      "n_bs_attive": 11
+      "n_frames_totali": 60
     },
     "DOMANI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.496,
         "browDownRight": 0.42,
         "browInnerUp": 0.0,
@@ -1654,6 +1859,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.963,
         "eyeBlinkRight": 0.735,
+        "eyeLookDownLeft": 0.56,
+        "eyeLookDownRight": 0.586,
+        "eyeLookInLeft": 0.02,
+        "eyeLookInRight": 0.18,
+        "eyeLookOutLeft": 0.204,
+        "eyeLookOutRight": 0.041,
+        "eyeLookUpLeft": 0.007,
+        "eyeLookUpRight": 0.008,
         "eyeSquintLeft": 0.503,
         "eyeSquintRight": 0.673,
         "eyeWideLeft": 0.0,
@@ -1689,12 +1902,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 18,
-      "intensita_picco": 5.867,
-      "n_frames_totali": 70,
-      "n_bs_attive": 11
+      "n_frames_totali": 70
     },
     "DOPO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.907,
         "browDownRight": 0.81,
         "browInnerUp": 0.0,
@@ -1705,6 +1917,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.732,
+        "eyeLookDownRight": 0.744,
+        "eyeLookInLeft": 0.027,
+        "eyeLookInRight": 0.243,
+        "eyeLookOutLeft": 0.245,
+        "eyeLookOutRight": 0.015,
+        "eyeLookUpLeft": 0.005,
+        "eyeLookUpRight": 0.005,
         "eyeSquintLeft": 0.97,
         "eyeSquintRight": 0.862,
         "eyeWideLeft": 0.0,
@@ -1740,12 +1960,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 33,
-      "intensita_picco": 6.95,
-      "n_frames_totali": 103,
-      "n_bs_attive": 11
+      "n_frames_totali": 103
     },
     "DORMIRE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -1756,6 +1975,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.919,
+        "eyeLookDownRight": 0.915,
+        "eyeLookInLeft": 0.042,
+        "eyeLookInRight": 0.184,
+        "eyeLookOutLeft": 0.169,
+        "eyeLookOutRight": 0.027,
+        "eyeLookUpLeft": 0.001,
+        "eyeLookUpRight": 0.001,
         "eyeSquintLeft": 1.0,
         "eyeSquintRight": 0.938,
         "eyeWideLeft": 0.0,
@@ -1791,12 +2018,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 48,
-      "intensita_picco": 8.969,
-      "n_frames_totali": 90,
-      "n_bs_attive": 13
+      "n_frames_totali": 90
     },
     "DOVE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -1807,6 +2033,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.317,
         "eyeBlinkRight": 0.174,
+        "eyeLookDownLeft": 0.258,
+        "eyeLookDownRight": 0.235,
+        "eyeLookInLeft": 0.005,
+        "eyeLookInRight": 0.385,
+        "eyeLookOutLeft": 0.383,
+        "eyeLookOutRight": 0.02,
+        "eyeLookUpLeft": 0.033,
+        "eyeLookUpRight": 0.041,
         "eyeSquintLeft": 0.5,
         "eyeSquintRight": 0.475,
         "eyeWideLeft": 0.0,
@@ -1842,12 +2076,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 39,
-      "intensita_picco": 5.839,
-      "n_frames_totali": 92,
-      "n_bs_attive": 10
+      "n_frames_totali": 92
     },
     "DOVERE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.919,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -1858,6 +2091,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.824,
+        "eyeLookDownLeft": 0.607,
+        "eyeLookDownRight": 0.612,
+        "eyeLookInLeft": 0.052,
+        "eyeLookInRight": 0.137,
+        "eyeLookOutLeft": 0.121,
+        "eyeLookOutRight": 0.034,
+        "eyeLookUpLeft": 0.006,
+        "eyeLookUpRight": 0.007,
         "eyeSquintLeft": 0.727,
         "eyeSquintRight": 0.529,
         "eyeWideLeft": 0.0,
@@ -1893,12 +2134,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 25,
-      "intensita_picco": 7.13,
-      "n_frames_totali": 82,
-      "n_bs_attive": 11
+      "n_frames_totali": 82
     },
     "DUE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -1909,6 +2149,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.533,
         "eyeBlinkRight": 0.255,
+        "eyeLookDownLeft": 0.285,
+        "eyeLookDownRight": 0.247,
+        "eyeLookInLeft": 0.01,
+        "eyeLookInRight": 0.228,
+        "eyeLookOutLeft": 0.243,
+        "eyeLookOutRight": 0.029,
+        "eyeLookUpLeft": 0.023,
+        "eyeLookUpRight": 0.029,
         "eyeSquintLeft": 0.349,
         "eyeSquintRight": 0.447,
         "eyeWideLeft": 0.0,
@@ -1944,12 +2192,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 3,
-      "intensita_picco": 5.295,
-      "n_frames_totali": 81,
-      "n_bs_attive": 12
+      "n_frames_totali": 81
     },
     "EMOZIONARE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 1.0,
@@ -1960,6 +2207,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.0,
         "eyeBlinkRight": 0.0,
+        "eyeLookDownLeft": 0.437,
+        "eyeLookDownRight": 0.422,
+        "eyeLookInLeft": 0.037,
+        "eyeLookInRight": 0.225,
+        "eyeLookOutLeft": 0.203,
+        "eyeLookOutRight": 0.017,
+        "eyeLookUpLeft": 0.024,
+        "eyeLookUpRight": 0.014,
         "eyeSquintLeft": 0.0,
         "eyeSquintRight": 0.0,
         "eyeWideLeft": 0.404,
@@ -1995,12 +2250,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 30,
-      "intensita_picco": 6.573,
-      "n_frames_totali": 71,
-      "n_bs_attive": 10
+      "n_frames_totali": 71
     },
     "ENORME": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -2011,6 +2265,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.911,
+        "eyeLookDownLeft": 0.637,
+        "eyeLookDownRight": 0.592,
+        "eyeLookInLeft": 0.029,
+        "eyeLookInRight": 0.163,
+        "eyeLookOutLeft": 0.164,
+        "eyeLookOutRight": 0.043,
+        "eyeLookUpLeft": 0.008,
+        "eyeLookUpRight": 0.008,
         "eyeSquintLeft": 1.0,
         "eyeSquintRight": 1.0,
         "eyeWideLeft": 0.0,
@@ -2046,12 +2308,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 65,
-      "intensita_picco": 8.567,
-      "n_frames_totali": 112,
-      "n_bs_attive": 16
+      "n_frames_totali": 112
     },
     "ENTRARE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.683,
         "browDownRight": 0.665,
         "browInnerUp": 0.0,
@@ -2062,6 +2323,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.767,
+        "eyeLookDownRight": 0.766,
+        "eyeLookInLeft": 0.028,
+        "eyeLookInRight": 0.161,
+        "eyeLookOutLeft": 0.154,
+        "eyeLookOutRight": 0.038,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.003,
         "eyeSquintLeft": 0.719,
         "eyeSquintRight": 0.573,
         "eyeWideLeft": 0.0,
@@ -2097,12 +2366,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 22,
-      "intensita_picco": 5.858,
-      "n_frames_totali": 96,
-      "n_bs_attive": 9
+      "n_frames_totali": 96
     },
     "ESSERE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.924,
         "browDownRight": 0.98,
         "browInnerUp": 0.0,
@@ -2113,6 +2381,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.888,
+        "eyeLookDownLeft": 0.715,
+        "eyeLookDownRight": 0.714,
+        "eyeLookInLeft": 0.074,
+        "eyeLookInRight": 0.077,
+        "eyeLookOutLeft": 0.073,
+        "eyeLookOutRight": 0.069,
+        "eyeLookUpLeft": 0.004,
+        "eyeLookUpRight": 0.005,
         "eyeSquintLeft": 0.565,
         "eyeSquintRight": 0.754,
         "eyeWideLeft": 0.0,
@@ -2148,12 +2424,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 24,
-      "intensita_picco": 5.988,
-      "n_frames_totali": 91,
-      "n_bs_attive": 9
+      "n_frames_totali": 91
     },
     "FACILE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.605,
         "browDownRight": 0.973,
         "browInnerUp": 0.0,
@@ -2164,6 +2439,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.817,
+        "eyeLookDownRight": 0.809,
+        "eyeLookInLeft": 0.045,
+        "eyeLookInRight": 0.109,
+        "eyeLookOutLeft": 0.123,
+        "eyeLookOutRight": 0.049,
+        "eyeLookUpLeft": 0.002,
+        "eyeLookUpRight": 0.002,
         "eyeSquintLeft": 0.967,
         "eyeSquintRight": 0.755,
         "eyeWideLeft": 0.0,
@@ -2199,12 +2482,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 30,
-      "intensita_picco": 5.705,
-      "n_frames_totali": 110,
-      "n_bs_attive": 10
+      "n_frames_totali": 110
     },
     "FARE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.99,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -2215,6 +2497,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.516,
         "eyeBlinkRight": 0.301,
+        "eyeLookDownLeft": 0.255,
+        "eyeLookDownRight": 0.229,
+        "eyeLookInLeft": 0.021,
+        "eyeLookInRight": 0.092,
+        "eyeLookOutLeft": 0.177,
+        "eyeLookOutRight": 0.065,
+        "eyeLookUpLeft": 0.029,
+        "eyeLookUpRight": 0.033,
         "eyeSquintLeft": 0.428,
         "eyeSquintRight": 0.439,
         "eyeWideLeft": 0.0,
@@ -2250,12 +2540,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 3,
-      "intensita_picco": 4.525,
-      "n_frames_totali": 85,
-      "n_bs_attive": 10
+      "n_frames_totali": 85
     },
     "FELICE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -2266,6 +2555,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.374,
         "eyeBlinkRight": 0.197,
+        "eyeLookDownLeft": 0.292,
+        "eyeLookDownRight": 0.29,
+        "eyeLookInLeft": 0.014,
+        "eyeLookInRight": 0.165,
+        "eyeLookOutLeft": 0.208,
+        "eyeLookOutRight": 0.039,
+        "eyeLookUpLeft": 0.024,
+        "eyeLookUpRight": 0.027,
         "eyeSquintLeft": 0.386,
         "eyeSquintRight": 0.525,
         "eyeWideLeft": 0.0,
@@ -2301,12 +2598,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 12,
-      "intensita_picco": 4.529,
-      "n_frames_totali": 71,
-      "n_bs_attive": 7
+      "n_frames_totali": 71
     },
     "FORSE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -2317,6 +2613,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.342,
         "eyeBlinkRight": 0.137,
+        "eyeLookDownLeft": 0.232,
+        "eyeLookDownRight": 0.175,
+        "eyeLookInLeft": 0.008,
+        "eyeLookInRight": 0.255,
+        "eyeLookOutLeft": 0.269,
+        "eyeLookOutRight": 0.025,
+        "eyeLookUpLeft": 0.035,
+        "eyeLookUpRight": 0.046,
         "eyeSquintLeft": 0.532,
         "eyeSquintRight": 0.673,
         "eyeWideLeft": 0.0,
@@ -2352,12 +2656,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 1,
-      "intensita_picco": 6.125,
-      "n_frames_totali": 121,
-      "n_bs_attive": 12
+      "n_frames_totali": 121
     },
     "FORTE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -2368,6 +2671,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.085,
         "eyeBlinkRight": 0.021,
+        "eyeLookDownLeft": 0.167,
+        "eyeLookDownRight": 0.151,
+        "eyeLookInLeft": 0.008,
+        "eyeLookInRight": 0.338,
+        "eyeLookOutLeft": 0.318,
+        "eyeLookOutRight": 0.015,
+        "eyeLookUpLeft": 0.049,
+        "eyeLookUpRight": 0.057,
         "eyeSquintLeft": 0.315,
         "eyeSquintRight": 0.242,
         "eyeWideLeft": 0.0,
@@ -2403,12 +2714,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 41,
-      "intensita_picco": 6.533,
-      "n_frames_totali": 106,
-      "n_bs_attive": 12
+      "n_frames_totali": 106
     },
     "FRATELLO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.761,
         "browDownRight": 0.76,
         "browInnerUp": 0.0,
@@ -2419,6 +2729,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.977,
         "eyeBlinkRight": 0.676,
+        "eyeLookDownLeft": 0.519,
+        "eyeLookDownRight": 0.536,
+        "eyeLookInLeft": 0.017,
+        "eyeLookInRight": 0.172,
+        "eyeLookOutLeft": 0.21,
+        "eyeLookOutRight": 0.037,
+        "eyeLookUpLeft": 0.011,
+        "eyeLookUpRight": 0.01,
         "eyeSquintLeft": 0.973,
         "eyeSquintRight": 0.613,
         "eyeWideLeft": 0.0,
@@ -2454,12 +2772,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 30,
-      "intensita_picco": 6.151,
-      "n_frames_totali": 59,
-      "n_bs_attive": 10
+      "n_frames_totali": 59
     },
     "FREDDO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -2470,6 +2787,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.733,
         "eyeBlinkRight": 0.377,
+        "eyeLookDownLeft": 0.366,
+        "eyeLookDownRight": 0.326,
+        "eyeLookInLeft": 0.006,
+        "eyeLookInRight": 0.09,
+        "eyeLookOutLeft": 0.447,
+        "eyeLookOutRight": 0.102,
+        "eyeLookUpLeft": 0.017,
+        "eyeLookUpRight": 0.02,
         "eyeSquintLeft": 0.637,
         "eyeSquintRight": 0.567,
         "eyeWideLeft": 0.0,
@@ -2505,12 +2830,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 35,
-      "intensita_picco": 5.557,
-      "n_frames_totali": 72,
-      "n_bs_attive": 8
+      "n_frames_totali": 72
     },
     "GELATO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.933,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -2521,6 +2845,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.734,
+        "eyeLookDownLeft": 0.619,
+        "eyeLookDownRight": 0.624,
+        "eyeLookInLeft": 0.038,
+        "eyeLookInRight": 0.086,
+        "eyeLookOutLeft": 0.114,
+        "eyeLookOutRight": 0.067,
+        "eyeLookUpLeft": 0.005,
+        "eyeLookUpRight": 0.007,
         "eyeSquintLeft": 0.538,
         "eyeSquintRight": 0.57,
         "eyeWideLeft": 0.0,
@@ -2556,12 +2888,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 23,
-      "intensita_picco": 6.785,
-      "n_frames_totali": 97,
-      "n_bs_attive": 12
+      "n_frames_totali": 97
     },
     "GIOIA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 1.0,
@@ -2572,6 +2903,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.0,
         "eyeBlinkRight": 0.0,
+        "eyeLookDownLeft": 0.44,
+        "eyeLookDownRight": 0.421,
+        "eyeLookInLeft": 0.007,
+        "eyeLookInRight": 0.519,
+        "eyeLookOutLeft": 0.531,
+        "eyeLookOutRight": 0.006,
+        "eyeLookUpLeft": 0.022,
+        "eyeLookUpRight": 0.016,
         "eyeSquintLeft": 0.0,
         "eyeSquintRight": 0.0,
         "eyeWideLeft": 0.172,
@@ -2607,12 +2946,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 14,
-      "intensita_picco": 6.192,
-      "n_frames_totali": 72,
-      "n_bs_attive": 10
+      "n_frames_totali": 72
     },
     "GIUSTO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.814,
         "browDownRight": 0.898,
         "browInnerUp": 0.0,
@@ -2623,6 +2961,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.2,
         "eyeBlinkRight": 0.126,
+        "eyeLookDownLeft": 0.193,
+        "eyeLookDownRight": 0.193,
+        "eyeLookInLeft": 0.005,
+        "eyeLookInRight": 0.316,
+        "eyeLookOutLeft": 0.323,
+        "eyeLookOutRight": 0.016,
+        "eyeLookUpLeft": 0.042,
+        "eyeLookUpRight": 0.042,
         "eyeSquintLeft": 0.489,
         "eyeSquintRight": 0.494,
         "eyeWideLeft": 0.0,
@@ -2658,12 +3004,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 22,
-      "intensita_picco": 4.488,
-      "n_frames_totali": 90,
-      "n_bs_attive": 9
+      "n_frames_totali": 90
     },
     "GONFIO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -2674,6 +3019,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.386,
         "eyeBlinkRight": 0.159,
+        "eyeLookDownLeft": 0.275,
+        "eyeLookDownRight": 0.258,
+        "eyeLookInLeft": 0.003,
+        "eyeLookInRight": 0.269,
+        "eyeLookOutLeft": 0.465,
+        "eyeLookOutRight": 0.029,
+        "eyeLookUpLeft": 0.022,
+        "eyeLookUpRight": 0.027,
         "eyeSquintLeft": 0.333,
         "eyeSquintRight": 0.495,
         "eyeWideLeft": 0.0,
@@ -2709,12 +3062,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 36,
-      "intensita_picco": 6.354,
-      "n_frames_totali": 72,
-      "n_bs_attive": 10
+      "n_frames_totali": 72
     },
     "GRANDE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -2725,6 +3077,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.129,
         "eyeBlinkRight": 0.17,
+        "eyeLookDownLeft": 0.169,
+        "eyeLookDownRight": 0.179,
+        "eyeLookInLeft": 0.004,
+        "eyeLookInRight": 0.209,
+        "eyeLookOutLeft": 0.432,
+        "eyeLookOutRight": 0.041,
+        "eyeLookUpLeft": 0.054,
+        "eyeLookUpRight": 0.039,
         "eyeSquintLeft": 0.781,
         "eyeSquintRight": 0.639,
         "eyeWideLeft": 0.0,
@@ -2760,12 +3120,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 54,
-      "intensita_picco": 5.693,
-      "n_frames_totali": 100,
-      "n_bs_attive": 9
+      "n_frames_totali": 100
     },
     "GRASSO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.205,
         "browDownRight": 0.068,
         "browInnerUp": 0.0,
@@ -2776,6 +3135,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.528,
         "eyeBlinkRight": 0.338,
+        "eyeLookDownLeft": 0.233,
+        "eyeLookDownRight": 0.21,
+        "eyeLookInLeft": 0.011,
+        "eyeLookInRight": 0.322,
+        "eyeLookOutLeft": 0.303,
+        "eyeLookOutRight": 0.014,
+        "eyeLookUpLeft": 0.066,
+        "eyeLookUpRight": 0.056,
         "eyeSquintLeft": 1.0,
         "eyeSquintRight": 1.0,
         "eyeWideLeft": 0.0,
@@ -2811,12 +3178,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 24,
-      "intensita_picco": 9.132,
-      "n_frames_totali": 72,
-      "n_bs_attive": 19
+      "n_frames_totali": 72
     },
     "IERI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -2827,6 +3193,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.6,
+        "eyeLookDownLeft": 0.515,
+        "eyeLookDownRight": 0.499,
+        "eyeLookInLeft": 0.036,
+        "eyeLookInRight": 0.104,
+        "eyeLookOutLeft": 0.135,
+        "eyeLookOutRight": 0.065,
+        "eyeLookUpLeft": 0.009,
+        "eyeLookUpRight": 0.012,
         "eyeSquintLeft": 0.654,
         "eyeSquintRight": 0.637,
         "eyeWideLeft": 0.0,
@@ -2862,12 +3236,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 37,
-      "intensita_picco": 6.425,
-      "n_frames_totali": 109,
-      "n_bs_attive": 11
+      "n_frames_totali": 109
     },
     "IMPOSSIBILE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -2878,6 +3251,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.427,
         "eyeBlinkRight": 0.228,
+        "eyeLookDownLeft": 0.361,
+        "eyeLookDownRight": 0.317,
+        "eyeLookInLeft": 0.187,
+        "eyeLookInRight": 0.017,
+        "eyeLookOutLeft": 0.032,
+        "eyeLookOutRight": 0.221,
+        "eyeLookUpLeft": 0.02,
+        "eyeLookUpRight": 0.02,
         "eyeSquintLeft": 0.552,
         "eyeSquintRight": 0.386,
         "eyeWideLeft": 0.0,
@@ -2913,12 +3294,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 55,
-      "intensita_picco": 5.489,
-      "n_frames_totali": 126,
-      "n_bs_attive": 14
+      "n_frames_totali": 126
     },
     "INVECE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.934,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -2929,6 +3309,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.946,
+        "eyeLookDownLeft": 0.765,
+        "eyeLookDownRight": 0.718,
+        "eyeLookInLeft": 0.134,
+        "eyeLookInRight": 0.038,
+        "eyeLookOutLeft": 0.049,
+        "eyeLookOutRight": 0.136,
+        "eyeLookUpLeft": 0.004,
+        "eyeLookUpRight": 0.004,
         "eyeSquintLeft": 0.875,
         "eyeSquintRight": 0.486,
         "eyeWideLeft": 0.0,
@@ -2964,12 +3352,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 30,
-      "intensita_picco": 8.051,
-      "n_frames_totali": 88,
-      "n_bs_attive": 15
+      "n_frames_totali": 88
     },
     "IO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.848,
         "browDownRight": 0.923,
         "browInnerUp": 0.0,
@@ -2980,6 +3367,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.345,
         "eyeBlinkRight": 0.161,
+        "eyeLookDownLeft": 0.128,
+        "eyeLookDownRight": 0.108,
+        "eyeLookInLeft": 0.008,
+        "eyeLookInRight": 0.297,
+        "eyeLookOutLeft": 0.269,
+        "eyeLookOutRight": 0.015,
+        "eyeLookUpLeft": 0.067,
+        "eyeLookUpRight": 0.075,
         "eyeSquintLeft": 0.513,
         "eyeSquintRight": 0.643,
         "eyeWideLeft": 0.0,
@@ -3015,12 +3410,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 79,
-      "intensita_picco": 4.333,
-      "n_frames_totali": 89,
-      "n_bs_attive": 11
+      "n_frames_totali": 89
     },
     "LARGO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -3031,6 +3425,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.696,
         "eyeBlinkRight": 0.478,
+        "eyeLookDownLeft": 0.396,
+        "eyeLookDownRight": 0.382,
+        "eyeLookInLeft": 0.013,
+        "eyeLookInRight": 0.225,
+        "eyeLookOutLeft": 0.24,
+        "eyeLookOutRight": 0.032,
+        "eyeLookUpLeft": 0.018,
+        "eyeLookUpRight": 0.017,
         "eyeSquintLeft": 0.54,
         "eyeSquintRight": 0.412,
         "eyeWideLeft": 0.0,
@@ -3066,12 +3468,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 28,
-      "intensita_picco": 5.682,
-      "n_frames_totali": 115,
-      "n_bs_attive": 9
+      "n_frames_totali": 115
     },
     "LAVORARE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -3082,6 +3483,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.595,
         "eyeBlinkRight": 0.309,
+        "eyeLookDownLeft": 0.314,
+        "eyeLookDownRight": 0.302,
+        "eyeLookInLeft": 0.022,
+        "eyeLookInRight": 0.127,
+        "eyeLookOutLeft": 0.183,
+        "eyeLookOutRight": 0.056,
+        "eyeLookUpLeft": 0.022,
+        "eyeLookUpRight": 0.024,
         "eyeSquintLeft": 0.449,
         "eyeSquintRight": 0.314,
         "eyeWideLeft": 0.0,
@@ -3117,12 +3526,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 9,
-      "intensita_picco": 5.517,
-      "n_frames_totali": 91,
-      "n_bs_attive": 12
+      "n_frames_totali": 91
     },
     "LAVORO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -3133,6 +3541,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.771,
+        "eyeLookDownRight": 0.754,
+        "eyeLookInLeft": 0.066,
+        "eyeLookInRight": 0.101,
+        "eyeLookOutLeft": 0.087,
+        "eyeLookOutRight": 0.063,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.004,
         "eyeSquintLeft": 0.826,
         "eyeSquintRight": 0.746,
         "eyeWideLeft": 0.0,
@@ -3168,12 +3584,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 26,
-      "intensita_picco": 7.411,
-      "n_frames_totali": 90,
-      "n_bs_attive": 10
+      "n_frames_totali": 90
     },
     "LEI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.964,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -3184,6 +3599,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.386,
         "eyeBlinkRight": 0.32,
+        "eyeLookDownLeft": 0.292,
+        "eyeLookDownRight": 0.289,
+        "eyeLookInLeft": 0.017,
+        "eyeLookInRight": 0.15,
+        "eyeLookOutLeft": 0.188,
+        "eyeLookOutRight": 0.04,
+        "eyeLookUpLeft": 0.026,
+        "eyeLookUpRight": 0.024,
         "eyeSquintLeft": 0.462,
         "eyeSquintRight": 0.402,
         "eyeWideLeft": 0.0,
@@ -3219,12 +3642,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 13,
-      "intensita_picco": 4.919,
-      "n_frames_totali": 96,
-      "n_bs_attive": 10
+      "n_frames_totali": 96
     },
     "LIBRO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 1.0,
@@ -3235,6 +3657,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.647,
+        "eyeLookDownLeft": 0.884,
+        "eyeLookDownRight": 0.886,
+        "eyeLookInLeft": 0.026,
+        "eyeLookInRight": 0.317,
+        "eyeLookOutLeft": 0.315,
+        "eyeLookOutRight": 0.007,
+        "eyeLookUpLeft": 0.001,
+        "eyeLookUpRight": 0.001,
         "eyeSquintLeft": 0.245,
         "eyeSquintRight": 0.3,
         "eyeWideLeft": 0.0,
@@ -3270,12 +3700,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 34,
-      "intensita_picco": 7.666,
-      "n_frames_totali": 90,
-      "n_bs_attive": 17
+      "n_frames_totali": 90
     },
     "LINGUA_DEI_SEGNI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -3286,6 +3715,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.712,
+        "eyeLookDownLeft": 0.631,
+        "eyeLookDownRight": 0.616,
+        "eyeLookInLeft": 0.061,
+        "eyeLookInRight": 0.092,
+        "eyeLookOutLeft": 0.098,
+        "eyeLookOutRight": 0.071,
+        "eyeLookUpLeft": 0.005,
+        "eyeLookUpRight": 0.007,
         "eyeSquintLeft": 0.841,
         "eyeSquintRight": 0.682,
         "eyeWideLeft": 0.0,
@@ -3321,12 +3758,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 32,
-      "intensita_picco": 6.946,
-      "n_frames_totali": 107,
-      "n_bs_attive": 12
+      "n_frames_totali": 107
     },
     "LUI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -3337,6 +3773,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.272,
         "eyeBlinkRight": 0.085,
+        "eyeLookDownLeft": 0.22,
+        "eyeLookDownRight": 0.207,
+        "eyeLookInLeft": 0.004,
+        "eyeLookInRight": 0.297,
+        "eyeLookOutLeft": 0.397,
+        "eyeLookOutRight": 0.022,
+        "eyeLookUpLeft": 0.034,
+        "eyeLookUpRight": 0.038,
         "eyeSquintLeft": 0.486,
         "eyeSquintRight": 0.41,
         "eyeWideLeft": 0.0,
@@ -3372,12 +3816,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 29,
-      "intensita_picco": 4.775,
-      "n_frames_totali": 90,
-      "n_bs_attive": 10
+      "n_frames_totali": 90
     },
     "LUNGO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -3388,6 +3831,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.949,
         "eyeBlinkRight": 0.781,
+        "eyeLookDownLeft": 0.55,
+        "eyeLookDownRight": 0.55,
+        "eyeLookInLeft": 0.009,
+        "eyeLookInRight": 0.191,
+        "eyeLookOutLeft": 0.315,
+        "eyeLookOutRight": 0.042,
+        "eyeLookUpLeft": 0.008,
+        "eyeLookUpRight": 0.009,
         "eyeSquintLeft": 0.67,
         "eyeSquintRight": 0.82,
         "eyeWideLeft": 0.0,
@@ -3423,12 +3874,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 66,
-      "intensita_picco": 7.11,
-      "n_frames_totali": 137,
-      "n_bs_attive": 10
+      "n_frames_totali": 137
     },
     "MACCHINA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.973,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -3439,6 +3889,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.78,
+        "eyeLookDownRight": 0.784,
+        "eyeLookInLeft": 0.066,
+        "eyeLookInRight": 0.086,
+        "eyeLookOutLeft": 0.097,
+        "eyeLookOutRight": 0.078,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.003,
         "eyeSquintLeft": 0.857,
         "eyeSquintRight": 0.622,
         "eyeWideLeft": 0.0,
@@ -3474,12 +3932,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 31,
-      "intensita_picco": 7.487,
-      "n_frames_totali": 101,
-      "n_bs_attive": 9
+      "n_frames_totali": 101
     },
     "MADRE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.915,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -3490,6 +3947,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.528,
         "eyeBlinkRight": 0.442,
+        "eyeLookDownLeft": 0.421,
+        "eyeLookDownRight": 0.423,
+        "eyeLookInLeft": 0.016,
+        "eyeLookInRight": 0.156,
+        "eyeLookOutLeft": 0.206,
+        "eyeLookOutRight": 0.042,
+        "eyeLookUpLeft": 0.014,
+        "eyeLookUpRight": 0.015,
         "eyeSquintLeft": 0.32,
         "eyeSquintRight": 0.478,
         "eyeWideLeft": 0.0,
@@ -3525,12 +3990,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 26,
-      "intensita_picco": 5.112,
-      "n_frames_totali": 90,
-      "n_bs_attive": 11
+      "n_frames_totali": 90
     },
     "MAGARI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 1.0,
@@ -3541,6 +4005,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.0,
         "eyeBlinkRight": 0.0,
+        "eyeLookDownLeft": 0.528,
+        "eyeLookDownRight": 0.544,
+        "eyeLookInLeft": 0.008,
+        "eyeLookInRight": 0.505,
+        "eyeLookOutLeft": 0.506,
+        "eyeLookOutRight": 0.003,
+        "eyeLookUpLeft": 0.012,
+        "eyeLookUpRight": 0.009,
         "eyeSquintLeft": 0.007,
         "eyeSquintRight": 0.0,
         "eyeWideLeft": 0.124,
@@ -3576,12 +4048,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 19,
-      "intensita_picco": 6.435,
-      "n_frames_totali": 62,
-      "n_bs_attive": 14
+      "n_frames_totali": 62
     },
     "MAGRO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.034,
         "browDownRight": 0.0,
         "browInnerUp": 0.025,
@@ -3592,6 +4063,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.586,
+        "eyeLookDownLeft": 0.468,
+        "eyeLookDownRight": 0.463,
+        "eyeLookInLeft": 0.024,
+        "eyeLookInRight": 0.27,
+        "eyeLookOutLeft": 0.252,
+        "eyeLookOutRight": 0.015,
+        "eyeLookUpLeft": 0.015,
+        "eyeLookUpRight": 0.02,
         "eyeSquintLeft": 0.593,
         "eyeSquintRight": 1.0,
         "eyeWideLeft": 0.0,
@@ -3627,12 +4106,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 17,
-      "intensita_picco": 7.087,
-      "n_frames_totali": 61,
-      "n_bs_attive": 14
+      "n_frames_totali": 61
     },
     "MAI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.978,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -3643,6 +4121,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.192,
         "eyeBlinkRight": 0.096,
+        "eyeLookDownLeft": 0.275,
+        "eyeLookDownRight": 0.283,
+        "eyeLookInLeft": 0.208,
+        "eyeLookInRight": 0.014,
+        "eyeLookOutLeft": 0.031,
+        "eyeLookOutRight": 0.253,
+        "eyeLookUpLeft": 0.029,
+        "eyeLookUpRight": 0.023,
         "eyeSquintLeft": 0.564,
         "eyeSquintRight": 0.188,
         "eyeWideLeft": 0.0,
@@ -3678,12 +4164,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 27,
-      "intensita_picco": 4.925,
-      "n_frames_totali": 77,
-      "n_bs_attive": 12
+      "n_frames_totali": 77
     },
     "MALATO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -3694,6 +4179,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.402,
         "eyeBlinkRight": 0.475,
+        "eyeLookDownLeft": 0.451,
+        "eyeLookDownRight": 0.404,
+        "eyeLookInLeft": 0.038,
+        "eyeLookInRight": 0.079,
+        "eyeLookOutLeft": 0.105,
+        "eyeLookOutRight": 0.064,
+        "eyeLookUpLeft": 0.02,
+        "eyeLookUpRight": 0.013,
         "eyeSquintLeft": 0.952,
         "eyeSquintRight": 0.411,
         "eyeWideLeft": 0.0,
@@ -3729,12 +4222,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 20,
-      "intensita_picco": 5.145,
-      "n_frames_totali": 80,
-      "n_bs_attive": 8
+      "n_frames_totali": 80
     },
     "MANGIARE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -3745,6 +4237,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.816,
+        "eyeLookDownLeft": 0.652,
+        "eyeLookDownRight": 0.656,
+        "eyeLookInLeft": 0.027,
+        "eyeLookInRight": 0.144,
+        "eyeLookOutLeft": 0.165,
+        "eyeLookOutRight": 0.046,
+        "eyeLookUpLeft": 0.004,
+        "eyeLookUpRight": 0.006,
         "eyeSquintLeft": 0.572,
         "eyeSquintRight": 0.662,
         "eyeWideLeft": 0.0,
@@ -3780,12 +4280,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 23,
-      "intensita_picco": 7.18,
-      "n_frames_totali": 78,
-      "n_bs_attive": 11
+      "n_frames_totali": 78
     },
     "MEDICO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.082,
         "browDownRight": 0.224,
         "browInnerUp": 0.0,
@@ -3796,6 +4295,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.685,
+        "eyeLookDownRight": 0.666,
+        "eyeLookInLeft": 0.002,
+        "eyeLookInRight": 0.671,
+        "eyeLookOutLeft": 0.658,
+        "eyeLookOutRight": 0.003,
+        "eyeLookUpLeft": 0.005,
+        "eyeLookUpRight": 0.004,
         "eyeSquintLeft": 0.632,
         "eyeSquintRight": 0.899,
         "eyeWideLeft": 0.0,
@@ -3831,12 +4338,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 45,
-      "intensita_picco": 4.571,
-      "n_frames_totali": 104,
-      "n_bs_attive": 10
+      "n_frames_totali": 104
     },
     "NEGARE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -3847,6 +4353,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.523,
         "eyeBlinkRight": 0.233,
+        "eyeLookDownLeft": 0.245,
+        "eyeLookDownRight": 0.226,
+        "eyeLookInLeft": 0.023,
+        "eyeLookInRight": 0.061,
+        "eyeLookOutLeft": 0.206,
+        "eyeLookOutRight": 0.107,
+        "eyeLookUpLeft": 0.028,
+        "eyeLookUpRight": 0.038,
         "eyeSquintLeft": 0.435,
         "eyeSquintRight": 0.599,
         "eyeWideLeft": 0.0,
@@ -3882,12 +4396,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 13,
-      "intensita_picco": 6.198,
-      "n_frames_totali": 83,
-      "n_bs_attive": 12
+      "n_frames_totali": 83
     },
     "NO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.691,
         "browDownRight": 0.741,
         "browInnerUp": 0.0,
@@ -3898,6 +4411,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.275,
         "eyeBlinkRight": 0.128,
+        "eyeLookDownLeft": 0.19,
+        "eyeLookDownRight": 0.173,
+        "eyeLookInLeft": 0.013,
+        "eyeLookInRight": 0.204,
+        "eyeLookOutLeft": 0.213,
+        "eyeLookOutRight": 0.029,
+        "eyeLookUpLeft": 0.041,
+        "eyeLookUpRight": 0.046,
         "eyeSquintLeft": 0.427,
         "eyeSquintRight": 0.329,
         "eyeWideLeft": 0.0,
@@ -3933,12 +4454,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 60,
-      "intensita_picco": 4.27,
-      "n_frames_totali": 61,
-      "n_bs_attive": 11
+      "n_frames_totali": 61
     },
     "NOI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.091,
         "browDownRight": 0.114,
         "browInnerUp": 0.0,
@@ -3949,6 +4469,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.203,
         "eyeBlinkRight": 0.182,
+        "eyeLookDownLeft": 0.158,
+        "eyeLookDownRight": 0.199,
+        "eyeLookInLeft": 0.228,
+        "eyeLookInRight": 0.014,
+        "eyeLookOutLeft": 0.033,
+        "eyeLookOutRight": 0.265,
+        "eyeLookUpLeft": 0.05,
+        "eyeLookUpRight": 0.037,
         "eyeSquintLeft": 0.481,
         "eyeSquintRight": 0.212,
         "eyeWideLeft": 0.0,
@@ -3984,12 +4512,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 51,
-      "intensita_picco": 2.998,
-      "n_frames_totali": 97,
-      "n_bs_attive": 13
+      "n_frames_totali": 97
     },
     "NOME": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.7,
         "browDownRight": 0.806,
         "browInnerUp": 0.0,
@@ -4000,6 +4527,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.301,
         "eyeBlinkRight": 0.275,
+        "eyeLookDownLeft": 0.19,
+        "eyeLookDownRight": 0.21,
+        "eyeLookInLeft": 0.04,
+        "eyeLookInRight": 0.07,
+        "eyeLookOutLeft": 0.105,
+        "eyeLookOutRight": 0.072,
+        "eyeLookUpLeft": 0.037,
+        "eyeLookUpRight": 0.03,
         "eyeSquintLeft": 0.366,
         "eyeSquintRight": 0.261,
         "eyeWideLeft": 0.0,
@@ -4035,12 +4570,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 3,
-      "intensita_picco": 4.896,
-      "n_frames_totali": 89,
-      "n_bs_attive": 11
+      "n_frames_totali": 89
     },
     "NUOVO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 0.933,
@@ -4051,6 +4585,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.056,
         "eyeBlinkRight": 0.031,
+        "eyeLookDownLeft": 0.088,
+        "eyeLookDownRight": 0.11,
+        "eyeLookInLeft": 0.026,
+        "eyeLookInRight": 0.14,
+        "eyeLookOutLeft": 0.148,
+        "eyeLookOutRight": 0.033,
+        "eyeLookUpLeft": 0.088,
+        "eyeLookUpRight": 0.096,
         "eyeSquintLeft": 0.396,
         "eyeSquintRight": 0.234,
         "eyeWideLeft": 0.0,
@@ -4086,12 +4628,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 0,
-      "intensita_picco": 5.041,
-      "n_frames_totali": 101,
-      "n_bs_attive": 11
+      "n_frames_totali": 101
     },
     "OGGI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -4102,6 +4643,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.291,
         "eyeBlinkRight": 0.12,
+        "eyeLookDownLeft": 0.241,
+        "eyeLookDownRight": 0.228,
+        "eyeLookInLeft": 0.023,
+        "eyeLookInRight": 0.146,
+        "eyeLookOutLeft": 0.171,
+        "eyeLookOutRight": 0.044,
+        "eyeLookUpLeft": 0.032,
+        "eyeLookUpRight": 0.034,
         "eyeSquintLeft": 0.412,
         "eyeSquintRight": 0.232,
         "eyeWideLeft": 0.0,
@@ -4137,12 +4686,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 20,
-      "intensita_picco": 5.107,
-      "n_frames_totali": 80,
-      "n_bs_attive": 11
+      "n_frames_totali": 80
     },
     "ORA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.624,
         "browDownRight": 0.752,
         "browInnerUp": 0.0,
@@ -4153,6 +4701,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.774,
         "eyeBlinkRight": 0.407,
+        "eyeLookDownLeft": 0.39,
+        "eyeLookDownRight": 0.396,
+        "eyeLookInLeft": 0.019,
+        "eyeLookInRight": 0.143,
+        "eyeLookOutLeft": 0.188,
+        "eyeLookOutRight": 0.046,
+        "eyeLookUpLeft": 0.016,
+        "eyeLookUpRight": 0.017,
         "eyeSquintLeft": 0.528,
         "eyeSquintRight": 0.395,
         "eyeWideLeft": 0.0,
@@ -4188,12 +4744,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 12,
-      "intensita_picco": 4.695,
-      "n_frames_totali": 72,
-      "n_bs_attive": 10
+      "n_frames_totali": 72
     },
     "OTTO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -4204,6 +4759,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.374,
         "eyeBlinkRight": 0.206,
+        "eyeLookDownLeft": 0.312,
+        "eyeLookDownRight": 0.31,
+        "eyeLookInLeft": 0.015,
+        "eyeLookInRight": 0.168,
+        "eyeLookOutLeft": 0.208,
+        "eyeLookOutRight": 0.039,
+        "eyeLookUpLeft": 0.022,
+        "eyeLookUpRight": 0.021,
         "eyeSquintLeft": 0.472,
         "eyeSquintRight": 0.353,
         "eyeWideLeft": 0.0,
@@ -4239,12 +4802,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 85,
-      "intensita_picco": 5.187,
-      "n_frames_totali": 86,
-      "n_bs_attive": 11
+      "n_frames_totali": 86
     },
     "PADRE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -4255,6 +4817,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.621,
+        "eyeLookDownLeft": 0.505,
+        "eyeLookDownRight": 0.5,
+        "eyeLookInLeft": 0.032,
+        "eyeLookInRight": 0.094,
+        "eyeLookOutLeft": 0.131,
+        "eyeLookOutRight": 0.06,
+        "eyeLookUpLeft": 0.01,
+        "eyeLookUpRight": 0.011,
         "eyeSquintLeft": 0.812,
         "eyeSquintRight": 0.736,
         "eyeWideLeft": 0.0,
@@ -4290,12 +4860,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 23,
-      "intensita_picco": 5.67,
-      "n_frames_totali": 85,
-      "n_bs_attive": 8
+      "n_frames_totali": 85
     },
     "PARLARE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -4306,6 +4875,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.288,
         "eyeBlinkRight": 0.181,
+        "eyeLookDownLeft": 0.165,
+        "eyeLookDownRight": 0.139,
+        "eyeLookInLeft": 0.027,
+        "eyeLookInRight": 0.136,
+        "eyeLookOutLeft": 0.152,
+        "eyeLookOutRight": 0.048,
+        "eyeLookUpLeft": 0.055,
+        "eyeLookUpRight": 0.066,
         "eyeSquintLeft": 0.499,
         "eyeSquintRight": 0.636,
         "eyeWideLeft": 0.0,
@@ -4341,12 +4918,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 82,
-      "intensita_picco": 5.306,
-      "n_frames_totali": 91,
-      "n_bs_attive": 10
+      "n_frames_totali": 91
     },
     "PAURA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.697,
         "browDownRight": 0.926,
         "browInnerUp": 0.0,
@@ -4357,6 +4933,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.232,
         "eyeBlinkRight": 0.125,
+        "eyeLookDownLeft": 0.273,
+        "eyeLookDownRight": 0.256,
+        "eyeLookInLeft": 0.022,
+        "eyeLookInRight": 0.127,
+        "eyeLookOutLeft": 0.163,
+        "eyeLookOutRight": 0.048,
+        "eyeLookUpLeft": 0.025,
+        "eyeLookUpRight": 0.027,
         "eyeSquintLeft": 0.456,
         "eyeSquintRight": 0.509,
         "eyeWideLeft": 0.0,
@@ -4392,12 +4976,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 22,
-      "intensita_picco": 5.949,
-      "n_frames_totali": 106,
-      "n_bs_attive": 13
+      "n_frames_totali": 106
     },
     "PERCHE'": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -4408,6 +4991,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.27,
         "eyeBlinkRight": 0.115,
+        "eyeLookDownLeft": 0.23,
+        "eyeLookDownRight": 0.212,
+        "eyeLookInLeft": 0.006,
+        "eyeLookInRight": 0.338,
+        "eyeLookOutLeft": 0.335,
+        "eyeLookOutRight": 0.02,
+        "eyeLookUpLeft": 0.033,
+        "eyeLookUpRight": 0.044,
         "eyeSquintLeft": 0.467,
         "eyeSquintRight": 0.491,
         "eyeWideLeft": 0.0,
@@ -4443,12 +5034,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 40,
-      "intensita_picco": 5.252,
-      "n_frames_totali": 100,
-      "n_bs_attive": 10
+      "n_frames_totali": 100
     },
     "PERCHE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.877,
         "browDownRight": 0.867,
         "browInnerUp": 0.0,
@@ -4459,6 +5049,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.181,
         "eyeBlinkRight": 0.103,
+        "eyeLookDownLeft": 0.268,
+        "eyeLookDownRight": 0.256,
+        "eyeLookInLeft": 0.003,
+        "eyeLookInRight": 0.253,
+        "eyeLookOutLeft": 0.504,
+        "eyeLookOutRight": 0.034,
+        "eyeLookUpLeft": 0.025,
+        "eyeLookUpRight": 0.027,
         "eyeSquintLeft": 0.302,
         "eyeSquintRight": 0.255,
         "eyeWideLeft": 0.004,
@@ -4494,12 +5092,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 29,
-      "intensita_picco": 4.187,
-      "n_frames_totali": 100,
-      "n_bs_attive": 10
+      "n_frames_totali": 100
     },
     "PESANTE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -4510,6 +5107,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.196,
         "eyeBlinkRight": 0.216,
+        "eyeLookDownLeft": 0.133,
+        "eyeLookDownRight": 0.153,
+        "eyeLookInLeft": 0.022,
+        "eyeLookInRight": 0.099,
+        "eyeLookOutLeft": 0.195,
+        "eyeLookOutRight": 0.086,
+        "eyeLookUpLeft": 0.061,
+        "eyeLookUpRight": 0.057,
         "eyeSquintLeft": 0.671,
         "eyeSquintRight": 0.606,
         "eyeWideLeft": 0.0,
@@ -4545,12 +5150,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 26,
-      "intensita_picco": 6.884,
-      "n_frames_totali": 86,
-      "n_bs_attive": 13
+      "n_frames_totali": 86
     },
     "PIANGERE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -4561,6 +5165,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.675,
         "eyeBlinkRight": 0.407,
+        "eyeLookDownLeft": 0.4,
+        "eyeLookDownRight": 0.347,
+        "eyeLookInLeft": 0.037,
+        "eyeLookInRight": 0.027,
+        "eyeLookOutLeft": 0.172,
+        "eyeLookOutRight": 0.246,
+        "eyeLookUpLeft": 0.017,
+        "eyeLookUpRight": 0.021,
         "eyeSquintLeft": 0.538,
         "eyeSquintRight": 0.61,
         "eyeWideLeft": 0.0,
@@ -4596,12 +5208,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 85,
-      "intensita_picco": 7.095,
-      "n_frames_totali": 132,
-      "n_bs_attive": 14
+      "n_frames_totali": 132
     },
     "PIANO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 1.0,
@@ -4612,6 +5223,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.0,
         "eyeBlinkRight": 0.0,
+        "eyeLookDownLeft": 0.483,
+        "eyeLookDownRight": 0.489,
+        "eyeLookInLeft": 0.031,
+        "eyeLookInRight": 0.207,
+        "eyeLookOutLeft": 0.195,
+        "eyeLookOutRight": 0.013,
+        "eyeLookUpLeft": 0.015,
+        "eyeLookUpRight": 0.012,
         "eyeSquintLeft": 0.0,
         "eyeSquintRight": 0.0,
         "eyeWideLeft": 0.182,
@@ -4647,12 +5266,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 17,
-      "intensita_picco": 6.089,
-      "n_frames_totali": 58,
-      "n_bs_attive": 11
+      "n_frames_totali": 58
     },
     "PICCOLO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -4663,6 +5281,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.387,
         "eyeBlinkRight": 0.221,
+        "eyeLookDownLeft": 0.217,
+        "eyeLookDownRight": 0.197,
+        "eyeLookInLeft": 0.004,
+        "eyeLookInRight": 0.143,
+        "eyeLookOutLeft": 0.432,
+        "eyeLookOutRight": 0.055,
+        "eyeLookUpLeft": 0.037,
+        "eyeLookUpRight": 0.039,
         "eyeSquintLeft": 0.563,
         "eyeSquintRight": 0.768,
         "eyeWideLeft": 0.0,
@@ -4698,12 +5324,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 22,
-      "intensita_picco": 5.626,
-      "n_frames_totali": 84,
-      "n_bs_attive": 10
+      "n_frames_totali": 84
     },
     "PIENO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.41,
         "browDownRight": 0.374,
         "browInnerUp": 0.0,
@@ -4714,6 +5339,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.0,
         "eyeBlinkRight": 0.0,
+        "eyeLookDownLeft": 0.16,
+        "eyeLookDownRight": 0.143,
+        "eyeLookInLeft": 0.001,
+        "eyeLookInRight": 0.74,
+        "eyeLookOutLeft": 0.727,
+        "eyeLookOutRight": 0.001,
+        "eyeLookUpLeft": 0.054,
+        "eyeLookUpRight": 0.049,
         "eyeSquintLeft": 0.146,
         "eyeSquintRight": 0.149,
         "eyeWideLeft": 0.063,
@@ -4749,12 +5382,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 24,
-      "intensita_picco": 5.963,
-      "n_frames_totali": 51,
-      "n_bs_attive": 15
+      "n_frames_totali": 51
     },
     "PORTARE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -4765,6 +5397,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.752,
+        "eyeLookDownRight": 0.755,
+        "eyeLookInLeft": 0.032,
+        "eyeLookInRight": 0.13,
+        "eyeLookOutLeft": 0.171,
+        "eyeLookOutRight": 0.064,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.003,
         "eyeSquintLeft": 0.872,
         "eyeSquintRight": 0.852,
         "eyeWideLeft": 0.0,
@@ -4800,12 +5440,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 26,
-      "intensita_picco": 7.757,
-      "n_frames_totali": 94,
-      "n_bs_attive": 11
+      "n_frames_totali": 94
     },
     "POSSIBILE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.222,
         "browDownRight": 0.188,
         "browInnerUp": 0.0,
@@ -4816,6 +5455,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.0,
         "eyeBlinkRight": 0.0,
+        "eyeLookDownLeft": 0.129,
+        "eyeLookDownRight": 0.094,
+        "eyeLookInLeft": 0.002,
+        "eyeLookInRight": 0.624,
+        "eyeLookOutLeft": 0.615,
+        "eyeLookOutRight": 0.003,
+        "eyeLookUpLeft": 0.059,
+        "eyeLookUpRight": 0.078,
         "eyeSquintLeft": 0.03,
         "eyeSquintRight": 0.042,
         "eyeWideLeft": 0.026,
@@ -4851,12 +5498,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 13,
-      "intensita_picco": 3.231,
-      "n_frames_totali": 56,
-      "n_bs_attive": 7
+      "n_frames_totali": 56
     },
     "POTERE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.828,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -4867,6 +5513,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.921,
+        "eyeLookDownLeft": 0.654,
+        "eyeLookDownRight": 0.643,
+        "eyeLookInLeft": 0.008,
+        "eyeLookInRight": 0.341,
+        "eyeLookOutLeft": 0.32,
+        "eyeLookOutRight": 0.014,
+        "eyeLookUpLeft": 0.004,
+        "eyeLookUpRight": 0.007,
         "eyeSquintLeft": 0.512,
         "eyeSquintRight": 0.653,
         "eyeWideLeft": 0.0,
@@ -4902,12 +5556,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 15,
-      "intensita_picco": 6.368,
-      "n_frames_totali": 95,
-      "n_bs_attive": 10
+      "n_frames_totali": 95
     },
     "PRENDERE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -4918,6 +5571,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.381,
         "eyeBlinkRight": 0.14,
+        "eyeLookDownLeft": 0.267,
+        "eyeLookDownRight": 0.254,
+        "eyeLookInLeft": 0.013,
+        "eyeLookInRight": 0.227,
+        "eyeLookOutLeft": 0.227,
+        "eyeLookOutRight": 0.027,
+        "eyeLookUpLeft": 0.026,
+        "eyeLookUpRight": 0.031,
         "eyeSquintLeft": 0.399,
         "eyeSquintRight": 0.405,
         "eyeWideLeft": 0.0,
@@ -4953,12 +5614,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 4,
-      "intensita_picco": 5.262,
-      "n_frames_totali": 95,
-      "n_bs_attive": 12
+      "n_frames_totali": 95
     },
     "PRIMA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.85,
         "browDownRight": 0.916,
         "browInnerUp": 0.0,
@@ -4969,6 +5629,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.554,
         "eyeBlinkRight": 0.551,
+        "eyeLookDownLeft": 0.475,
+        "eyeLookDownRight": 0.472,
+        "eyeLookInLeft": 0.005,
+        "eyeLookInRight": 0.35,
+        "eyeLookOutLeft": 0.36,
+        "eyeLookOutRight": 0.02,
+        "eyeLookUpLeft": 0.012,
+        "eyeLookUpRight": 0.011,
         "eyeSquintLeft": 0.955,
         "eyeSquintRight": 0.502,
         "eyeWideLeft": 0.0,
@@ -5004,12 +5672,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 54,
-      "intensita_picco": 5.642,
-      "n_frames_totali": 92,
-      "n_bs_attive": 11
+      "n_frames_totali": 92
     },
     "PROBLEMA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -5020,6 +5687,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.752,
+        "eyeLookDownRight": 0.754,
+        "eyeLookInLeft": 0.025,
+        "eyeLookInRight": 0.176,
+        "eyeLookOutLeft": 0.195,
+        "eyeLookOutRight": 0.045,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.003,
         "eyeSquintLeft": 0.762,
         "eyeSquintRight": 0.848,
         "eyeWideLeft": 0.0,
@@ -5055,12 +5730,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 24,
-      "intensita_picco": 7.497,
-      "n_frames_totali": 86,
-      "n_bs_attive": 12
+      "n_frames_totali": 86
     },
     "PROPRIO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.04,
         "browDownRight": 0.011,
         "browInnerUp": 0.0,
@@ -5071,6 +5745,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.03,
         "eyeBlinkRight": 0.067,
+        "eyeLookDownLeft": 0.11,
+        "eyeLookDownRight": 0.117,
+        "eyeLookInLeft": 0.006,
+        "eyeLookInRight": 0.467,
+        "eyeLookOutLeft": 0.475,
+        "eyeLookOutRight": 0.008,
+        "eyeLookUpLeft": 0.118,
+        "eyeLookUpRight": 0.076,
         "eyeSquintLeft": 0.543,
         "eyeSquintRight": 0.379,
         "eyeWideLeft": 0.018,
@@ -5106,12 +5788,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 20,
-      "intensita_picco": 4.481,
-      "n_frames_totali": 56,
-      "n_bs_attive": 11
+      "n_frames_totali": 56
     },
     "QUALE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -5122,6 +5803,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.612,
+        "eyeLookDownRight": 0.605,
+        "eyeLookInLeft": 0.01,
+        "eyeLookInRight": 0.301,
+        "eyeLookOutLeft": 0.35,
+        "eyeLookOutRight": 0.036,
+        "eyeLookUpLeft": 0.012,
+        "eyeLookUpRight": 0.008,
         "eyeSquintLeft": 1.0,
         "eyeSquintRight": 1.0,
         "eyeWideLeft": 0.0,
@@ -5157,12 +5846,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 26,
-      "intensita_picco": 8.623,
-      "n_frames_totali": 93,
-      "n_bs_attive": 13
+      "n_frames_totali": 93
     },
     "QUANDO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -5173,6 +5861,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.801,
+        "eyeLookDownLeft": 0.66,
+        "eyeLookDownRight": 0.665,
+        "eyeLookInLeft": 0.024,
+        "eyeLookInRight": 0.124,
+        "eyeLookOutLeft": 0.202,
+        "eyeLookOutRight": 0.065,
+        "eyeLookUpLeft": 0.006,
+        "eyeLookUpRight": 0.007,
         "eyeSquintLeft": 0.554,
         "eyeSquintRight": 0.527,
         "eyeWideLeft": 0.0,
@@ -5208,12 +5904,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 34,
-      "intensita_picco": 6.888,
-      "n_frames_totali": 96,
-      "n_bs_attive": 9
+      "n_frames_totali": 96
     },
     "QUASI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.915,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -5224,6 +5919,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.226,
         "eyeBlinkRight": 0.228,
+        "eyeLookDownLeft": 0.237,
+        "eyeLookDownRight": 0.202,
+        "eyeLookInLeft": 0.002,
+        "eyeLookInRight": 0.473,
+        "eyeLookOutLeft": 0.501,
+        "eyeLookOutRight": 0.014,
+        "eyeLookUpLeft": 0.044,
+        "eyeLookUpRight": 0.043,
         "eyeSquintLeft": 0.686,
         "eyeSquintRight": 0.823,
         "eyeWideLeft": 0.0,
@@ -5259,12 +5962,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 26,
-      "intensita_picco": 6.658,
-      "n_frames_totali": 84,
-      "n_bs_attive": 11
+      "n_frames_totali": 84
     },
     "QUATTRO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.814,
         "browDownRight": 0.918,
         "browInnerUp": 0.0,
@@ -5275,6 +5977,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.228,
         "eyeBlinkRight": 0.178,
+        "eyeLookDownLeft": 0.24,
+        "eyeLookDownRight": 0.238,
+        "eyeLookInLeft": 0.004,
+        "eyeLookInRight": 0.297,
+        "eyeLookOutLeft": 0.425,
+        "eyeLookOutRight": 0.026,
+        "eyeLookUpLeft": 0.032,
+        "eyeLookUpRight": 0.03,
         "eyeSquintLeft": 0.451,
         "eyeSquintRight": 0.59,
         "eyeWideLeft": 0.0,
@@ -5310,12 +6020,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 29,
-      "intensita_picco": 5.44,
-      "n_frames_totali": 87,
-      "n_bs_attive": 10
+      "n_frames_totali": 87
     },
     "QUI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.731,
         "browDownRight": 0.753,
         "browInnerUp": 0.0,
@@ -5326,6 +6035,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.274,
         "eyeBlinkRight": 0.154,
+        "eyeLookDownLeft": 0.173,
+        "eyeLookDownRight": 0.178,
+        "eyeLookInLeft": 0.011,
+        "eyeLookInRight": 0.208,
+        "eyeLookOutLeft": 0.229,
+        "eyeLookOutRight": 0.03,
+        "eyeLookUpLeft": 0.044,
+        "eyeLookUpRight": 0.043,
         "eyeSquintLeft": 0.559,
         "eyeSquintRight": 0.339,
         "eyeWideLeft": 0.0,
@@ -5361,12 +6078,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 7,
-      "intensita_picco": 4.25,
-      "n_frames_totali": 58,
-      "n_bs_attive": 10
+      "n_frames_totali": 58
     },
     "RABBIA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.788,
         "browDownRight": 0.878,
         "browInnerUp": 0.0,
@@ -5377,6 +6093,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.572,
         "eyeBlinkRight": 0.303,
+        "eyeLookDownLeft": 0.325,
+        "eyeLookDownRight": 0.314,
+        "eyeLookInLeft": 0.035,
+        "eyeLookInRight": 0.092,
+        "eyeLookOutLeft": 0.124,
+        "eyeLookOutRight": 0.063,
+        "eyeLookUpLeft": 0.02,
+        "eyeLookUpRight": 0.024,
         "eyeSquintLeft": 0.446,
         "eyeSquintRight": 0.427,
         "eyeWideLeft": 0.0,
@@ -5412,12 +6136,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 5,
-      "intensita_picco": 4.783,
-      "n_frames_totali": 72,
-      "n_bs_attive": 10
+      "n_frames_totali": 72
     },
     "RIDERE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.61,
         "browDownRight": 0.659,
         "browInnerUp": 0.0,
@@ -5428,6 +6151,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.441,
         "eyeBlinkRight": 0.37,
+        "eyeLookDownLeft": 0.316,
+        "eyeLookDownRight": 0.32,
+        "eyeLookInLeft": 0.011,
+        "eyeLookInRight": 0.188,
+        "eyeLookOutLeft": 0.236,
+        "eyeLookOutRight": 0.036,
+        "eyeLookUpLeft": 0.023,
+        "eyeLookUpRight": 0.02,
         "eyeSquintLeft": 0.458,
         "eyeSquintRight": 0.528,
         "eyeWideLeft": 0.0,
@@ -5463,12 +6194,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 63,
-      "intensita_picco": 5.204,
-      "n_frames_totali": 98,
-      "n_bs_attive": 12
+      "n_frames_totali": 98
     },
     "RIFIUTARE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.003,
         "browDownRight": 0.0,
         "browInnerUp": 0.029,
@@ -5479,6 +6209,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.018,
         "eyeBlinkRight": 0.0,
+        "eyeLookDownLeft": 0.232,
+        "eyeLookDownRight": 0.212,
+        "eyeLookInLeft": 0.002,
+        "eyeLookInRight": 0.739,
+        "eyeLookOutLeft": 0.736,
+        "eyeLookOutRight": 0.002,
+        "eyeLookUpLeft": 0.041,
+        "eyeLookUpRight": 0.039,
         "eyeSquintLeft": 0.115,
         "eyeSquintRight": 0.196,
         "eyeWideLeft": 0.014,
@@ -5514,12 +6252,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 14,
-      "intensita_picco": 4.976,
-      "n_frames_totali": 59,
-      "n_bs_attive": 12
+      "n_frames_totali": 59
     },
     "SALIRE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -5530,6 +6267,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.223,
         "eyeBlinkRight": 0.087,
+        "eyeLookDownLeft": 0.215,
+        "eyeLookDownRight": 0.202,
+        "eyeLookInLeft": 0.001,
+        "eyeLookInRight": 0.552,
+        "eyeLookOutLeft": 0.519,
+        "eyeLookOutRight": 0.008,
+        "eyeLookUpLeft": 0.032,
+        "eyeLookUpRight": 0.032,
         "eyeSquintLeft": 0.44,
         "eyeSquintRight": 0.412,
         "eyeWideLeft": 0.0,
@@ -5565,12 +6310,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 4,
-      "intensita_picco": 3.787,
-      "n_frames_totali": 76,
-      "n_bs_attive": 10
+      "n_frames_totali": 76
     },
     "SAZIO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.003,
         "browInnerUp": 0.013,
@@ -5581,6 +6325,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.112,
         "eyeBlinkRight": 0.073,
+        "eyeLookDownLeft": 0.256,
+        "eyeLookDownRight": 0.237,
+        "eyeLookInLeft": 0.058,
+        "eyeLookInRight": 0.073,
+        "eyeLookOutLeft": 0.069,
+        "eyeLookOutRight": 0.064,
+        "eyeLookUpLeft": 0.039,
+        "eyeLookUpRight": 0.032,
         "eyeSquintLeft": 0.479,
         "eyeSquintRight": 0.219,
         "eyeWideLeft": 0.0,
@@ -5616,12 +6368,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 65,
-      "intensita_picco": 3.43,
-      "n_frames_totali": 66,
-      "n_bs_attive": 10
+      "n_frames_totali": 66
     },
     "SBAGLIATO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -5632,6 +6383,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.92,
         "eyeBlinkRight": 0.49,
+        "eyeLookDownLeft": 0.498,
+        "eyeLookDownRight": 0.485,
+        "eyeLookInLeft": 0.063,
+        "eyeLookInRight": 0.049,
+        "eyeLookOutLeft": 0.093,
+        "eyeLookOutRight": 0.113,
+        "eyeLookUpLeft": 0.012,
+        "eyeLookUpRight": 0.012,
         "eyeSquintLeft": 0.802,
         "eyeSquintRight": 0.52,
         "eyeWideLeft": 0.0,
@@ -5667,12 +6426,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 44,
-      "intensita_picco": 6.071,
-      "n_frames_totali": 87,
-      "n_bs_attive": 11
+      "n_frames_totali": 87
     },
     "SCUOLA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.887,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -5683,6 +6441,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.95,
         "eyeBlinkRight": 0.656,
+        "eyeLookDownLeft": 0.477,
+        "eyeLookDownRight": 0.486,
+        "eyeLookInLeft": 0.012,
+        "eyeLookInRight": 0.248,
+        "eyeLookOutLeft": 0.25,
+        "eyeLookOutRight": 0.024,
+        "eyeLookUpLeft": 0.011,
+        "eyeLookUpRight": 0.013,
         "eyeSquintLeft": 0.536,
         "eyeSquintRight": 0.646,
         "eyeWideLeft": 0.0,
@@ -5718,12 +6484,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 6,
-      "intensita_picco": 5.813,
-      "n_frames_totali": 80,
-      "n_bs_attive": 10
+      "n_frames_totali": 80
     },
     "SE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 0.647,
@@ -5734,6 +6499,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.953,
+        "eyeLookDownLeft": 0.758,
+        "eyeLookDownRight": 0.755,
+        "eyeLookInLeft": 0.026,
+        "eyeLookInRight": 0.207,
+        "eyeLookOutLeft": 0.2,
+        "eyeLookOutRight": 0.022,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.003,
         "eyeSquintLeft": 0.388,
         "eyeSquintRight": 0.368,
         "eyeWideLeft": 0.0,
@@ -5769,12 +6542,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 25,
-      "intensita_picco": 5.384,
-      "n_frames_totali": 102,
-      "n_bs_attive": 11
+      "n_frames_totali": 102
     },
     "SEI_NUM": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.121,
         "browDownRight": 0.305,
         "browInnerUp": 0.0,
@@ -5785,6 +6557,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.437,
         "eyeBlinkRight": 0.479,
+        "eyeLookDownLeft": 0.457,
+        "eyeLookDownRight": 0.42,
+        "eyeLookInLeft": 0.02,
+        "eyeLookInRight": 0.123,
+        "eyeLookOutLeft": 0.162,
+        "eyeLookOutRight": 0.049,
+        "eyeLookUpLeft": 0.015,
+        "eyeLookUpRight": 0.011,
         "eyeSquintLeft": 0.339,
         "eyeSquintRight": 0.277,
         "eyeWideLeft": 0.0,
@@ -5820,12 +6600,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 66,
-      "intensita_picco": 5.565,
-      "n_frames_totali": 91,
-      "n_bs_attive": 13
+      "n_frames_totali": 91
     },
     "SEMPRE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -5836,6 +6615,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.957,
+        "eyeLookDownLeft": 0.723,
+        "eyeLookDownRight": 0.722,
+        "eyeLookInLeft": 0.015,
+        "eyeLookInRight": 0.216,
+        "eyeLookOutLeft": 0.217,
+        "eyeLookOutRight": 0.027,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.004,
         "eyeSquintLeft": 0.496,
         "eyeSquintRight": 0.987,
         "eyeWideLeft": 0.0,
@@ -5871,12 +6658,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 26,
-      "intensita_picco": 5.819,
-      "n_frames_totali": 103,
-      "n_bs_attive": 9
+      "n_frames_totali": 103
     },
     "SENTIRE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -5887,6 +6673,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.765,
+        "eyeLookDownRight": 0.76,
+        "eyeLookInLeft": 0.057,
+        "eyeLookInRight": 0.08,
+        "eyeLookOutLeft": 0.093,
+        "eyeLookOutRight": 0.067,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.004,
         "eyeSquintLeft": 0.683,
         "eyeSquintRight": 0.689,
         "eyeWideLeft": 0.0,
@@ -5922,12 +6716,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 87,
-      "intensita_picco": 6.61,
-      "n_frames_totali": 111,
-      "n_bs_attive": 8
+      "n_frames_totali": 111
     },
     "SETTE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.853,
         "browDownRight": 0.944,
         "browInnerUp": 0.0,
@@ -5938,6 +6731,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.709,
         "eyeBlinkRight": 0.459,
+        "eyeLookDownLeft": 0.413,
+        "eyeLookDownRight": 0.429,
+        "eyeLookInLeft": 0.023,
+        "eyeLookInRight": 0.129,
+        "eyeLookOutLeft": 0.175,
+        "eyeLookOutRight": 0.05,
+        "eyeLookUpLeft": 0.015,
+        "eyeLookUpRight": 0.016,
         "eyeSquintLeft": 0.598,
         "eyeSquintRight": 0.526,
         "eyeWideLeft": 0.0,
@@ -5973,12 +6774,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 52,
-      "intensita_picco": 5.97,
-      "n_frames_totali": 84,
-      "n_bs_attive": 10
+      "n_frames_totali": 84
     },
     "SI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -5989,6 +6789,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.784,
+        "eyeLookDownRight": 0.761,
+        "eyeLookInLeft": 0.212,
+        "eyeLookInRight": 0.026,
+        "eyeLookOutLeft": 0.031,
+        "eyeLookOutRight": 0.192,
+        "eyeLookUpLeft": 0.004,
+        "eyeLookUpRight": 0.004,
         "eyeSquintLeft": 0.84,
         "eyeSquintRight": 0.562,
         "eyeWideLeft": 0.0,
@@ -6024,12 +6832,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 59,
-      "intensita_picco": 6.968,
-      "n_frames_totali": 84,
-      "n_bs_attive": 11
+      "n_frames_totali": 84
     },
     "SICURO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 1.0,
@@ -6040,6 +6847,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.0,
         "eyeBlinkRight": 0.0,
+        "eyeLookDownLeft": 0.573,
+        "eyeLookDownRight": 0.549,
+        "eyeLookInLeft": 0.066,
+        "eyeLookInRight": 0.146,
+        "eyeLookOutLeft": 0.103,
+        "eyeLookOutRight": 0.024,
+        "eyeLookUpLeft": 0.014,
+        "eyeLookUpRight": 0.008,
         "eyeSquintLeft": 0.014,
         "eyeSquintRight": 0.0,
         "eyeWideLeft": 0.211,
@@ -6075,12 +6890,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 12,
-      "intensita_picco": 7.906,
-      "n_frames_totali": 52,
-      "n_bs_attive": 16
+      "n_frames_totali": 52
     },
     "SILENZIO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 0.816,
@@ -6091,6 +6905,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.134,
         "eyeBlinkRight": 0.021,
+        "eyeLookDownLeft": 0.538,
+        "eyeLookDownRight": 0.531,
+        "eyeLookInLeft": 0.016,
+        "eyeLookInRight": 0.289,
+        "eyeLookOutLeft": 0.287,
+        "eyeLookOutRight": 0.014,
+        "eyeLookUpLeft": 0.014,
+        "eyeLookUpRight": 0.01,
         "eyeSquintLeft": 0.171,
         "eyeSquintRight": 0.061,
         "eyeWideLeft": 0.0,
@@ -6126,12 +6948,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 10,
-      "intensita_picco": 7.64,
-      "n_frames_totali": 50,
-      "n_bs_attive": 20
+      "n_frames_totali": 50
     },
     "SMETTERE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 0.289,
@@ -6142,6 +6963,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.108,
         "eyeBlinkRight": 0.076,
+        "eyeLookDownLeft": 0.263,
+        "eyeLookDownRight": 0.253,
+        "eyeLookInLeft": 0.033,
+        "eyeLookInRight": 0.125,
+        "eyeLookOutLeft": 0.119,
+        "eyeLookOutRight": 0.034,
+        "eyeLookUpLeft": 0.038,
+        "eyeLookUpRight": 0.032,
         "eyeSquintLeft": 0.242,
         "eyeSquintRight": 0.134,
         "eyeWideLeft": 0.0,
@@ -6177,12 +7006,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 0,
-      "intensita_picco": 2.616,
-      "n_frames_totali": 77,
-      "n_bs_attive": 10
+      "n_frames_totali": 77
     },
     "SORELLA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.921,
         "browDownRight": 0.999,
         "browInnerUp": 0.0,
@@ -6193,6 +7021,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.28,
         "eyeBlinkRight": 0.13,
+        "eyeLookDownLeft": 0.15,
+        "eyeLookDownRight": 0.146,
+        "eyeLookInLeft": 0.032,
+        "eyeLookInRight": 0.104,
+        "eyeLookOutLeft": 0.123,
+        "eyeLookOutRight": 0.053,
+        "eyeLookUpLeft": 0.052,
+        "eyeLookUpRight": 0.058,
         "eyeSquintLeft": 0.472,
         "eyeSquintRight": 0.376,
         "eyeWideLeft": 0.0,
@@ -6228,12 +7064,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 22,
-      "intensita_picco": 5.256,
-      "n_frames_totali": 86,
-      "n_bs_attive": 12
+      "n_frames_totali": 86
     },
     "SORPRESA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.494,
         "browDownRight": 0.545,
         "browInnerUp": 0.0,
@@ -6244,6 +7079,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.841,
+        "eyeLookDownLeft": 0.679,
+        "eyeLookDownRight": 0.685,
+        "eyeLookInLeft": 0.105,
+        "eyeLookInRight": 0.053,
+        "eyeLookOutLeft": 0.058,
+        "eyeLookOutRight": 0.102,
+        "eyeLookUpLeft": 0.004,
+        "eyeLookUpRight": 0.005,
         "eyeSquintLeft": 0.614,
         "eyeSquintRight": 0.492,
         "eyeWideLeft": 0.0,
@@ -6279,12 +7122,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 24,
-      "intensita_picco": 5.83,
-      "n_frames_totali": 97,
-      "n_bs_attive": 11
+      "n_frames_totali": 97
     },
     "SPINGERE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.553,
         "browDownRight": 0.914,
         "browInnerUp": 0.0,
@@ -6295,6 +7137,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.846,
+        "eyeLookDownLeft": 0.644,
+        "eyeLookDownRight": 0.63,
+        "eyeLookInLeft": 0.019,
+        "eyeLookInRight": 0.182,
+        "eyeLookOutLeft": 0.195,
+        "eyeLookOutRight": 0.034,
+        "eyeLookUpLeft": 0.005,
+        "eyeLookUpRight": 0.006,
         "eyeSquintLeft": 0.466,
         "eyeSquintRight": 0.505,
         "eyeWideLeft": 0.0,
@@ -6330,12 +7180,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 28,
-      "intensita_picco": 5.214,
-      "n_frames_totali": 86,
-      "n_bs_attive": 7
+      "n_frames_totali": 86
     },
     "STANCO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.938,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -6346,6 +7195,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.999,
         "eyeBlinkRight": 0.963,
+        "eyeLookDownLeft": 0.699,
+        "eyeLookDownRight": 0.654,
+        "eyeLookInLeft": 0.045,
+        "eyeLookInRight": 0.097,
+        "eyeLookOutLeft": 0.108,
+        "eyeLookOutRight": 0.059,
+        "eyeLookUpLeft": 0.006,
+        "eyeLookUpRight": 0.004,
         "eyeSquintLeft": 0.99,
         "eyeSquintRight": 0.691,
         "eyeWideLeft": 0.0,
@@ -6381,12 +7238,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 31,
-      "intensita_picco": 6.826,
-      "n_frames_totali": 102,
-      "n_bs_attive": 8
+      "n_frames_totali": 102
     },
     "STUDIARE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.951,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -6397,6 +7253,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.301,
         "eyeBlinkRight": 0.252,
+        "eyeLookDownLeft": 0.142,
+        "eyeLookDownRight": 0.145,
+        "eyeLookInLeft": 0.005,
+        "eyeLookInRight": 0.195,
+        "eyeLookOutLeft": 0.38,
+        "eyeLookOutRight": 0.036,
+        "eyeLookUpLeft": 0.061,
+        "eyeLookUpRight": 0.061,
         "eyeSquintLeft": 0.72,
         "eyeSquintRight": 0.697,
         "eyeWideLeft": 0.0,
@@ -6432,12 +7296,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 59,
-      "intensita_picco": 5.545,
-      "n_frames_totali": 98,
-      "n_bs_attive": 9
+      "n_frames_totali": 98
     },
     "STUFO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.939,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -6448,6 +7311,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.785,
+        "eyeLookDownRight": 0.792,
+        "eyeLookInLeft": 0.041,
+        "eyeLookInRight": 0.148,
+        "eyeLookOutLeft": 0.139,
+        "eyeLookOutRight": 0.04,
+        "eyeLookUpLeft": 0.002,
+        "eyeLookUpRight": 0.003,
         "eyeSquintLeft": 0.71,
         "eyeSquintRight": 0.758,
         "eyeWideLeft": 0.0,
@@ -6483,12 +7354,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 8,
-      "intensita_picco": 6.736,
-      "n_frames_totali": 88,
-      "n_bs_attive": 10
+      "n_frames_totali": 88
     },
     "TELEFONO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -6499,6 +7369,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.729,
+        "eyeLookDownRight": 0.726,
+        "eyeLookInLeft": 0.036,
+        "eyeLookInRight": 0.156,
+        "eyeLookOutLeft": 0.148,
+        "eyeLookOutRight": 0.044,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.004,
         "eyeSquintLeft": 0.964,
         "eyeSquintRight": 0.765,
         "eyeWideLeft": 0.0,
@@ -6534,12 +7412,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 29,
-      "intensita_picco": 7.7,
-      "n_frames_totali": 112,
-      "n_bs_attive": 12
+      "n_frames_totali": 112
     },
     "TEMPO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -6550,6 +7427,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.833,
+        "eyeLookDownLeft": 0.599,
+        "eyeLookDownRight": 0.606,
+        "eyeLookInLeft": 0.074,
+        "eyeLookInRight": 0.078,
+        "eyeLookOutLeft": 0.082,
+        "eyeLookOutRight": 0.075,
+        "eyeLookUpLeft": 0.006,
+        "eyeLookUpRight": 0.008,
         "eyeSquintLeft": 0.828,
         "eyeSquintRight": 0.465,
         "eyeWideLeft": 0.0,
@@ -6585,12 +7470,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 12,
-      "intensita_picco": 6.636,
-      "n_frames_totali": 95,
-      "n_bs_attive": 11
+      "n_frames_totali": 95
     },
     "TIRARE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.908,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -6601,6 +7485,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.483,
         "eyeBlinkRight": 0.276,
+        "eyeLookDownLeft": 0.267,
+        "eyeLookDownRight": 0.236,
+        "eyeLookInLeft": 0.024,
+        "eyeLookInRight": 0.062,
+        "eyeLookOutLeft": 0.172,
+        "eyeLookOutRight": 0.101,
+        "eyeLookUpLeft": 0.026,
+        "eyeLookUpRight": 0.028,
         "eyeSquintLeft": 0.439,
         "eyeSquintRight": 0.5,
         "eyeWideLeft": 0.0,
@@ -6636,12 +7528,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 12,
-      "intensita_picco": 5.448,
-      "n_frames_totali": 96,
-      "n_bs_attive": 11
+      "n_frames_totali": 96
     },
     "TRE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.913,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -6652,6 +7543,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.568,
+        "eyeLookDownLeft": 0.564,
+        "eyeLookDownRight": 0.553,
+        "eyeLookInLeft": 0.017,
+        "eyeLookInRight": 0.18,
+        "eyeLookOutLeft": 0.199,
+        "eyeLookOutRight": 0.033,
+        "eyeLookUpLeft": 0.006,
+        "eyeLookUpRight": 0.009,
         "eyeSquintLeft": 0.487,
         "eyeSquintRight": 0.545,
         "eyeWideLeft": 0.0,
@@ -6687,12 +7586,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 25,
-      "intensita_picco": 5.633,
-      "n_frames_totali": 88,
-      "n_bs_attive": 9
+      "n_frames_totali": 88
     },
     "TRISTE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.854,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -6703,6 +7601,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.529,
         "eyeBlinkRight": 0.353,
+        "eyeLookDownLeft": 0.505,
+        "eyeLookDownRight": 0.444,
+        "eyeLookInLeft": 0.072,
+        "eyeLookInRight": 0.053,
+        "eyeLookOutLeft": 0.077,
+        "eyeLookOutRight": 0.115,
+        "eyeLookUpLeft": 0.013,
+        "eyeLookUpRight": 0.013,
         "eyeSquintLeft": 0.45,
         "eyeSquintRight": 0.421,
         "eyeWideLeft": 0.0,
@@ -6738,12 +7644,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 47,
-      "intensita_picco": 5.917,
-      "n_frames_totali": 77,
-      "n_bs_attive": 15
+      "n_frames_totali": 77
     },
     "TU": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.917,
         "browDownRight": 0.95,
         "browInnerUp": 0.0,
@@ -6754,6 +7659,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.887,
+        "eyeLookDownLeft": 0.644,
+        "eyeLookDownRight": 0.664,
+        "eyeLookInLeft": 0.042,
+        "eyeLookInRight": 0.114,
+        "eyeLookOutLeft": 0.126,
+        "eyeLookOutRight": 0.058,
+        "eyeLookUpLeft": 0.006,
+        "eyeLookUpRight": 0.006,
         "eyeSquintLeft": 1.0,
         "eyeSquintRight": 0.846,
         "eyeWideLeft": 0.0,
@@ -6789,12 +7702,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 37,
-      "intensita_picco": 7.215,
-      "n_frames_totali": 76,
-      "n_bs_attive": 9
+      "n_frames_totali": 76
     },
     "UNO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -6805,6 +7717,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.799,
+        "eyeLookDownLeft": 0.636,
+        "eyeLookDownRight": 0.652,
+        "eyeLookInLeft": 0.072,
+        "eyeLookInRight": 0.092,
+        "eyeLookOutLeft": 0.076,
+        "eyeLookOutRight": 0.067,
+        "eyeLookUpLeft": 0.006,
+        "eyeLookUpRight": 0.006,
         "eyeSquintLeft": 0.8,
         "eyeSquintRight": 0.783,
         "eyeWideLeft": 0.0,
@@ -6840,12 +7760,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 58,
-      "intensita_picco": 7.473,
-      "n_frames_totali": 94,
-      "n_bs_attive": 11
+      "n_frames_totali": 94
     },
     "USCIRE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -6856,6 +7775,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.672,
+        "eyeLookDownRight": 0.661,
+        "eyeLookInLeft": 0.025,
+        "eyeLookInRight": 0.181,
+        "eyeLookOutLeft": 0.177,
+        "eyeLookOutRight": 0.027,
+        "eyeLookUpLeft": 0.005,
+        "eyeLookUpRight": 0.006,
         "eyeSquintLeft": 0.945,
         "eyeSquintRight": 0.807,
         "eyeWideLeft": 0.0,
@@ -6891,12 +7818,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 57,
-      "intensita_picco": 5.968,
-      "n_frames_totali": 93,
-      "n_bs_attive": 7
+      "n_frames_totali": 93
     },
     "VECCHIO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -6907,6 +7833,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.318,
         "eyeBlinkRight": 0.326,
+        "eyeLookDownLeft": 0.23,
+        "eyeLookDownRight": 0.215,
+        "eyeLookInLeft": 0.062,
+        "eyeLookInRight": 0.028,
+        "eyeLookOutLeft": 0.103,
+        "eyeLookOutRight": 0.197,
+        "eyeLookUpLeft": 0.04,
+        "eyeLookUpRight": 0.033,
         "eyeSquintLeft": 0.648,
         "eyeSquintRight": 0.473,
         "eyeWideLeft": 0.0,
@@ -6942,12 +7876,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 40,
-      "intensita_picco": 5.68,
-      "n_frames_totali": 96,
-      "n_bs_attive": 12
+      "n_frames_totali": 96
     },
     "VEDERE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.601,
         "browDownRight": 0.922,
         "browInnerUp": 0.0,
@@ -6958,6 +7891,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.815,
+        "eyeLookDownRight": 0.812,
+        "eyeLookInLeft": 0.051,
+        "eyeLookInRight": 0.123,
+        "eyeLookOutLeft": 0.113,
+        "eyeLookOutRight": 0.046,
+        "eyeLookUpLeft": 0.002,
+        "eyeLookUpRight": 0.003,
         "eyeSquintLeft": 0.794,
         "eyeSquintRight": 0.854,
         "eyeWideLeft": 0.0,
@@ -6993,12 +7934,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 30,
-      "intensita_picco": 6.523,
-      "n_frames_totali": 96,
-      "n_bs_attive": 10
+      "n_frames_totali": 96
     },
     "VENIRE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.768,
         "browDownRight": 0.932,
         "browInnerUp": 0.0,
@@ -7009,6 +7949,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.382,
         "eyeBlinkRight": 0.203,
+        "eyeLookDownLeft": 0.328,
+        "eyeLookDownRight": 0.316,
+        "eyeLookInLeft": 0.012,
+        "eyeLookInRight": 0.143,
+        "eyeLookOutLeft": 0.227,
+        "eyeLookOutRight": 0.041,
+        "eyeLookUpLeft": 0.018,
+        "eyeLookUpRight": 0.02,
         "eyeSquintLeft": 0.338,
         "eyeSquintRight": 0.455,
         "eyeWideLeft": 0.0,
@@ -7044,12 +7992,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 78,
-      "intensita_picco": 3.764,
-      "n_frames_totali": 82,
-      "n_bs_attive": 10
+      "n_frames_totali": 82
     },
     "VERGOGNA": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.94,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -7060,6 +8007,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.795,
+        "eyeLookDownLeft": 0.61,
+        "eyeLookDownRight": 0.591,
+        "eyeLookInLeft": 0.032,
+        "eyeLookInRight": 0.118,
+        "eyeLookOutLeft": 0.139,
+        "eyeLookOutRight": 0.054,
+        "eyeLookUpLeft": 0.006,
+        "eyeLookUpRight": 0.007,
         "eyeSquintLeft": 0.699,
         "eyeSquintRight": 0.604,
         "eyeWideLeft": 0.0,
@@ -7095,12 +8050,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 17,
-      "intensita_picco": 6.636,
-      "n_frames_totali": 116,
-      "n_bs_attive": 11
+      "n_frames_totali": 116
     },
     "VERO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 1.0,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -7111,6 +8065,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.405,
         "eyeBlinkRight": 0.256,
+        "eyeLookDownLeft": 0.287,
+        "eyeLookDownRight": 0.269,
+        "eyeLookInLeft": 0.015,
+        "eyeLookInRight": 0.078,
+        "eyeLookOutLeft": 0.237,
+        "eyeLookOutRight": 0.08,
+        "eyeLookUpLeft": 0.022,
+        "eyeLookUpRight": 0.023,
         "eyeSquintLeft": 0.412,
         "eyeSquintRight": 0.456,
         "eyeWideLeft": 0.0,
@@ -7146,12 +8108,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 9,
-      "intensita_picco": 4.861,
-      "n_frames_totali": 86,
-      "n_bs_attive": 12
+      "n_frames_totali": 86
     },
     "VIETATO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.966,
         "browDownRight": 1.0,
         "browInnerUp": 0.0,
@@ -7162,6 +8123,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 0.94,
+        "eyeLookDownLeft": 0.733,
+        "eyeLookDownRight": 0.727,
+        "eyeLookInLeft": 0.038,
+        "eyeLookInRight": 0.15,
+        "eyeLookOutLeft": 0.139,
+        "eyeLookOutRight": 0.044,
+        "eyeLookUpLeft": 0.003,
+        "eyeLookUpRight": 0.003,
         "eyeSquintLeft": 0.852,
         "eyeSquintRight": 0.525,
         "eyeWideLeft": 0.0,
@@ -7197,12 +8166,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 24,
-      "intensita_picco": 7.201,
-      "n_frames_totali": 91,
-      "n_bs_attive": 12
+      "n_frames_totali": 91
     },
     "VOI": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.274,
         "browDownRight": 0.176,
         "browInnerUp": 0.0,
@@ -7213,6 +8181,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 0.244,
         "eyeBlinkRight": 0.113,
+        "eyeLookDownLeft": 0.315,
+        "eyeLookDownRight": 0.306,
+        "eyeLookInLeft": 0.189,
+        "eyeLookInRight": 0.016,
+        "eyeLookOutLeft": 0.035,
+        "eyeLookOutRight": 0.214,
+        "eyeLookUpLeft": 0.023,
+        "eyeLookUpRight": 0.016,
         "eyeSquintLeft": 0.354,
         "eyeSquintRight": 0.125,
         "eyeWideLeft": 0.0,
@@ -7248,12 +8224,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 44,
-      "intensita_picco": 4.049,
-      "n_frames_totali": 92,
-      "n_bs_attive": 14
+      "n_frames_totali": 92
     },
     "VOLERE": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.658,
         "browDownRight": 0.777,
         "browInnerUp": 0.0,
@@ -7264,6 +8239,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.804,
+        "eyeLookDownRight": 0.818,
+        "eyeLookInLeft": 0.044,
+        "eyeLookInRight": 0.092,
+        "eyeLookOutLeft": 0.131,
+        "eyeLookOutRight": 0.074,
+        "eyeLookUpLeft": 0.002,
+        "eyeLookUpRight": 0.002,
         "eyeSquintLeft": 0.733,
         "eyeSquintRight": 0.731,
         "eyeWideLeft": 0.0,
@@ -7299,12 +8282,11 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 24,
-      "intensita_picco": 5.781,
-      "n_frames_totali": 84,
-      "n_bs_attive": 11
+      "n_frames_totali": 84
     },
     "VUOTO": {
       "blendshapes": {
+        "_neutral": 0.0,
         "browDownLeft": 0.0,
         "browDownRight": 0.0,
         "browInnerUp": 0.91,
@@ -7315,6 +8297,14 @@
         "cheekSquintRight": 0.0,
         "eyeBlinkLeft": 1.0,
         "eyeBlinkRight": 1.0,
+        "eyeLookDownLeft": 0.884,
+        "eyeLookDownRight": 0.872,
+        "eyeLookInLeft": 0.045,
+        "eyeLookInRight": 0.307,
+        "eyeLookOutLeft": 0.204,
+        "eyeLookOutRight": 0.008,
+        "eyeLookUpLeft": 0.002,
+        "eyeLookUpRight": 0.001,
         "eyeSquintLeft": 0.813,
         "eyeSquintRight": 0.838,
         "eyeWideLeft": 0.0,
@@ -7350,9 +8340,7 @@
         "noseSneerRight": 0.0
       },
       "frame_picco": 43,
-      "intensita_picco": 6.999,
-      "n_frames_totali": 61,
-      "n_bs_attive": 9
+      "n_frames_totali": 61
     }
   }
 }

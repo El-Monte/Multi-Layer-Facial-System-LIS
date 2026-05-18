@@ -42,8 +42,8 @@ OUTPUT_GOMITO = OUTPUT_DIR / "grafico_scelta_k.png"
 OUTPUT_PCA = OUTPUT_DIR / "visualizzazione_pca.png"
 
 # Configurazione clustering
-K_MIN = 6
-K_MAX = 15
+K_MIN = 15
+K_MAX = 25
 RANDOM_STATE = 42
 SOGLIA_BS_DOMINANTE = 0.15  # Una BS è "dominante" in un cluster se la media > 0.15
 

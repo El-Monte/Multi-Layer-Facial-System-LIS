@@ -5,174 +5,38 @@
         },
         "sequenza": [
             {
-                "p": "TEMPO",
-                "firma": "TEMPO",
+                "p": "LEI",
+                "firma": "LEI",
                 "tratto": "neutral",
                 "peso": 0.5,
                 "enfasi": "stabile",
-                "ratio": "Nome comune neutro"
-            }
-        ],
-        "testo_originale_ita": "Tempo"
-    },
-    {
-        "metadata": {
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
+                "ratio": "Pronome personale soggetto"
+            },
             {
-                "p": "SEMPRE",
-                "firma": "SEMPRE",
-                "tratto": "neutral",
-                "peso": 0.5,
-                "enfasi": "stabile",
-                "ratio": "Avverbio di frequenza, neutro"
-            }
-        ],
-        "testo_originale_ita": "SEMPRE"
-    },
-    {
-        "metadata": {
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
-            {
-                "p": "MAI",
-                "firma": "MAI",
-                "tratto": "negation",
-                "peso": 0.9,
-                "enfasi": "stabile",
-                "ratio": "Espressione di negazione assoluta"
-            }
-        ],
-        "testo_originale_ita": "MAI"
-    },
-    {
-        "metadata": {
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
-            {
-                "p": "NO",
-                "firma": "NO",
-                "tratto": "negation",
-                "peso": 1.0,
-                "enfasi": "stabile",
-                "ratio": "Espressione di negazione forte"
-            }
-        ],
-        "testo_originale_ita": "NO"
-    },
-    {
-        "metadata": {
-            "tipo_frase": "interrogativa"
-        },
-        "sequenza": [
-            {
-                "p": "COSA",
-                "firma": "COSA",
-                "tratto": "doubt",
+                "p": "VUOLE",
+                "firma": "VOLERE",
+                "tratto": "press",
                 "peso": 0.8,
                 "enfasi": "crescente",
-                "ratio": "Interrogativo, richiede espressione di dubbio"
-            }
-        ],
-        "testo_originale_ita": "COSA"
-    },
-    {
-        "metadata": {
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
+                "ratio": "Verbo di desiderio/intenzione"
+            },
             {
-                "p": "BUONO",
-                "firma": "BUONO",
-                "tratto": "joy",
-                "peso": 0.8,
-                "enfasi": "stabile",
-                "ratio": "Stato emotivo positivo, esprime accordo o entusiasmo"
-            }
-        ],
-        "testo_originale_ita": "BUONO"
-    },
-    {
-        "metadata": {
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
-            {
-                "p": "SE",
+                "p": "PO",
                 "firma": "DEFAULT",
-                "tratto": "doubt",
-                "peso": 0.6,
+                "tratto": "neutral",
+                "peso": 0.3,
                 "enfasi": "stabile",
-                "ratio": "Espressione di condizione o incertezza"
-            }
-        ],
-        "testo_originale_ita": "SE"
-    },
-    {
-        "metadata": {
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
+                "ratio": "Quantificatore indefinito"
+            },
             {
-                "p": "ANDARE",
-                "firma": "ANDARE",
+                "p": "ACQUA",
+                "firma": "ACQUA",
                 "tratto": "neutral",
                 "peso": 0.7,
                 "enfasi": "stabile",
-                "ratio": "Verbo d'azione standard"
+                "ratio": "Nome comune, elemento liquido"
             }
         ],
-        "testo_originale_ita": "ANDARE"
-    },
-    {
-        "metadata": {
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
-            {
-                "p": "DIFFICILE",
-                "firma": "DIFFICILE",
-                "tratto": "effort",
-                "peso": 0.8,
-                "enfasi": "crescente",
-                "ratio": "Assegnato effort perché implica impegno mentale o fisico"
-            }
-        ],
-        "testo_originale_ita": "DIFFICILE"
-    },
-    {
-        "metadata": {
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
-            {
-                "p": "GIOIA",
-                "firma": "DEFAULT",
-                "tratto": "joy",
-                "peso": 0.9,
-                "enfasi": "crescente",
-                "ratio": "Stato emotivo positivo, richiede espressione di entusiasmo"
-            }
-        ],
-        "testo_originale_ita": "GIOIA"
-    },
-    {
-        "metadata": {
-            "tipo_frase": "statement"
-        },
-        "sequenza": [
-            {
-                "p": "BASTA",
-                "firma": "DEFAULT",
-                "tratto": "negation",
-                "peso": 0.9,
-                "enfasi": "crescente",
-                "ratio": "Espressione di negazione o rifiuto"
-            }
-        ],
-        "testo_originale_ita": "BASTA"
+        "testo_originale_ita": "Lei vuole un po d'acqua"
     }
 ]

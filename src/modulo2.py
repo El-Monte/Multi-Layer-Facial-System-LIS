@@ -1,4 +1,5 @@
 import json
+import numpy as np
 from pathlib import Path
 
 # --- CONFIGURAZIONE ---
@@ -7,75 +8,75 @@ INPUT_FILE = BASE_DIR / "outputs" / "1_analisi_llm.json"
 OUTPUT_FILE = BASE_DIR / "outputs" / "2_blendshapes_frames.json"
 KB_PATH = BASE_DIR / "calibrazione" / "conoscenza_biometrica.json"
 ARKIT_LIMITS = BASE_DIR / "calibrazione" / "dizionario_calibrato_globale.json"
-DURATE_KB = BASE_DIR / "calibrazione" / "durate_per_tratto.json"
 
-# --- PARAMETRI ---
-BOOST_FACTOR = 1.4  # Moltiplicatore per amplificare solo le espressioni "generate"
+def carica_risorse():
+    with open(ARKIT_LIMITS, 'r', encoding='utf-8') as f: rm = json.load(f)
+    with open(KB_PATH, 'r', encoding='utf-8') as f: kb = json.load(f)
+    return rm, kb
 
-# Caricamento dati esterni
-with open(ARKIT_LIMITS, 'r', encoding='utf-8') as f: RANGE_MAP = json.load(f)
-with open(KB_PATH, 'r', encoding='utf-8') as f:
-    KB = json.load(f)
-    FIRME = KB.get("firme_singole", {})
-    PROTOTIPI = KB.get("prototipi_categoria", {})
-with open(DURATE_KB, 'r', encoding='utf-8') as f: DURATE_KB = json.load(f)
-
-def genera_mouthing(radice):
-    """Crea la posa della bocca base (A, O, I) per la parola."""
-    r = radice.lower()
-    if any(v in r for v in ['a', 'e']): return {"jawOpen": 0.20, "mouthStretchLeft": 0.15, "mouthStretchRight": 0.15}
-    if any(v in r for v in ['o', 'u']): return {"mouthFunnel": 0.35, "mouthPucker": 0.20}
-    if 'i' in r: return {"mouthStretchLeft": 0.25, "mouthStretchRight": 0.25, "mouthClose": 0.1}
-    return {}
-
-def calcola_durata(glossa_data):
-    """Recupera la durata media dal file creato dallo script scientifico."""
-    tratto = glossa_data.get("tratto", "neutral")
-    return DURATE_KB.get(tratto, 89)
+RANGE_MAP, KB = carica_risorse()
+FIRME = KB.get("firme_singole", {})
+PROTOTIPI = KB.get("prototipi_categoria", {})
 
 def determina_posa_muscolare(glossa_data):
-    nome = glossa_data.get("p", "").upper()
-    tratto = glossa_data.get("tratto", "neutral")
-    firma = glossa_data.get("firma", "DEFAULT")
-    peso = glossa_data.get("peso", 0.5)
+    # ESTRAZIONE CHIAVI (dal Modulo 1)
+    id_firma = glossa_data.get("firma", "").upper()
+    id_glossa = glossa_data.get("p", "").upper()
+    tratto_llm = glossa_data.get("tratto", "neutral")
+    intensita = glossa_data.get("peso", 1.0)
     
-    # 1. Base Neutra
-    bs_target = {k: v.get("min", 0.0) for k, v in RANGE_MAP.items()}
+    bs_target = {bs: dati["min"] for bs, dati in RANGE_MAP.items()}
+    dati_muscolari = None
 
-    # --- FIX 1: FILTRO ANTI-BLINK ---
-    # Escludiamo i blink dai calcoli di posa fissa
-    bs_da_escludere = ["eyeBlinkLeft", "eyeBlinkRight"]
+    # --- LOGICA DI MATCHING GERARCHICA ---
+    if id_firma in FIRME:
+        dati_muscolari = FIRME[id_firma]["blendshapes"]
+        print(f"   [FIRMA]  Trovata corrispondenza esatta per firma: {id_firma}")
+    elif id_glossa in FIRME:
+        dati_muscolari = FIRME[id_glossa]["blendshapes"]
+        print(f"   [GLOSSA] Trovata firma tramite nome glossa: {id_glossa}")
+    elif tratto_llm in PROTOTIPI:
+        dati_muscolari = PROTOTIPI[tratto_llm]
+        print(f"   [TRATTO] Fallback su prototipo cluster: {tratto_llm}")
+    else:
+        dati_muscolari = PROTOTIPI.get("neutral", {})
+        print(f"   [DEF]    Fallback estremo su Neutral")
 
-    # 2. Logica Prototipo (Sinergia)
-    if tratto in PROTOTIPI:
-        for bs, val in PROTOTIPI[tratto].items():
-            if bs in bs_da_escludere: continue # Salta i blink
-            bs_target[bs] = min(1.0, val * peso * BOOST_FACTOR)
+    # APPLICAZIONE VALORI
+    for bs, val_raw in dati_muscolari.items():
+        if bs not in RANGE_MAP: continue
+        
+        # Boost standard (possiamo alzare GAZE_BOOST qui se serve)
+        boost = 1.4
+        if "eyeLook" in bs: boost = 1.0 # Per ora teniamo 1.0 per gli occhi
+        
+        val_finale = val_raw * intensita * boost
+        bs_target[bs] = float(np.clip(val_finale, RANGE_MAP[bs]["min"], RANGE_MAP[bs]["max"]))
 
-    # 3. Logica Firma (Firma Reale)
-    if firma != "DEFAULT" and firma in FIRME:
-        for bs, val in FIRME[firma]["blendshapes"].items():
-            # FILTRO ANTI-BLINK: Ignora i blink salvati nella firma
-            if bs in ["eyeBlinkLeft", "eyeBlinkRight"]: 
-                continue 
-            bs_target[bs] = min(1.0, bs_target.get(bs, 0) + (val * peso * BOOST_FACTOR))
     return {k: round(v, 3) for k, v in bs_target.items()}
 
 def esegui_mappatura():
-    with open(INPUT_FILE, "r", encoding="utf-8") as f: dataset_llm = json.load(f)
-    dataset_mappato = []
+    print(f"🎬 Modulo 2: Avvio mappatura Biomeccanica...")
+    with open(INPUT_FILE, "r", encoding="utf-8") as f: dataset = json.load(f)
     
-    for frase in dataset_llm:
-        anim_seq = []
-        for glossa in frase.get("sequenza", []):
-            anim_seq.append({
-                "glossa": glossa["p"].upper(),
-                "blendshapes": determina_posa_muscolare(glossa),
-                "durata_frame": calcola_durata(glossa)
+    output = []
+    for frase in dataset:
+        seq = []
+        for g in frase.get("sequenza", []):
+            posa = determina_posa_muscolare(g)
+            
+            # Durata: priorità alla firma originale, altrimenti 80 frame
+            durata = FIRME.get(g.get("firma", "").upper(), {}).get("durata_originale", 80)
+            
+            seq.append({
+                "glossa": g["p"].upper(),
+                "blendshapes": posa,
+                "durata_frame": durata
             })
-        dataset_mappato.append({"sequenza_animazione": anim_seq})
+        output.append({"sequenza_animazione": seq})
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f: 
-        json.dump(dataset_mappato, f, indent=4, ensure_ascii=False)
+        json.dump(output, f, indent=2, ensure_ascii=False)
+    print(f"✅ Generato: {OUTPUT_FILE}")
 
 if __name__ == "__main__": esegui_mappatura()

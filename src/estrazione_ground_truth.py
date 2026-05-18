@@ -30,14 +30,12 @@ def elabora_video_intelligente():
     for video_name in video_files:
         output_json_name = video_name.replace(".mp4", ".json")
         output_path = GT_OUT_DIR / output_json_name
-
         video_path = VIDEO_IN_DIR / video_name
         
         with vision.FaceLandmarker.create_from_options(options) as landmarker:
             cap = cv2.VideoCapture(str(video_path))
             data = []
             frame_count = 0
-            
             print(f"🎬 Elaborando: {video_name}...", end=" ", flush=True)
             
             while cap.isOpened():
@@ -54,12 +52,21 @@ def elabora_video_intelligente():
                     
                     for bs in results.face_blendshapes[0]:
                         val = bs.score
-                        if val < MIN_THRESHOLD:
-                            val = 0.0
+                        nome_bs = bs.category_name
+                        
+                        # --- MODIFICA CHIAVE: PROTEZIONE OCCHI ---
+                        if "eyeLook" in nome_bs:
+                            # Non filtriamo i movimenti oculari, sono piccoli ma vitali
+                            pass 
                         else:
-                            val = (val - MIN_THRESHOLD) / (MAX_RANGE - MIN_THRESHOLD)
+                            # Applichiamo la soglia di rumore per bocca e sopracciglia
+                            if val < MIN_THRESHOLD:
+                                val = 0.0
+                            else:
+                                val = (val - MIN_THRESHOLD) / (MAX_RANGE - MIN_THRESHOLD)
+                        
                         val = max(0.0, min(1.0, val))
-                        bs_dict[bs.category_name] = round(val, 3)
+                        bs_dict[nome_bs] = round(val, 3)
                         
                     data.append({"frame": frame_count, "blendshapes": bs_dict})
                 frame_count += 1
