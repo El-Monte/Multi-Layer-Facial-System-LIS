@@ -1,4 +1,5 @@
 import json
+from cv2 import norm
 import numpy as np
 from pathlib import Path
 
@@ -8,13 +9,17 @@ INPUT_FILE = BASE_DIR / "outputs" / "1_analisi_llm.json"
 OUTPUT_FILE = BASE_DIR / "outputs" / "2_blendshapes_frames.json"
 KB_PATH = BASE_DIR / "calibrazione" / "conoscenza_biometrica.json"
 ARKIT_LIMITS = BASE_DIR / "calibrazione" / "dizionario_calibrato_globale.json"
+GLOSS_NORM_PATH = BASE_DIR / "calibrazione" / "gloss_normalization.json"
 
 def carica_risorse():
     with open(ARKIT_LIMITS, 'r', encoding='utf-8') as f: rm = json.load(f)
     with open(KB_PATH, 'r', encoding='utf-8') as f: kb = json.load(f)
-    return rm, kb
-
-RANGE_MAP, KB = carica_risorse()
+    with open(GLOSS_NORM_PATH, 'r', encoding='utf-8') as f:
+        norm = {k.upper(): v.upper() for k, v in json.load(f).items() 
+            if not k.startswith("_comment")}
+    return rm, kb, norm
+    
+RANGE_MAP, KB, GLOSS_NORM = carica_risorse()
 FIRME = KB.get("firme_singole", {})
 PROTOTIPI = KB.get("prototipi_categoria", {})
 
@@ -27,6 +32,9 @@ def determina_posa_muscolare(glossa_data):
     
     bs_target = {bs: dati["min"] for bs, dati in RANGE_MAP.items()}
     dati_muscolari = None
+    # Normalizzazione morfologica: VUOLE → VOLERE, VIENI → VENIRE, ecc.
+    id_firma   = GLOSS_NORM.get(id_firma, id_firma)
+    id_glossa  = GLOSS_NORM.get(id_glossa, id_glossa)
 
     # --- LOGICA DI MATCHING GERARCHICA ---
     if id_firma in FIRME:
@@ -52,6 +60,8 @@ def determina_posa_muscolare(glossa_data):
         
         val_finale = val_raw * intensita * boost
         bs_target[bs] = float(np.clip(val_finale, RANGE_MAP[bs]["min"], RANGE_MAP[bs]["max"]))
+        
+        
 
     return {k: round(v, 3) for k, v in bs_target.items()}
 

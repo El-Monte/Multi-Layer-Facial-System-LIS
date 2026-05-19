@@ -10,33 +10,25 @@
                 "tratto": "neutral",
                 "peso": 0.5,
                 "enfasi": "stabile",
-                "ratio": "Pronome personale soggetto"
-            },
-            {
-                "p": "VUOLE",
-                "firma": "VOLERE",
-                "tratto": "press",
-                "peso": 0.8,
-                "enfasi": "crescente",
-                "ratio": "Verbo di desiderio/intenzione"
-            },
-            {
-                "p": "PO",
-                "firma": "DEFAULT",
-                "tratto": "neutral",
-                "peso": 0.3,
-                "enfasi": "stabile",
-                "ratio": "Quantificatore indefinito"
+                "ratio": "Pronome personale neutro"
             },
             {
                 "p": "ACQUA",
                 "firma": "ACQUA",
                 "tratto": "neutral",
+                "peso": 0.8,
+                "enfasi": "crescente",
+                "ratio": "Nome comune neutro, focus della frase"
+            },
+            {
+                "p": "VOLERE",
+                "firma": "VOLERE",
+                "tratto": "neutral",
                 "peso": 0.7,
                 "enfasi": "stabile",
-                "ratio": "Nome comune, elemento liquido"
+                "ratio": "Verbo d'azione neutro"
             }
         ],
-        "testo_originale_ita": "Lei vuole un po d'acqua"
+        "testo_originale_ita": "Lei vuole acqua"
     }
 ]

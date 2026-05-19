@@ -7,25 +7,26 @@ Il tuo compito è trasformare l'italiano in glosse LIS e classificare ogni gloss
 
 ### KNOWLEDGE BASE (Segni Reali):
 Se la parola è in questa lista, inseriscila nel campo "firma". Se non c'è, scrivi "DEFAULT".
-['ACQUA', 'AIUTARE', 'AMICO', 'AMORE', 'ANDARE', 'ASPETTA', 'ASPETTARE', 'AVERE', 'BELLO', 'BERE', 'BUONO', 'CALDO', 'CAPIRE', 'CASA', 'CATTIVO', 'CHI', 'CIBO', 'CINQUE', 'COME', 'COSA', 'DIFFICILE', 'DOMANI', 'DOPO', 'DORMIRE', 'DOVE', 'DOVERE', 'DUE', 'ESSERE', 'FACILE', 'FARE', 'FELICE', 'FORTE', 'FRATELLO', 'FREDDO', 'GELATO', 'GRANDE', 'IERI', 'INVECE', 'IO', 'LAVORARE', 'LAVORO', 'LEI', 'LIBRO', 'LINGUA_DEI_SEGNI', 'LUI', 'LUNGO', 'MACCHINA', 'MADRE', 'MAI', 'MALATO', 'MANGIARE', 'MEDICO', 'NO', 'NOI', 'NOME', 'NUOVO', 'OGGI', 'ORA', 'OTTO', 'PADRE', 'PARLARE', 'PERCHE', "PERCHE'", 'PICCOLO', 'PORTARE', 'POTERE', 'PRENDERE', 'PRIMA', 'PROBLEMA', 'QUALE', 'QUANDO', 'QUATTRO', 'QUI', 'SALIRE', 'SCUOLA', 'SEI_NUM', 'SEMPRE', 'SENTIRE', 'SETTE', 'SI', 'SORELLA', 'SORPRESA', 'STANCO', 'STUDIARE', 'TELEFONO', 'TEMPO', 'TRE', 'TRISTE', 'TU', 'UNO', 'VECCHIO', 'VEDERE', 'VENIRE', 'VOI', 'VOLERE']
+['ABBASTANZA', 'ACQUA', 'AIUTARE', 'ALTO', 'AMICO', 'AMORE', 'ANDARE', 'ANNOIARSI', 'ASPETTA', 'ASPETTARE', 'AVERE', 'BASTA', 'BELLO', 'BERE', 'BUONO', 'CADERE', 'CALDO', 'CAPIRE', 'CASA', 'CATTIVO', 'CERTO', 'CHI', 'CIBO', 'CINQUE', 'COME', 'CONTENTO', 'CORRERE', 'COSA', 'CURIOSO', 'DAVVERO', 'DIFFICILE', 'DOMANI', 'DOPO', 'DORMIRE', 'DOVE', 'DOVERE', 'DUE', 'EMOZIONARE', 'ENORME', 'ENTRARE', 'ESSERE', 'FACILE', 'FARE', 'FELICE', 'FORSE', 'FORTE', 'FRATELLO', 'FREDDO', 'GELATO', 'GIOIA', 'GIUSTO', 'GONFIO', 'GRANDE', 'GRASSO', 'IERI', 'IMPOSSIBILE', 'INVECE', 'IO', 'LARGO', 'LAVORARE', 'LAVORO', 'LEI', 'LIBRO', 'LINGUA_DEI_SEGNI', 'LUI', 'LUNGO', 'MACCHINA', 'MADRE', 'MAGARI', 'MAGRO', 'MAI', 'MALATO', 'MANGIARE', 'MEDICO', 'NEGARE', 'NO', 'NOI', 'NOME', 'NUOVO', 'OGGI', 'ORA', 'OTTO', 'PADRE', 'PARLARE', 'PAURA', 'PERCHE', "PERCHE'", 'PESANTE', 'PIANGERE', 'PIANO', 'PICCOLO', 'PIENO', 'PORTARE', 'POSSIBILE', 'POTERE', 'PRENDERE', 'PRIMA', 'PROBLEMA', 'PROPRIO', 'QUALE', 'QUANDO', 'QUASI', 'QUATTRO', 'QUI', 'RABBIA', 'RIDERE', 'RIFIUTARE', 'SALIRE', 'SAZIO', 'SBAGLIATO', 'SCUOLA', 'SE', 'SEI_NUM', 'SEMPRE', 'SENTIRE', 'SETTE', 'SI', 'SICURO', 'SILENZIO', 'SMETTERE', 'SORELLA', 'SORPRESA', 'SPINGERE', 'STANCO', 'STUDIARE', 'STUFO', 'TELEFONO', 'TEMPO', 'TIRARE', 'TRE', 'TRISTE', 'TU', 'UNO', 'USCIRE', 'VECCHIO', 'VEDERE', 'VENIRE', 'VERGOGNA', 'VERO', 'VIETATO', 'VOI', 'VOLERE', 'VUOTO']
 
 ### RUBRICA DEI TRATTI SEMANTICI (Prototipi):
-Per ogni glossa, identifica il tratto più corretto basato sull'analisi del significato e della grammatica LIS. Usa esclusivamente le etichette indicate di seguito:
-- neutral: Segni d'azione standard o nomi comuni senza particolari marcatori grammaticali.
-- negation: Segni che esprimono negazione, fermezza o rifiuto. Richiede scuotimento capo/tensione oculare.
-- mouthing_ou: Segni che richiedono labbra arrotondate/funnel (es. parole con vocali O/U).
-- neutral_tense: Segni neutri che richiedono una leggera protrusione/tensione labiale.
-- topic: Segni che introducono un argomento. Richiede sopracciglia alzate e breve pausa.
-- effort: Verbi o stati che implicano impegno fisico o mentale (es. studiare, lavorare, dovere).
-- press: Segni che richiedono compressione labiale o attivazione degli angoli della bocca (dimple).
-- doubt: Segni che esprimono incertezza, domanda o perplessità.
-- mouthing_ou_no_brows: Mouthing con fonemi O/U senza coinvolgimento della parte superiore del volto.
-- emphasis: Segni che richiedono intensità elevata, contrazione muscolare marcata o segni superlativi.
-- press_neutral: Segni neutri che richiedono una lieve pressione labiale di base.
-- discomfort: Stati emotivi di malessere, tristezza, fatica fisica o stanchezza.
-- joy: Stati emotivi positivi, gioia, accordo o entusiasmo.
-- surprise: Marcatori di stupore, improvvisazione o meraviglia. Richiede occhi spalancati e sopracciglia alzate.
-- size_plus: Segni di accrescimento, volumi elevati o intensità fisica. Richiede guance gonfie.
+Per ogni glossa, identifica il tratto più corretto seguendo queste definizioni scientifiche:
+- **neutral**: Default per nomi e verbi d'azione standard senza specifici Non-Manual Markers morfologici.
+- **negation**: Segnale sintattico di negazione (no, non, mai, niente, nessuno). Richiede scuotimento capo/tensione oculare [st].
+- **mouthing_ou**: Usa per concetti affini.
+- **neutral_tense**: Usa per concetti affini.
+- **topic**: Usa per concetti affini.
+- **effort**: Verbi o stati che implicano impegno fisico o mentale (studiare, lavorare, dovere).
+- **press**: Usa per concetti affini.
+- **doubt**: Usa per concetti affini.
+- **mouthing_ou_pure**: Usa per concetti affini.
+- **emphasis**: Usa per concetti affini.
+- **press_neutral**: Usa per concetti affini.
+- **discomfort**: Usa per concetti affini.
+- **joy**: Stati emotivi positivi (felice, bello, buono).
+- **surprise**: Usa per concetti affini.
+- **size_plus**: Morfema graduativo di accrescimento. Per aggettivi o concetti di volume, peso, intensità o grandezza elevata (es: enorme, caldissimo, molto). Richiede guance gonfie [gg].
+
 
 ### REGOLE DI GENERAZIONE JSON:
 Per ogni glossa restituisci:

@@ -1,10 +1,11 @@
+"""
+aggiorna_kb.py - FIX: Cluster Assignment
+Corregge il bug che assegnava tutto a NEUTRO_DEFAULT.
+"""
+
 import json
 import numpy as np
 from pathlib import Path
-
-# --- CONFIGURAZIONE ---
-CAP_BLINK = 0.3  
-SOGLIA_ATTIVAZIONE_BLINK = 0.4 
 
 # --- PERCORSI ---
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
@@ -14,100 +15,104 @@ PICCHI_RAW_PATH = CLUSTERING_DIR / "picchi_raw.json"
 OUTPUT_KB = BASE_DIR / "calibrazione" / "conoscenza_biometrica.json"
 
 CLUSTER_A_TRATTO = {
-    "NEUTRO_DEFAULT":    "neutral",
-    "ASSERTIVO":         "negation",
-    "MOUTHING_OU":       "mouthing_ou",
-    "LABBRA_AVANZATE":   "neutral_tense",
-    "TOPIC_MARKER":      "topic",
-    "CONCENTRAZIONE":    "effort",
-    "PRESS_DIMPLE":      "press",
-    "DUBITATIVO":        "doubt",
-    "MOUTHING_OU_NO_BROWS":  "mouthing_ou_pure",
-    "ENFASI_FORTE":      "emphasis",
-    "PRESS_NEUTRO":      "press_neutral",
-    "DISAGIO":           "discomfort",
-    "SORRISO_APERTO":    "joy",
-    "SORPRESA_EMOTIVA":  "surprise",
-    "GRANDE_FISICO":     "size_plus",
+    "NEUTRO_DEFAULT": "neutral", "ASSERTIVO": "negation", "MOUTHING_OU": "mouthing_ou",
+    "LABBRA_AVANZATE": "neutral_tense", "TOPIC_MARKER": "topic", "CONCENTRAZIONE": "effort",
+    "PRESS_DIMPLE": "press", "DUBITATIVO": "doubt", "MOUTHING_OU_NO_BROWS": "mouthing_ou_pure",
+    "ENFASI_FORTE": "emphasis", "PRESS_NEUTRO": "press_neutral", "DISAGIO": "discomfort",
+    "SORRISO_APERTO": "joy", "SORPRESA_EMOTIVA": "surprise", "GRANDE_FISICO": "size_plus"
 }
 
 def carica_json(path):
-    try:
-        with open(path, "r", encoding="utf-8") as f: return json.load(f)
-    except FileNotFoundError: return None
+    if not path.exists(): return None
+    with open(path, "r", encoding="utf-8") as f: return json.load(f)
 
-def filtra_blink(blendshapes_dict):
-    bs_pulite = blendshapes_dict.copy()
-    for bs in ["eyeBlinkLeft", "eyeBlinkRight"]:
-        if bs in bs_pulite and bs_pulite[bs] > SOGLIA_ATTIVAZIONE_BLINK:
-            bs_pulite[bs] = CAP_BLINK
-    return bs_pulite
+def filtra_blink(bs_dict):
+    res = bs_dict.copy()
+    for b in ["eyeBlinkLeft", "eyeBlinkRight"]:
+        if b in res and res[b] > 0.4: res[b] = 0.3
+    return res
 
-def costruisci_firme(picchi_raw):
-    firme = {}
-    for glossa, dati in picchi_raw["parole"].items():
-        # --- MODIFICA CHIAVE: Includiamo eyeLook anche se piccoli ---
-        bs_attive = {
-            bs: val
-            for bs, val in dati["blendshapes"].items()
-            if val > 0.05 or "eyeLook" in bs
-        }
-        bs_corrette = filtra_blink(bs_attive)
-        firme[glossa] = {
-            "blendshapes": bs_corrette,
-            "durata_originale": dati["n_frames_totali"],
-            "cluster": dati.get("cluster_assegnato", "NEUTRO_DEFAULT")
-        }
-    return firme
+def main():
+    print("🔄 AGGIORNAMENTO KNOWLEDGE BASE (Robust Cluster Matching)")
+    clusters_data = carica_json(CLUSTERS_PATH)
+    picchi_raw = carica_json(PICCHI_RAW_PATH)
 
-def costruisci_prototipi(clusters_data):
-    prototipi = {}
+    if not clusters_data or not picchi_raw:
+        print(f"❌ Errore: File mancanti in {CLUSTERING_DIR}")
+        return
+
+    # 1. CREIAMO UNA MAPPA INVERSA (PAROLA -> NOME CLUSTER) PER IL MATCHING
+    # Questa è la chiave per risolvere il bug.
+    mappa_parola_a_cluster = {}
     for cluster in clusters_data["clusters"]:
-        nome = cluster["nome"]
-        tratto = CLUSTER_A_TRATTO.get(nome, nome.lower())
-        prototipi[tratto] = filtra_blink(cluster["bs_dominanti"])
-    return prototipi
+        nome_c = cluster["nome"]
+        for p in cluster.get("parole", []):
+            # Normalizziamo la parola (MAIUSCOLO e senza spazi)
+            mappa_parola_a_cluster[p.upper().strip()] = nome_c
 
-def costruisci_mappa_cluster(clusters_data):
-    bs_list = clusters_data["metadata"]["blendshapes_usate"]
-    mappa = {}
+    bs_list = clusters_data.get("metadata", {}).get("blendshapes_usate", [])
+
+    # 2. FIRME SINGOLE CON MATCHING ROBUSTO
+    firme = {}
+    count_success = 0
+    count_default = 0
+    
+    for glossa, dati in picchi_raw["parole"].items():
+        glossa_norm = glossa.upper().strip()
+        
+        # Cerchiamo il cluster nella nostra mappa inversa
+        cluster_assegnato = mappa_parola_a_cluster.get(glossa_norm, "NEUTRO_DEFAULT")
+        
+        if cluster_assegnato != "NEUTRO_DEFAULT":
+            count_success += 1
+        else:
+            count_default += 1
+            # print(f"      ⚠️  {glossa_norm} non trovata nel clustering, assegnato NEUTRO")
+
+        bs_pulite = {bs: val for bs, val in dati["blendshapes"].items() if val > 0.05 or "eyeLook" in bs}
+        
+        firme[glossa_norm] = {
+            "blendshapes": filtra_blink(bs_pulite),
+            "durata_originale": dati["n_frames_totali"],
+            "cluster": cluster_assegnato,
+            "tratto_cluster": CLUSTER_A_TRATTO.get(cluster_assegnato, "neutral")
+        }
+
+    # 3. PROTOTIPI E MAPPA CLUSTER
+    prototipi = {}
+    mappa_cluster_output = {}
     for cluster in clusters_data["clusters"]:
         nome = cluster["nome"]
         tratto = CLUSTER_A_TRATTO.get(nome, nome.lower())
         vettore = [cluster["centroide_completo"].get(bs, 0.0) for bs in bs_list]
-        mappa[nome] = {
+        
+        prototipi[tratto] = filtra_blink(cluster["bs_dominanti"])
+        mappa_cluster_output[nome] = {
             "tratto": tratto,
             "centroide_vettore": vettore,
-            "bs_dominanti": filtra_blink(cluster["bs_dominanti"])
+            "bs_dominanti": filtra_blink(cluster["bs_dominanti"]),
+            "parole": [p.upper().strip() for p in cluster.get("parole", [])]
         }
-    return mappa, bs_list
 
-def assegna_cluster_a_firme(firme, mappa_cluster):
-    for glossa in firme:
-        for nome_cluster, info in mappa_cluster.items():
-            if glossa in info.get("parole", []):
-                firme[glossa]["cluster"] = nome_cluster
-                firme[glossa]["tratto_cluster"] = info["tratto"]
-    return firme
-
-def main():
-    print("🔄 AGGIORNAMENTO KB - Sguardo protetto")
-    clusters_data, picchi_raw = carica_json(CLUSTERS_PATH), carica_json(PICCHI_RAW_PATH)
-    if not clusters_data or not picchi_raw: return
-
-    firme = costruisci_firme(picchi_raw)
-    prototipi = costruisci_prototipi(clusters_data)
-    mappa_cluster, bs_list = costruisci_mappa_cluster(clusters_data)
-
+    # 4. SALVATAGGIO KB
     kb_finale = {
-        "metadata": {"versione": "2.2_gaze_protected", "n_firme": len(firme)},
+        "metadata": {
+            "versione": "2.4_fixed_clusters",
+            "blendshapes_usate": bs_list,
+            "n_firme": len(firme)
+        },
         "firme_singole": firme,
         "prototipi_categoria": prototipi,
-        "mappa_cluster": mappa_cluster
+        "mappa_cluster": mappa_cluster_output
     }
 
     with open(OUTPUT_KB, "w", encoding="utf-8") as f:
         json.dump(kb_finale, f, indent=2, ensure_ascii=False)
-    print(f"✅ KB aggiornata con dati oculari: {OUTPUT_KB}")
+    
+    print(f"\n✅ KB SALVATA: {OUTPUT_KB.name}")
+    print(f"   📊 Report Assegnazione:")
+    print(f"      - Parole assegnate a cluster specifici: {count_success}")
+    print(f"      - Parole rimaste in NEUTRO_DEFAULT:     {count_default}")
 
-if __name__ == "__main__": main()
+if __name__ == "__main__":
+    main()

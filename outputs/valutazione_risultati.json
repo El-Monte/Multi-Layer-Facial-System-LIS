@@ -1,0 +1,1146 @@
+{
+  "ABBASTANZA": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.07,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "ACQUA": {
+    "cluster": "LABBRA_AVANZATE",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "LABBRA_AVANZATE",
+    "smoothness": 0.0066,
+    "n_frames": 40
+  },
+  "AIUTARE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.07538,
+    "ccs_score": 0.857,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "ALTO": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "AMICO": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.04088,
+    "ccs_score": 0.714,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "AMORE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.03621,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "ANDARE": {
+    "cluster": "TOPIC_MARKER",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "TOPIC_MARKER",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "ANNOIARSI": {
+    "cluster": "DISAGIO",
+    "mse_globale": 0.05016,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "DISAGIO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "ASPETTA": {
+    "cluster": "PRESS_NEUTRO",
+    "mse_globale": 0.00109,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "PRESS_NEUTRO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "ASPETTARE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.06021,
+    "ccs_score": 0.857,
+    "ccs_cluster_trovato": "LABBRA_AVANZATE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "AVERE": {
+    "cluster": "PRESS_DIMPLE",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "PRESS_DIMPLE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "BASTA": {
+    "cluster": "ENFASI_FORTE",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ENFASI_FORTE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "BELLO": {
+    "cluster": "TOPIC_MARKER",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "TOPIC_MARKER",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "BERE": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.00656,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "BUONO": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "CADERE": {
+    "cluster": "TOPIC_MARKER",
+    "mse_globale": 0.06367,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "TOPIC_MARKER",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "CALDO": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "CAPIRE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.06533,
+    "ccs_score": 0.857,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "CASA": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.00115,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "CATTIVO": {
+    "cluster": "LABBRA_AVANZATE",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "LABBRA_AVANZATE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "CERTO": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "CHI": {
+    "cluster": "DISAGIO",
+    "mse_globale": 0.00114,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "DISAGIO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "CIBO": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "CINQUE": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.00179,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "COME": {
+    "cluster": "MOUTHING_OU_NO_BROWS",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU_NO_BROWS",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "CONTENTO": {
+    "cluster": "MOUTHING_OU_NO_BROWS",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU_NO_BROWS",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "CORRERE": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.00136,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "COSA": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.02718,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "CURIOSO": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "DAVVERO": {
+    "cluster": "TOPIC_MARKER",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "TOPIC_MARKER",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "DIFFICILE": {
+    "cluster": "DISAGIO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "DISAGIO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "DOMANI": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.04192,
+    "ccs_score": 0.714,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "DOPO": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.06533,
+    "ccs_score": 0.714,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "DORMIRE": {
+    "cluster": "PRESS_DIMPLE",
+    "mse_globale": 0.05765,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "PRESS_DIMPLE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "DOVE": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "DOVERE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.04779,
+    "ccs_score": 0.857,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "DUE": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.00339,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "EMOZIONARE": {
+    "cluster": "SORPRESA_EMOTIVA",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "SORPRESA_EMOTIVA",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "ENORME": {
+    "cluster": "CONCENTRAZIONE",
+    "mse_globale": 0.04317,
+    "ccs_score": 0.857,
+    "ccs_cluster_trovato": "PRESS_DIMPLE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "ENTRARE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.07538,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "ESSERE": {
+    "cluster": "CONCENTRAZIONE",
+    "mse_globale": 0.05572,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "CONCENTRAZIONE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "FACILE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.07,
+    "ccs_score": 0.714,
+    "ccs_cluster_trovato": "CONCENTRAZIONE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "FARE": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.00311,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "FELICE": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "FORSE": {
+    "cluster": "PRESS_DIMPLE",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "PRESS_DIMPLE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "FORTE": {
+    "cluster": "LABBRA_AVANZATE",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "LABBRA_AVANZATE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "FRATELLO": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.04284,
+    "ccs_score": 0.714,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "FREDDO": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.01442,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "GELATO": {
+    "cluster": "CONCENTRAZIONE",
+    "mse_globale": 0.0399,
+    "ccs_score": 0.857,
+    "ccs_cluster_trovato": "PRESS_DIMPLE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "GIOIA": {
+    "cluster": "SORPRESA_EMOTIVA",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "SORPRESA_EMOTIVA",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "GIUSTO": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "GONFIO": {
+    "cluster": "LABBRA_AVANZATE",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "LABBRA_AVANZATE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "GRANDE": {
+    "cluster": "GRANDE_FISICO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "GRANDE_FISICO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "GRASSO": {
+    "cluster": "SORRISO_APERTO",
+    "mse_globale": 0.00208,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "SORRISO_APERTO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "IERI": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.03625,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "IMPOSSIBILE": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0009,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "INVECE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.04775,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "IO": {
+    "cluster": "CONCENTRAZIONE",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "CONCENTRAZIONE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "LARGO": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.0145,
+    "ccs_score": 0.857,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "LAVORARE": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.00512,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "LAVORO": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.06125,
+    "ccs_score": 0.929,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "LEI": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": 0.00472,
+    "n_frames": 40
+  },
+  "LIBRO": {
+    "cluster": "TOPIC_MARKER",
+    "mse_globale": 0.02907,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "TOPIC_MARKER",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "LINGUA_DEI_SEGNI": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.03665,
+    "ccs_score": 0.857,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "LUI": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "LUNGO": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.04661,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "MACCHINA": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.06533,
+    "ccs_score": 0.929,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "MADRE": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.00481,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "MAGARI": {
+    "cluster": "DUBITATIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "DUBITATIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "MAGRO": {
+    "cluster": "LABBRA_AVANZATE",
+    "mse_globale": 0.03177,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "LABBRA_AVANZATE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "MAI": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "MALATO": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.00316,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "MANGIARE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.05042,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "MEDICO": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.07,
+    "ccs_score": 0.643,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "NEGARE": {
+    "cluster": "LABBRA_AVANZATE",
+    "mse_globale": 0.00293,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "LABBRA_AVANZATE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "NO": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "NOI": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.0,
+    "ccs_score": 0.929,
+    "ccs_cluster_trovato": "MOUTHING_OU_NO_BROWS",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "NOME": {
+    "cluster": "LABBRA_AVANZATE",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "LABBRA_AVANZATE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "NUOVO": {
+    "cluster": "TOPIC_MARKER",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "TOPIC_MARKER",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "OGGI": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "ORA": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.01687,
+    "ccs_score": 0.714,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "OTTO": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PADRE": {
+    "cluster": "CONCENTRAZIONE",
+    "mse_globale": 0.04562,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "CONCENTRAZIONE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PARLARE": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PAURA": {
+    "cluster": "LABBRA_AVANZATE",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "LABBRA_AVANZATE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PERCHE": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PERCHE'": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PESANTE": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PIANGERE": {
+    "cluster": "PRESS_DIMPLE",
+    "mse_globale": 0.00845,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "PRESS_DIMPLE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PIANO": {
+    "cluster": "DUBITATIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "DUBITATIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PICCOLO": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PIENO": {
+    "cluster": "SORRISO_APERTO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "SORRISO_APERTO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PORTARE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.06125,
+    "ccs_score": 0.857,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "POSSIBILE": {
+    "cluster": "LABBRA_AVANZATE",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "LABBRA_AVANZATE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "POTERE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.06255,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PRENDERE": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PRIMA": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.0085,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PROBLEMA": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.06125,
+    "ccs_score": 0.929,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "PROPRIO": {
+    "cluster": "MOUTHING_OU_NO_BROWS",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU_NO_BROWS",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "QUALE": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.05765,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "QUANDO": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.05293,
+    "ccs_score": 0.857,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "QUASI": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "QUATTRO": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "QUI": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "RABBIA": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.00493,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "RIDERE": {
+    "cluster": "CONCENTRAZIONE",
+    "mse_globale": 0.00124,
+    "ccs_score": 0.929,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "RIFIUTARE": {
+    "cluster": "DUBITATIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "DUBITATIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SALIRE": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SAZIO": {
+    "cluster": "PRESS_NEUTRO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "PRESS_NEUTRO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SBAGLIATO": {
+    "cluster": "CONCENTRAZIONE",
+    "mse_globale": 0.02628,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "CONCENTRAZIONE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SCUOLA": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.03923,
+    "ccs_score": 0.643,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SE": {
+    "cluster": "TOPIC_MARKER",
+    "mse_globale": 0.06109,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "TOPIC_MARKER",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SEI_NUM": {
+    "cluster": "PRESS_NEUTRO",
+    "mse_globale": 0.00299,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "PRESS_NEUTRO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SEMPRE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.0709,
+    "ccs_score": 0.714,
+    "ccs_cluster_trovato": "CONCENTRAZIONE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SENTIRE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.07,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SETTE": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.01375,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SI": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.06533,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SICURO": {
+    "cluster": "ENFASI_FORTE",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ENFASI_FORTE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SILENZIO": {
+    "cluster": "ENFASI_FORTE",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ENFASI_FORTE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SMETTERE": {
+    "cluster": "TOPIC_MARKER",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "TOPIC_MARKER",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SORELLA": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SORPRESA": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.04604,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "SPINGERE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.07165,
+    "ccs_score": 0.714,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "STANCO": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.0714,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "STUDIARE": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "STUFO": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.07,
+    "ccs_score": 0.857,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "TELEFONO": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.06125,
+    "ccs_score": 0.929,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "TEMPO": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.04553,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "TIRARE": {
+    "cluster": "PRESS_DIMPLE",
+    "mse_globale": 0.00209,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "PRESS_DIMPLE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "TRE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.04322,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "TRISTE": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0025,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "TU": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.05961,
+    "ccs_score": 0.857,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "UNO": {
+    "cluster": "MOUTHING_OU",
+    "mse_globale": 0.04347,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "USCIRE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.08909,
+    "ccs_score": 0.643,
+    "ccs_cluster_trovato": "CONCENTRAZIONE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "VECCHIO": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "VEDERE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.06533,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "VENIRE": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "VERGOGNA": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.04594,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "VERO": {
+    "cluster": "ASSERTIVO",
+    "mse_globale": 0.00065,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "VIETATO": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.05622,
+    "ccs_score": 0.857,
+    "ccs_cluster_trovato": "ASSERTIVO",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "VOI": {
+    "cluster": "LABBRA_AVANZATE",
+    "mse_globale": 0.0,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "LABBRA_AVANZATE",
+    "smoothness": null,
+    "n_frames": 0
+  },
+  "VOLERE": {
+    "cluster": "NEUTRO_DEFAULT",
+    "mse_globale": 0.06125,
+    "ccs_score": 0.786,
+    "ccs_cluster_trovato": "MOUTHING_OU",
+    "smoothness": 0.0067,
+    "n_frames": 40
+  },
+  "VUOTO": {
+    "cluster": "TOPIC_MARKER",
+    "mse_globale": 0.07538,
+    "ccs_score": 1.0,
+    "ccs_cluster_trovato": "TOPIC_MARKER",
+    "smoothness": null,
+    "n_frames": 0
+  }
+}
