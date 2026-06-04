@@ -7,67 +7,86 @@ KB_PATH = BASE_DIR / "calibrazione" / "conoscenza_biometrica.json"
 PROMPT_PATH = BASE_DIR / "prompts" / "system_prompt.txt"
 
 def genera_prompt_dinamico():
+    print("🔄 Generazione System Prompt basato sulla Knowledge Base...")
+
     if not KB_PATH.exists():
-        print("❌ Errore: conoscenza_biometrica.json non trovata.")
+        print(f"❌ Errore: {KB_PATH} non trovato. Esegui prima aggiorna_kb.py")
         return
 
     with open(KB_PATH, 'r', encoding='utf-8') as f:
         kb = json.load(f)
 
-    firme_disponibili = sorted(list(kb["firme_singole"].keys()))
-    
+    # 1. ESTRAZIONE FIRME ESISTENTI (Dati reali dai video)
+    # Queste sono le parole che l'avatar sa fare perfettamente.
+    lista_firme_reali = sorted(list(kb["firme_singole"].keys()))
+
+    # 2. ESTRAZIONE PATTERN CLUSTER (Per il ragionamento analogico)
+    # Spieghiamo all'LLM quali parole abbiamo raggruppato matematicamente.
+    guida_analogica_cluster = ""
+    for nome_cluster, dati in kb["mappa_cluster"].items():
+        tratto_semantico = dati["tratto"]
+        parole_nel_cluster = ", ".join(dati.get("parole", []))
+        
+        guida_analogica_cluster += f"- **{tratto_semantico}**: Include segni simili a [{parole_nel_cluster}]\n"
+
+    # 3. COSTRUZIONE DEL TEMPLATE
+    # Qui integriamo la tabella linguistica (Layer 0 e 1) e i dati (Layer 2)
     template = f"""Agisci come un esperto traduttore LIS e Ingegnere Biomeccanico. 
-Il tuo compito è analizzare frasi in italiano, tradurle in glosse LIS e mappare le componenti non manuali (NMM) su tre livelli gerarchici.
+Il tuo compito è analizzare frasi italiane, tradurle in glosse LIS e mappare le componenti non manuali (NMM) su tre livelli gerarchici.
 
 ### REGOLE GRAMMATICALI LIS:
-- Struttura SOV (Soggetto-Oggetto-Verbo) o WH-Final (Interrogativi alla fine).
+- Struttura: Soggetto-Oggetto-Verbo (SOV) o WH-Final (Interrogativi alla fine).
 - Omissione di articoli e verbi ausiliari (essere/avere).
 
 ### LIVELLO 0: COSTRUZIONE SINTATTICA (Dominante)
-Identifica la struttura grammaticale globale. Questa scelta influenzerà l'intera frase:
+Identifica la struttura globale. Questa etichetta impone un'espressione costante (Spreading Domain) per tutta la frase:
 - **statement**: Dichiarazione neutra.
-- **polar_question**: Domanda Sì/No. Richiede sopracciglia alzate.
-- **wh_question**: Domanda (Chi? Cosa? Perché?). Richiede sopracciglia abbassate e contratte.
-- **negation**: Frasi con "non", "mai", "niente". Richiede angoli della bocca verso il basso.
-- **topic**: Quando il soggetto o l'oggetto è messo in evidenza all'inizio. Sopracciglia su e occhi socchiusi.
-- **conditional**: Frasi ipotetiche ("Se..."). Sopracciglia molto alzate.
+- **polar_question**: Domanda Sì/No. (Sopracciglia alzate).
+- **wh_question**: Domanda aperta Chi? Cosa? Perché?. (Sopracciglia abbassate/contratte).
+- **negation**: Presenza di "non", "mai", "niente". (Angoli della bocca verso il basso).
+- **topic**: Tema della frase isolato all'inizio. (Sopracciglia su e occhi socchiusi).
+- **conditional**: Frasi ipotetiche "Se...". (Sopracciglia molto alzate).
 
-### LAYER 1: MOUTH GESTURES (Morfemi della bocca)
-Determina se serve un gesto specifico. Segui rigorosamente queste regole:
-- **lp_pc**: (Obbligatorio per verbi d'azione concreti che si distinguono da nomi, es: VOLARE vs AEREO, IMMAGINARE vs IMMAGINE, TAGLIARE vs COLTELLO). NON usare su nomi o verbi astratti.
-- **lp**: (Labbra protese) Solo per verbi di precisione o azione continuata.
-- **pc**: (Guance gonfie) Solo per intensità fisica, sforzo o concetti di "molto/grande".
-- **om**: (Bocca aperta) Solo per segni che indicano stupore o shock.
-- **tl**: (Denti su labbro) Solo per segni di rammarico, "mi dispiace", o tensione estrema.
-- **null**: Default per la maggior parte dei segni.
+### LIVELLO 1: MOUTH GESTURES (Morfemi della bocca)
+Questi gesti correggono la bocca della firma originale per specificare il significato:
+- **lp_pc**: (Labbra protese + Guance gonfie). OBBLIGATORIO per verbi d'azione concreti che derivano da nomi (es: VOLARE vs AEREO, TAGLIARE vs COLTELLO). 
+- **lp**: (Labbra protese) Per verbi di precisione o continuità.
+- **pc**: (Guance gonfie) Per intensità fisica o concetti di "molto/grande".
+- **om**: (Bocca aperta) Per stupore, shock o segni molto ampi.
+- **tl**: (Denti su labbro inferiore) Per segni di rammarico, tensione o "mi dispiace".
+- **null**: Default. Nessun morfema specifico.
 
-### LIVELLO 2: KNOWLEDGE BASE (Segni Registrati)
-Se la parola è in questa lista, scrivi il nome esatto nel campo "firma". Altrimenti scrivi "DEFAULT".
-{firme_disponibili}
+### LIVELLO 2: LOGICA DI ASSEGNAZIONE BIOMETRICA (Importante!)
+Per ogni glossa, procedi ESATTAMENTE in questo ordine:
 
-### REGOLE DI GENERAZIONE E PESI:
-1. "costruzione_sintattica": Indica la struttura globale nel metadata.
-2. "peso": Usa valori tra **0.7 e 1.0** per garantire espressività su Blender. NON scendere sotto 0.6.
-3. "tratto": Scegli il cluster più affine (neutral, effort, joy, discomfort, size_plus, etc.).
+1. **CLASSIFICAZIONE (Tratto)**: Analizza il significato della parola e identifica a quale dei seguenti cluster appartiene. Non usare mai 'neutral' per verbi o aggettivi intensi.
+{guida_analogica_cluster}
 
-### ESEMPIO:
-Input: "Perché lui non vola?"
-{{
-  "metadata": {{ "costruzione_sintattica": "wh_question" }},
-  "sequenza": [
-    {{ "p": "LUI", "firma": "LUI", "tratto": "neutral", "mouth_gesture": "null", "peso": 0.7 }},
-    {{ "p": "NON", "firma": "NO", "tratto": "neutral", "mouth_gesture": "null", "peso": 0.8 }},
-    {{ "p": "VOLARE", "firma": "DEFAULT", "tratto": "effort", "mouth_gesture": "lp_pc", "peso": 1.0 }},
-    {{ "p": "PERCHE", "firma": "PERCHE", "tratto": "neutral", "mouth_gesture": "null", "peso": 0.9 }}
-  ]
-}}
+2. **MATCHING (Firma)**: Dopo aver scelto il tratto, controlla se la parola specifica esiste nella mia lista di video reali:
+{lista_firme_reali}
+   - Se la parola È nella lista: scrivi il suo nome nel campo "firma".
+   - Se la parola NON è nella lista: scrivi "DEFAULT" nel campo "firma" (il sistema userà automaticamente il prototipo del cluster scelto al punto 1).
+
+### ESEMPIO DI RAGIONAMENTO:
+Input: "Lui fatica"
+1. 'FATICA' non è nelle firme.
+2. Analizzo i cluster: assomiglia a 'LAVORARE' e 'STUDIARE' -> scelgo tratto "effort".
+3. Risultato: "firma": "DEFAULT", "tratto": "effort".
+
+### REGOLE JSON:
+Restituisci un JSON con:
+- "metadata": {{ "costruzione_sintattica": "..." }}
+- "sequenza": [ {{ "p": "...", "firma": "...", "tratto": "...", "mouth_gesture": "...", "peso": 0.8 }} ]
 
 RISPONDI SOLO IN JSON.
 """
 
+    # 4. SALVATAGGIO
     with open(PROMPT_PATH, "w", encoding="utf-8") as f:
         f.write(template)
-    print(f"✅ System Prompt aggiornato con analisi Sintattica (Layer 0) e Mouth Gestures (Layer 1).")
+    
+    print(f"✅ System Prompt aggiornato con {len(lista_firme_reali)} firme e i pattern dei cluster.")
+    print(f"📂 Percorso: {PROMPT_PATH}")
 
 if __name__ == "__main__":
     genera_prompt_dinamico()

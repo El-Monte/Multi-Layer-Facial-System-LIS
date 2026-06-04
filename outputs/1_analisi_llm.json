@@ -5,34 +5,27 @@
         },
         "sequenza": [
             {
-                "p": "PERCHE'",
-                "firma": "PERCHE'",
+                "p": "TU",
+                "firma": "TU",
                 "tratto": "neutral",
                 "mouth_gesture": "null",
-                "peso": 0.5
+                "peso": 0.8
             },
             {
-                "p": "LUI",
-                "firma": "LUI",
+                "p": "LAVORARE",
+                "firma": "LAVORARE",
                 "tratto": "neutral",
                 "mouth_gesture": "null",
-                "peso": 0.5
+                "peso": 0.8
             },
             {
-                "p": "NON",
-                "firma": "NEGARE",
+                "p": "DOVE",
+                "firma": "DOVE",
                 "tratto": "negation",
                 "mouth_gesture": "null",
-                "peso": 0.7
-            },
-            {
-                "p": "VOLA",
-                "firma": "DEFAULT",
-                "tratto": "effort",
-                "mouth_gesture": "lp_pc",
                 "peso": 0.8
             }
         ],
-        "testo_originale_ita": "Perché lui non vola?"
+        "testo_originale_ita": "Dove lavori"
     }
 ]
