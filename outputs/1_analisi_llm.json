@@ -1,34 +1,38 @@
 [
     {
         "metadata": {
-            "tipo_frase": "statement"
+            "costruzione_sintattica": "wh_question"
         },
         "sequenza": [
             {
-                "p": "LEI",
-                "firma": "LEI",
+                "p": "PERCHE'",
+                "firma": "PERCHE'",
                 "tratto": "neutral",
-                "peso": 0.5,
-                "enfasi": "stabile",
-                "ratio": "Pronome personale neutro"
+                "mouth_gesture": "null",
+                "peso": 0.5
             },
             {
-                "p": "ACQUA",
-                "firma": "ACQUA",
+                "p": "LUI",
+                "firma": "LUI",
                 "tratto": "neutral",
-                "peso": 0.8,
-                "enfasi": "crescente",
-                "ratio": "Nome comune neutro, focus della frase"
+                "mouth_gesture": "null",
+                "peso": 0.5
             },
             {
-                "p": "VOLERE",
-                "firma": "VOLERE",
-                "tratto": "neutral",
-                "peso": 0.7,
-                "enfasi": "stabile",
-                "ratio": "Verbo d'azione neutro"
+                "p": "NON",
+                "firma": "NEGARE",
+                "tratto": "negation",
+                "mouth_gesture": "null",
+                "peso": 0.7
+            },
+            {
+                "p": "VOLA",
+                "firma": "DEFAULT",
+                "tratto": "effort",
+                "mouth_gesture": "lp_pc",
+                "peso": 0.8
             }
         ],
-        "testo_originale_ita": "Lei vuole acqua"
+        "testo_originale_ita": "Perché lui non vola?"
     }
 ]

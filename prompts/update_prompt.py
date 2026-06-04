@@ -6,20 +6,6 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 KB_PATH = BASE_DIR / "calibrazione" / "conoscenza_biometrica.json"
 PROMPT_PATH = BASE_DIR / "prompts" / "system_prompt.txt"
 
-# --- DEFINIZIONE ACCADEMICA DEI TRATTI (Rubrica) ---
-TRATTI_DEFINIZIONI = {
-    "wh_question": "Marcatore per pronomi interrogativi (chi, cosa, dove, quando, perché, quale, come). Richiede sopracciglia abbassate [sa].",
-    "size_plus": "Morfema graduativo di accrescimento. Per aggettivi o concetti di volume, peso, intensità o grandezza elevata (es: enorme, caldissimo, molto). Richiede guance gonfie [gg].",
-    "size_min": "Morfema diminutivo. Per concetti di piccolezza, sottigliezza, precisione o scarsità (es: piccolo, sottile, poco, difficile). Richiede labbra piatte [pl].",
-    "negation": "Segnale sintattico di negazione (no, non, mai, niente, nessuno). Richiede scuotimento capo/tensione oculare [st].",
-    "time_past": "Avverbi che spostano la linea del tempo all'indietro (ieri, prima, vecchio).",
-    "time_future": "Avverbi che spostano la linea del tempo in avanti (domani, dopo, nuovo).",
-    "effort": "Verbi o stati che implicano impegno fisico o mentale (studiare, lavorare, dovere).",
-    "joy": "Stati emotivi positivi (felice, bello, buono).",
-    "sadness": "Stati emotivi negativi (triste, cattivo, malato, stanco).",
-    "neutral": "Default per nomi e verbi d'azione standard senza specifici Non-Manual Markers morfologici."
-}
-
 def genera_prompt_dinamico():
     if not KB_PATH.exists():
         print("❌ Errore: conoscenza_biometrica.json non trovata.")
@@ -29,45 +15,50 @@ def genera_prompt_dinamico():
         kb = json.load(f)
 
     firme_disponibili = sorted(list(kb["firme_singole"].keys()))
-    tratti_nella_kb = kb["prototipi_categoria"].keys()
-
-    # Costruiamo la sezione delle regole basandoci solo sui tratti che abbiamo imparato dai video
-    regole_tratti = ""
-    for t in tratti_nella_kb:
-        def_t = TRATTI_DEFINIZIONI.get(t, "Usa per concetti affini.")
-        regole_tratti += f"- **{t}**: {def_t}\n"
-
+    
     template = f"""Agisci come un esperto traduttore LIS e Ingegnere Biomeccanico. 
-Il tuo compito è trasformare l'italiano in glosse LIS e classificare ogni glossa secondo la seguente logica biometrica.
+Il tuo compito è analizzare frasi in italiano, tradurle in glosse LIS e mappare le componenti non manuali (NMM) su tre livelli gerarchici.
 
 ### REGOLE GRAMMATICALI LIS:
-- Omissione di articoli, preposizioni e verbo essere.
-- Struttura SOV e WH-Final (Interrogativi e Negazioni in fondo).
+- Struttura SOV (Soggetto-Oggetto-Verbo) o WH-Final (Interrogativi alla fine).
+- Omissione di articoli e verbi ausiliari (essere/avere).
 
-### KNOWLEDGE BASE (Segni Reali):
-Se la parola è in questa lista, inseriscila nel campo "firma". Se non c'è, scrivi "DEFAULT".
+### LIVELLO 0: COSTRUZIONE SINTATTICA (Dominante)
+Identifica la struttura grammaticale globale. Questa scelta influenzerà l'intera frase:
+- **statement**: Dichiarazione neutra.
+- **polar_question**: Domanda Sì/No. Richiede sopracciglia alzate.
+- **wh_question**: Domanda (Chi? Cosa? Perché?). Richiede sopracciglia abbassate e contratte.
+- **negation**: Frasi con "non", "mai", "niente". Richiede angoli della bocca verso il basso.
+- **topic**: Quando il soggetto o l'oggetto è messo in evidenza all'inizio. Sopracciglia su e occhi socchiusi.
+- **conditional**: Frasi ipotetiche ("Se..."). Sopracciglia molto alzate.
+
+### LAYER 1: MOUTH GESTURES (Morfemi della bocca)
+Determina se serve un gesto specifico. Segui rigorosamente queste regole:
+- **lp_pc**: (Obbligatorio per verbi d'azione concreti che si distinguono da nomi, es: VOLARE vs AEREO, IMMAGINARE vs IMMAGINE, TAGLIARE vs COLTELLO). NON usare su nomi o verbi astratti.
+- **lp**: (Labbra protese) Solo per verbi di precisione o azione continuata.
+- **pc**: (Guance gonfie) Solo per intensità fisica, sforzo o concetti di "molto/grande".
+- **om**: (Bocca aperta) Solo per segni che indicano stupore o shock.
+- **tl**: (Denti su labbro) Solo per segni di rammarico, "mi dispiace", o tensione estrema.
+- **null**: Default per la maggior parte dei segni.
+
+### LIVELLO 2: KNOWLEDGE BASE (Segni Registrati)
+Se la parola è in questa lista, scrivi il nome esatto nel campo "firma". Altrimenti scrivi "DEFAULT".
 {firme_disponibili}
 
-### RUBRICA DEI TRATTI SEMANTICI (Prototipi):
-Per ogni glossa, identifica il tratto più corretto seguendo queste definizioni scientifiche:
-{regole_tratti}
-
-### REGOLE DI GENERAZIONE JSON:
-Per ogni glossa restituisci:
-- "p": Parola originale italiana (per il mouthing).
-- "firma": Il nome della firma reale se presente nella lista sopra, altrimenti "DEFAULT".
-- "tratto": Il nome del tratto scelto dalla rubrica.
-- "peso": Intensità (0.1 - 1.0). Usa valori alti (0.8-1.0) per focus della frase o aggettivi intensi.
-- "enfasi": "crescente" (picco alla fine), "decrescente" (picco all'inizio), "stabile".
-- "ratio": Spiegazione linguistica della tua scelta (es: 'Assegnato size_plus perché superlativo assoluto').
+### REGOLE DI GENERAZIONE E PESI:
+1. "costruzione_sintattica": Indica la struttura globale nel metadata.
+2. "peso": Usa valori tra **0.7 e 1.0** per garantire espressività su Blender. NON scendere sotto 0.6.
+3. "tratto": Scegli il cluster più affine (neutral, effort, joy, discomfort, size_plus, etc.).
 
 ### ESEMPIO:
-Input: "Il gatto è enorme"
+Input: "Perché lui non vola?"
 {{
-  "metadata": {{"tipo_frase": "statement"}},
+  "metadata": {{ "costruzione_sintattica": "wh_question" }},
   "sequenza": [
-    {{"p": "GATTO", "firma": "DEFAULT", "tratto": "neutral", "peso": 0.5, "ratio": "Nome comune neutro"}},
-    {{"p": "ENORME", "firma": "DEFAULT", "tratto": "size_plus", "peso": 0.9, "ratio": "Morfema di volume (superlativo)"}}
+    {{ "p": "LUI", "firma": "LUI", "tratto": "neutral", "mouth_gesture": "null", "peso": 0.7 }},
+    {{ "p": "NON", "firma": "NO", "tratto": "neutral", "mouth_gesture": "null", "peso": 0.8 }},
+    {{ "p": "VOLARE", "firma": "DEFAULT", "tratto": "effort", "mouth_gesture": "lp_pc", "peso": 1.0 }},
+    {{ "p": "PERCHE", "firma": "PERCHE", "tratto": "neutral", "mouth_gesture": "null", "peso": 0.9 }}
   ]
 }}
 
@@ -76,8 +67,7 @@ RISPONDI SOLO IN JSON.
 
     with open(PROMPT_PATH, "w", encoding="utf-8") as f:
         f.write(template)
-    
-    print(f"✅ System Prompt aggiornato con {len(firme_disponibili)} parole e Rubrica dei Tratti.")
+    print(f"✅ System Prompt aggiornato con analisi Sintattica (Layer 0) e Mouth Gestures (Layer 1).")
 
 if __name__ == "__main__":
     genera_prompt_dinamico()
